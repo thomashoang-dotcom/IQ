@@ -1,0 +1,23 @@
+$ check.py measured
+Cache, range and total milliseconds 9.911 330.319 340.229
+Verified 36 histories, 9160 updates, 144 of 144 matching external records
+25 dominance_low 60.417 0 804.147 0
+25 ceiling_low 57.611 0 833.784 0
+25 dominance_high 62.111 3.472 751.265 0
+25 ceiling_high 60.806 3.75 694.981 0
+50 dominance_low 57.75 0.139 804.147 0
+50 ceiling_low 54.278 0.139 833.784 0
+50 dominance_high 61.417 6.556 751.265 0
+50 ceiling_high 59.667 6.611 694.981 0
+100 dominance_low 53.056 0.722 804.147 0
+100 ceiling_low 50.083 1.139 833.784 0
+100 dominance_high 58.611 7.528 751.265 0
+100 ceiling_high 56.389 8.583 694.981 0
+200 dominance_low 46.139 1.861 804.147 0
+200 ceiling_low 43.722 1.806 833.784 0
+200 dominance_high 50.472 9.917 751.265 0
+200 ceiling_high 48.028 9.75 694.981 0
+finish dominance_low 16.194 14.639 804.147 16
+finish ceiling_low 16.194 14.639 833.784 16
+finish dominance_high 16.194 14.639 751.265 16
+finish ceiling_high 16.194 14.639 694.981 16

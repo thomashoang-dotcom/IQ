@@ -1,0 +1,9 @@
+# Public interface study
+
+Fix the 128-home NYC 2023 catalog, all 36 simulated profiles, three v17 selectors and the identical recorded histories under clean, abstain at comparison three and reverse at comparison three. Each consumes one range answer and fourteen comparison turns, with no opening evidence. Replay every occurrence, including repeated histories. Do not pass the evaluator to either filter.
+
+Compare the v17 and v18 ordinary public filters. Keep the prior twelve pivots and the continuous exclusion verifier. When the prior consistency test is undecided, seek a compatible profile at powers 1/2, 1, 3/2 independently by coordinate, at most 80 additional fixed-power LPs. A preliminary feasibility probe used this grid on the v17 undecided records. This is a repair and replay on known cases, with no claim of out-of-sample prediction.
+
+Use a single worker, one numerical thread and two trials per plan per session with order reversed. Time from the resident matrix and oriented answers through the bounded result and its ledger, including range construction and consistency checks. Keep offline replay, scoring and output separate. Use medians of the two times. Show status, reason, retention, full coverage and missed targets. Compare with the supplied ordinary full search after separate follow-up. Its historical verification time has a cached range and a different scope. Keep protected unions separate. Do not present the bounded output as exact. Compare evaluated additive slack on jointly covered cases by scenario, policy and truth family with a tie tolerance of 1e-12.
+
+Separately test the five-home public example, legitimate strict comparisons, ties, conflicting evidence, inability to prove compatibility, solver failures, intervals, untrusted inputs, replay mismatch, turn budget and the no-feedback control. Unsupported ranges and uncertain buyers retain all rows.

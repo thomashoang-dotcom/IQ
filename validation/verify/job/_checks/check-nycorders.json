@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "check_orders.py measured"
+  ],
+  "files": {},
+  "log": "check-nycorders-d78228373e64.log",
+  "log_sha256": "23203549560e74b793b889fe4b260c68cd524a9ede3cde1fb535f0f3fdc7c5f4",
+  "stage_wall_seconds": 4.254506239998591,
+  "study": "nycorders"
+}

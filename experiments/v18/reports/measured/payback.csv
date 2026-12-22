@@ -1,0 +1,16 @@
+city,left,right,first_premium_ms,later_saving_ms,hypothetical_returns
+London,verify+screen,all,1988.2360915,30.316744999999983,66
+London,verify+screen,screen,1994.9346799999998,9.9938145,200
+London,verify+screen,range,207.8408629999999,12.682409499999991,17
+London,verify+screen,range+screen,175.72377349999988,2.0666724999999957,86
+London,verify+screen,verify,41.926446999999825,5.416940999999994,8
+Dallas,verify+screen,all,829.709103,2.6990455000000004,308
+Dallas,verify+screen,screen,829.3224265,2.491485000000001,333
+Dallas,verify+screen,range,196.5655875,-0.2522905,
+Dallas,verify+screen,range+screen,177.2121424999999,0.9463819999999998,188
+Dallas,verify+screen,verify,-15.860510500000032,-1.2536465000000003,
+Denver,verify+screen,all,803.3578415000001,2.9562989999999996,272
+Denver,verify+screen,screen,802.8748055,2.755616999999999,292
+Denver,verify+screen,range,203.76957300000004,-0.9977130000000001,
+Denver,verify+screen,range+screen,178.0394175,0.5080594999999999,351
+Denver,verify+screen,verify,11.445245999999997,-1.4648295000000005,

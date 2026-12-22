@@ -1,0 +1,23 @@
+$ verify.py
+NYC common interview verified. Union 42, intersection 6.
+NYC linear outer, 3/3 joint, IQ lower in 3. Mean retention in percent 33.37 93.12
+NYC nonlinear outer, 3/3 joint, IQ lower in 3. Mean retention in percent 33.37 93.12
+99 serial controls verified. The additional pass removed 2,887 row occurrences.
+L4 grid verified. Nine unique IQ sessions shared by four IOD budgets.
+T4 nonlinear recommendation counts verified, with different information and projections.
+Serial iq mean and median seconds 0.79 0.712
+Serial ref mean and median seconds 0.979 0.552
+Neutral openings and decision parity verified. All selected checks passed.
+$ proofs/nyc/verify_nyc.py
+linear qualifying 13 point misses 8
+mild qualifying 12 point misses 7
+strong_concave qualifying 42 point misses 37
+strong_convex qualifying 6 point misses 2
+mixed qualifying 13 point misses 9
+Common strict choices and unique favorite verified. Union 42, intersection 6.
+$ proofs/six/verify_partition.py
+Verified 362 witnesses and 83 exclusions. The original bounded answer drops only row 355.
+Row 355 was possible with the range alone. 81 of the stored exclusion proofs use multiple rivals.
+Range possible 481 Final possible 398 Additional exclusions 83
+One rival suffices for 59 No universally sufficient rival for 24
+Impossible online survivors 101

@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v17-guard-14bda86a05e3.log",
+  "log_sha256": "4e5bcf1f6d2bbb6c214cc5a1a6c2ba6a33160fe13b7a0a00a000d01879dedb57",
+  "stage_wall_seconds": 2.2382588969994686,
+  "study": "v17/guard"
+}

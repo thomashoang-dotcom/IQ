@@ -1,0 +1,7 @@
+dataset,protocol,cohort,plan,histories,plain_row_LPs,shared_row_LPs,reduction,fewer,faster
+NYC_2023,last,archive,omit,31,14117,4335,0.6929234256570093,31,31
+NYC_2023,last,archive,reverse,31,11085,4370,0.6057735678845286,31,31
+NYC_2023,last,new,omit,22,10080,3140,0.6884920634920635,22,21
+NYC_2023,last,new,reverse,22,8251,3235,0.6079263119621864,22,22
+NYC_2023,last,all,omit,53,24197,7475,0.691077406290036,53,52
+NYC_2023,last,all,reverse,53,19336,7605,0.6066921803889118,53,53

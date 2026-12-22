@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v19-pruned-f590d8e0d5a9.log",
+  "log_sha256": "09ee73d6b5ce8ad807a6771615646300eb0400f97daad65fc5ad3593a9f44249",
+  "stage_wall_seconds": 8.564251012998284,
+  "study": "v19/pruned"
+}

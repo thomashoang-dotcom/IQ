@@ -1,0 +1,11 @@
+history,arm,reference_count,exact,attempts,tested_exclusions,other_dominated_or_equal,other_above,other_incomparable,finished_exclusions,retained,witnessed,unresolved
+73137-linear,dominance,38,1,241,223,5165,0,0,0,38,38,0
+73137-linear,ceiling,38,1,78,60,3693,0,1635,0,38,38,0
+73137-nonlinear,dominance,41,1,211,206,5179,0,0,0,41,41,0
+73137-nonlinear,ceiling,41,1,59,54,3799,0,1532,0,41,41,0
+73139-linear,dominance,51,1,301,274,5101,0,0,0,51,51,0
+73139-linear,ceiling,51,1,136,109,3543,0,1723,0,51,51,0
+73139-nonlinear,dominance,39,1,234,222,5165,0,0,0,39,39,0
+73139-nonlinear,ceiling,39,1,91,79,4381,0,927,0,39,39,0
+73141-linear,dominance,202,1,409,310,4907,0,0,7,202,202,0
+73141-linear,ceiling,202,1,206,107,3751,0,1359,7,202,202,0

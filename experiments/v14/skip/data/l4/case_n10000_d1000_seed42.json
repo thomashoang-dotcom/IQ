@@ -1,0 +1,167 @@
+{
+  "case": "case_n10000_d1000_seed42",
+  "n": 10000,
+  "d": 1000,
+  "catalog_seed": 1907053146,
+  "numeric_sha256": "074edb505c4e655d01ec85fa0fc3836af644f9d8433ba94a19377562becde870",
+  "range": [
+    0.5,
+    1.5
+  ],
+  "opening": "I am comparing complete records. Importance means the utility gain from an attribute's normalized worst value to its best, with other attributes held fixed. attribute_00872 is more important than attribute_00156. attribute_00156 is more important than attribute_00757. attribute_00872 has diminishing returns across its normalized scale. attribute_00156 has accelerating returns across its normalized scale. attribute_00757 has diminishing returns across its normalized scale. I am unsure about the remaining attributes and I am not supplying exact weights or powers.",
+  "orders": [
+    [
+      872,
+      156
+    ],
+    [
+      156,
+      757
+    ]
+  ],
+  "curvature": [
+    [
+      872,
+      "concave"
+    ],
+    [
+      156,
+      "convex"
+    ],
+    [
+      757,
+      "concave"
+    ]
+  ],
+  "transcript": [
+    {
+      "i": 2762,
+      "j": 7977,
+      "answer": 1
+    },
+    {
+      "i": 825,
+      "j": 2264,
+      "answer": -1
+    },
+    {
+      "i": 1304,
+      "j": 2756,
+      "answer": -1
+    },
+    {
+      "i": 3413,
+      "j": 6109,
+      "answer": 1
+    },
+    {
+      "i": 2331,
+      "j": 9088,
+      "answer": 1
+    },
+    {
+      "i": 5431,
+      "j": 9822,
+      "answer": -1
+    },
+    {
+      "i": 1529,
+      "j": 6938,
+      "answer": 1
+    },
+    {
+      "i": 611,
+      "j": 3819,
+      "answer": -1
+    },
+    {
+      "i": 4703,
+      "j": 4855,
+      "answer": 1
+    },
+    {
+      "i": 7379,
+      "j": 8416,
+      "answer": 1
+    },
+    {
+      "i": 2264,
+      "j": 8507,
+      "answer": 1
+    },
+    {
+      "i": 5372,
+      "j": 9286,
+      "answer": 1
+    },
+    {
+      "i": 837,
+      "j": 5121,
+      "answer": 1
+    },
+    {
+      "i": 996,
+      "j": 7281,
+      "answer": -1
+    }
+  ],
+  "wins": [
+    [
+      2762,
+      7977
+    ],
+    [
+      2264,
+      825
+    ],
+    [
+      2756,
+      1304
+    ],
+    [
+      3413,
+      6109
+    ],
+    [
+      2331,
+      9088
+    ],
+    [
+      9822,
+      5431
+    ],
+    [
+      1529,
+      6938
+    ],
+    [
+      3819,
+      611
+    ],
+    [
+      4703,
+      4855
+    ],
+    [
+      7379,
+      8416
+    ],
+    [
+      2264,
+      8507
+    ],
+    [
+      5372,
+      9286
+    ],
+    [
+      837,
+      5121
+    ],
+    [
+      7281,
+      996
+    ]
+  ],
+  "ties": []
+}

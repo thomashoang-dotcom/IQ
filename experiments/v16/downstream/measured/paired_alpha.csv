@@ -1,0 +1,7 @@
+dataset,stage,truth,left,right,eligible,joint,lower,tie,higher,left_mean,right_mean
+London,cold,linear,verify,all,3,3,3,0,0,0.7287734708857748,0.7489306208850645
+London,cold,linear,verify,range,3,3,2,1,0,0.7287734708857748,0.7408233904195691
+London,new,nonlinear,verify,all,3,3,3,0,0,0.4984199249829863,0.5933376923616686
+London,new,nonlinear,verify,range,3,3,3,0,0,0.4984199249829863,0.5579655003356196
+London,change,linear,verify,all,3,3,3,0,0,0.7023865017742558,0.7489306208850645
+London,change,linear,verify,range,3,3,2,1,0,0.7023865017742558,0.7408233904195691

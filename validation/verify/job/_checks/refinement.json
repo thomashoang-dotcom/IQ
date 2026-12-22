@@ -1,0 +1,14 @@
+{
+  "commands": [
+    "boxes.py --output @out"
+  ],
+  "files": {
+    "refinement/environment.json": "b3c23e997829e8870357760604abe0b2a0b29681e34f02cc0cea4d4c0293b021",
+    "refinement/grid.csv": "2105a59fab363c14ec3c0ce5a56770f9b7ccf307674898b4152498d299645415",
+    "refinement/sharpness.csv": "62f2a655f86552b516c0b88abbb2124cf58b2f41e38b42ff5a381d11cc4af9e3"
+  },
+  "log": "refinement-20bd90104e66.log",
+  "log_sha256": "25c260f135fa5047a0bad5a5c25b8bf7614d9e5fbb18af514d3670cde904cae6",
+  "stage_wall_seconds": 4.232154717999947,
+  "study": "v14/boxes"
+}

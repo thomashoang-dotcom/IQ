@@ -1,0 +1,3 @@
+$ report.py
+NYC23 transfer: verified 108 adaptive runs, 216 outputs and 216 pairs. 14 of 18 paired weight seeds change target membership.
+Community backends ['connected_components_fallback_not_Leiden']

@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v19-delivery-c176ac9154ee.log",
+  "log_sha256": "b417f8736928431591c792509ed1a1aa67806cfc9233b2c80177669dbedd6edf",
+  "stage_wall_seconds": 4.016689063999365,
+  "study": "v19/delivery"
+}

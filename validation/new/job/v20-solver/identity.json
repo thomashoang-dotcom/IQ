@@ -1,0 +1,49 @@
+{
+  "sources": {
+    "v17/groups/bench17.py": "d3ee67e740faa91e260abf5ac18f57677b8f37507a7f2cc856377ca0de38a604",
+    "v17/groups/PLAN.md": "1383af2d8b0551a0fc3cf13133ed53ed1cb00f7712edaefdf4bea6063c1e8fe4",
+    "v16/tree/bench.py": "02b7d07965eb57c69220b8502056ec85ef6db5ec31dc37fc420a3525c98f8daf",
+    "v14/nyc/search.py": "4472579f1c775fad5b75ccac60929fa70d20bfb5f41cc544254800c315683c18",
+    "v14/nyc/check.py": "c6e76aa55075252ca4d02d02cd5166fc3aa78ba85374296e9180ea5d7091272f",
+    "v14/nyc/finish.py": "95805e70c7d102ef7f7c19ffff184fb6588dc78c76ec265f0428603c4636e6c4",
+    "v14/nyc/finish_check.py": "d65ab8559de9566d31f643c4b752f7e5e4bc44d33ab74b2e31731f9d5e0107f1",
+    "v14/nyc/proof/verify.py": "3d9a9546240b71e532ac292f6c0da688a916ddbdfa0f3dcdb2f920808022b408",
+    "v14/nyc/proof/catalog.json": "da4abe889d28fd21571d347fb24f01a6242b0a384deccb2554fa1815ee2c8f90",
+    "v14/nyc/evaluation.json": "af50237bb0161a84ab95d19f16db1baccef1d3dff29ce0997834f628cc2640c8",
+    "v14/nyc/histories.json": "91289f012a7a70558ccff653d522e2a06c9987d4ac83954041bdfcebeb34256a",
+    "v14/batch/data/matrices.npz": "07c0f9268c85b00e6181d21adb4aef6a4e2bc95852f0e4829bca43bb92caf774",
+    "v14/batch/data/histories.json": "a3b9ddc382f5a4826637134e9eee41b6e5c25182b2ba79c9fd1ad206b9eebe7c",
+    "v17/branches/search17.py": "2d10229d897ae9d4fe8f28d8b9b4e07f92b21e67f4162b46860dc3a342f553a3",
+    "v17/branches/audit17.py": "8232c0b8e6ac2096ca398139a9930f18a60dc5dd3c942afefe92f839191a45df",
+    "cert23/verify23.py": "f5af75cdb892e14237593c7617b85c2e9f0c2b3fb42fee3eb34b4c3eeb9a3a14",
+    "v14/batch/verifier.py": "9381663e161ccf20f0bcff27d6f5d186bec8dec39518b5c5b503d1ed087fa92a",
+    "v18/scale/PLAN.md": "0f2174d2e958728ac47d743f96e4b96479f8ca74e6bfd0bb4d11be5813091a72",
+    "v18/scale/measure.py": "f8f446666dc58b77f56f7eec9374fdc2e666030e081ff2132e36b2f8a7533313",
+    "v17/groups/measured/NYC/setup.gz": "99280ecd0a7ccba30163cba1d69fd854bb77fc16dd8765116786afeb47aaf91c",
+    "v17/groups/measured/London/setup.gz": "16d0f80110cfbe43adf0da324709fb7ea5d9c065857e6671618c65d24f8dc898",
+    "v20/solver/run.py": "dbdcfef3d0f959d59cbe38f2f2092250ac7f828bb4abec3bb205a60e648bf35e",
+    "v20/solver/solve.py": "aee9000f62e1a40dbb7555823fe04b02e51626cfb05d4e2a8b2c3fecdeb03530",
+    "v20/solver/kernel.py": "b6b589ffa00f06dc26e167563c549f0a9ab6a467334e688bc2be3d9bedf44c88",
+    "v20/solver/tie20.py": "ae8c6d49bf0f4fb6fcced4960cf667ee0248e1cf1a50056377d1778f0146f49b",
+    "v20/solver/example.json": "655911f16a408980126734882aead3efb69ce2a942e5f3ff9c81e020c7da138b",
+    "v20/solver/PLAN.md": "fdaa4a472e307bb917ddef187f7cb74297b7fde3796498d080ce80f7f060f7f9",
+    "v19/transfer/study.py": "d4e0e2e1187c3520673cd5eb9736717d8b140a37583bf087e343f410aea82f5c",
+    "v19/transfer/solve.py": "064b827ccf5bc581a7b76ca84ffbb015119e1103540ce05dd14b1cbf6fc95f4e",
+    "v18/scale/run.py": "8740a0c5d763c4995272ab5f2adcebf52af9d26e7b3712ab056b23e64e8fbeda"
+  },
+  "host": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "affinity": [
+      0,
+      1,
+      2
+    ],
+    "software": [
+      "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "2.3.5",
+      "1.17.0"
+    ],
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "threads": 1
+  }
+}

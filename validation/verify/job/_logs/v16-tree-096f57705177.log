@@ -1,0 +1,13 @@
+$ run.py --verify
+Verified 73137-linear dominance tree ceiling 38 IDs and all witnesses
+Verified 73137-nonlinear dominance tree ceiling 41 IDs and all witnesses
+Verified 73139-linear dominance tree ceiling 51 IDs and all witnesses
+Verified 73139-nonlinear dominance tree ceiling 39 IDs and all witnesses
+Verified 73141-linear dominance tree ceiling 202 IDs and all witnesses
+Verified 73137-linear tree2 tree32 tree128 38 IDs and all witnesses
+Verified 73137-nonlinear tree2 tree32 tree128 41 IDs and all witnesses
+Verified 73139-linear tree2 tree32 tree128 51 IDs and all witnesses
+Verified 73139-nonlinear tree2 tree32 tree128 39 IDs and all witnesses
+Verified 73141-linear tree2 tree32 tree128 202 IDs and all witnesses
+All checked configurations agree exactly. Paired evaluation: [{'dataset': 'NYC_2024', 'truth': 'linear', 'eligible': 3, 'joint': 3, 'common_alpha': np.float64(0.22681112955367966), 'lower': 0, 'tie': 3, 'higher': 0}, {'dataset': 'NYC_2024', 'truth': 'nonlinear', 'eligible': 3, 'joint': 3, 'common_alpha': np.float64(0.2141513045031387), 'lower': 0, 'tie': 3, 'higher': 0}]
+NYC 2023 pilot verified on 31 distinct entropy histories. Exact IDs agree across all three arms.

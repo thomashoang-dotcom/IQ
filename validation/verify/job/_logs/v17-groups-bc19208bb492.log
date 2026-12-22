@@ -1,0 +1,16 @@
+$ run.py --verify
+Verified NYC 5 distinct histories 6 sessions
+Verified additional 11 distinct histories 12 sessions
+Verified London 4 distinct histories 6 sessions
+NYC dominance 1364 0 0 0 6.84
+NYC median 503 394 169 0 5.354
+NYC threshold 527 455 169 0 5.597
+NYC ceiling 538 0 0 0 4.475
+additional dominance 4200 0 0 0 45.563
+additional median 2512 1707 1239 0 44.353
+additional threshold 2541 1529 1020 0 43.049
+additional ceiling 2330 0 0 0 40.753
+London dominance 351 0 0 0 2.308
+London median 305 61 33 0 2.382
+London threshold 318 68 43 0 2.455
+London ceiling 275 0 0 0 2.318

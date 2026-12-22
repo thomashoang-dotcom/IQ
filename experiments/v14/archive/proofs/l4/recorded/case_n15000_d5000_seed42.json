@@ -1,0 +1,163 @@
+{
+  "case": "case_n15000_d5000_seed42",
+  "n": 15000,
+  "d": 5000,
+  "catalog_seed": 2771611170,
+  "numeric_sha256": "ba91b08f8ee018cb2369c224afff992413fa11fc8a479876a2c84c4915bd26eb",
+  "range": [
+    0.5,
+    1.5
+  ],
+  "opening": "I am comparing complete records. Importance means the utility gain from an attribute's normalized worst value to its best, with other attributes held fixed. attribute_01226 is more important than attribute_04751. attribute_04751 is more important than attribute_03474. attribute_04751 has diminishing returns across its normalized scale. attribute_03474 has diminishing returns across its normalized scale. I am unsure about the remaining attributes and I am not supplying exact weights or powers.",
+  "orders": [
+    [
+      1226,
+      4751
+    ],
+    [
+      4751,
+      3474
+    ]
+  ],
+  "curvature": [
+    [
+      4751,
+      "concave"
+    ],
+    [
+      3474,
+      "concave"
+    ]
+  ],
+  "transcript": [
+    {
+      "i": 8817,
+      "j": 14047,
+      "answer": -1
+    },
+    {
+      "i": 1417,
+      "j": 9935,
+      "answer": 1
+    },
+    {
+      "i": 4285,
+      "j": 8430,
+      "answer": 1
+    },
+    {
+      "i": 163,
+      "j": 3180,
+      "answer": -1
+    },
+    {
+      "i": 12971,
+      "j": 14621,
+      "answer": 1
+    },
+    {
+      "i": 2024,
+      "j": 11168,
+      "answer": -1
+    },
+    {
+      "i": 4772,
+      "j": 8097,
+      "answer": -1
+    },
+    {
+      "i": 11084,
+      "j": 13797,
+      "answer": -1
+    },
+    {
+      "i": 7545,
+      "j": 10966,
+      "answer": 1
+    },
+    {
+      "i": 6965,
+      "j": 10295,
+      "answer": -1
+    },
+    {
+      "i": 2253,
+      "j": 2983,
+      "answer": -1
+    },
+    {
+      "i": 2110,
+      "j": 2759,
+      "answer": -1
+    },
+    {
+      "i": 2663,
+      "j": 10677,
+      "answer": -1
+    },
+    {
+      "i": 2186,
+      "j": 12452,
+      "answer": -1
+    }
+  ],
+  "wins": [
+    [
+      14047,
+      8817
+    ],
+    [
+      1417,
+      9935
+    ],
+    [
+      4285,
+      8430
+    ],
+    [
+      3180,
+      163
+    ],
+    [
+      12971,
+      14621
+    ],
+    [
+      11168,
+      2024
+    ],
+    [
+      8097,
+      4772
+    ],
+    [
+      13797,
+      11084
+    ],
+    [
+      7545,
+      10966
+    ],
+    [
+      10295,
+      6965
+    ],
+    [
+      2983,
+      2253
+    ],
+    [
+      2759,
+      2110
+    ],
+    [
+      10677,
+      2663
+    ],
+    [
+      12452,
+      2186
+    ]
+  ],
+  "ties": []
+}

@@ -1,0 +1,2 @@
+$ run.py --verify
+Passed 16 rational catalogs with 14 distinct, disjoint comparisons each.

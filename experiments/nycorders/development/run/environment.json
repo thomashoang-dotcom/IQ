@@ -1,0 +1,29 @@
+{
+  "source": "IQ_v14_Experiments_and_Proofs.zip / nyc",
+  "files": {
+    "search.py": "4472579f1c775fad5b75ccac60929fa70d20bfb5f41cc544254800c315683c18",
+    "check.py": "c6e76aa55075252ca4d02d02cd5166fc3aa78ba85374296e9180ea5d7091272f",
+    "proof/verify.py": "3d9a9546240b71e532ac292f6c0da688a916ddbdfa0f3dcdb2f920808022b408",
+    "histories.json": "91289f012a7a70558ccff653d522e2a06c9987d4ac83954041bdfcebeb34256a",
+    "proof/catalog.json": "da4abe889d28fd21571d347fb24f01a6242b0a384deccb2554fa1815ee2c8f90",
+    "results/range.json.gz": "d9e62080d2934858c6ca29c2221d8f176adf0a6252f12cf8b12319e394c7dbc8",
+    "proof/nyc_rows.csv": "b9ee5b88ced5f2bebb1b6dbedfd2bd5b0443f552b38f368d0943558d86f585e7"
+  },
+  "cpu": 0,
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "tag": "s84031",
+  "clock": "time.perf_counter, one pinned CPU, shared environment. Timed search includes immediate checks and updates. Excludes preparation, answer collection, stored ID comparison and second replay.",
+  "build_seconds": 0.8131444099999499,
+  "preprocessing": {
+    "range_possible": 5426,
+    "range_kept": 5426,
+    "range_seconds": 2.5486487449998094,
+    "range_lp_seconds": 2.3756532009883813,
+    "exceptional_proofs": 793,
+    "skyline": 85
+  },
+  "range_rows": 5426
+}

@@ -1,0 +1,10 @@
+# Preserve the original bytes of hashed files, including CSV files with CRLF.
+* -text
+*.gz binary
+*.npz binary
+*.pdf binary
+*.png binary
+*.xz binary
+*.ipynb -diff
+experiments/** linguist-vendored=false
+validation/** linguist-generated

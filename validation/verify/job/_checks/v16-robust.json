@@ -1,0 +1,11 @@
+{
+  "commands": [
+    "run.py --verify",
+    "cap.py measured verify 1"
+  ],
+  "files": {},
+  "log": "v16-robust-d0f04a70ed73.log",
+  "log_sha256": "c15c7151ae91ae5ed963b359c1ed2e882fcffd48128fcc504c44fdceef90ae6b",
+  "stage_wall_seconds": 67.5390320760016,
+  "study": "v16/robust"
+}

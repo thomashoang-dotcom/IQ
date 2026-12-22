@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v20-bridge-3db3d39c7638.log",
+  "log_sha256": "48f04681d8f324290331ded43dfb34ee37f466ab014cc25b86ccf59de36661b1",
+  "stage_wall_seconds": 2.8736754589990596,
+  "study": "v20/bridge"
+}

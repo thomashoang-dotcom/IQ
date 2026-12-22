@@ -1,0 +1,15 @@
+{
+  "commands": [
+    "run.py --run --out @out"
+  ],
+  "files": {
+    "v20-close/cases.csv": "e39f4373e2487fb62ec07fad17a8ebdc83044f09323ed5eeb6baa65bdaa26197",
+    "v20-close/first.json.gz": "c38ababbf78b298581592023acd4aca1f744f7f9a2bb1be10ebf23746e7dfd2b",
+    "v20-close/summary.csv": "a6795db2b06d52fa558e9befd3b0d7ac41f1e9d3ffde45c1770d395b8ef23dfe",
+    "v20-close/third.json.gz": "973860982ad55b78e7966fc7774df95153372128c684fde82d6037d24ff0de67"
+  },
+  "log": "v20-close-62203d97355f.log",
+  "log_sha256": "d11641de908692b11e2078f9cdc238f2b4a411d2b63e11095a6c5664b5c547f6",
+  "stage_wall_seconds": 14.168185138998524,
+  "study": "v20/close"
+}

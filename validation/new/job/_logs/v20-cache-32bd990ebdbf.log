@@ -1,0 +1,4 @@
+$ run.py --run --out @out
+London {'build': 1641.5695540000002, 'targets': 57, 'buyer_screen_rows': 9966, 'catalog_rows': 9113, 'both_rows': 8051, 'buyer_screen': 324.27905499999997, 'catalog': 291.276615, 'both': 262.497066, 'payback_batches': 27}
+Dallas {'build': 555.848961, 'targets': 22, 'buyer_screen_rows': 1344, 'catalog_rows': 1111, 'both_rows': 921, 'buyer_screen': 47.7489135, 'catalog': 43.337007, 'both': 34.5481505, 'payback_batches': 43}
+Denver {'build': 561.736188, 'targets': 7, 'buyer_screen_rows': 1420, 'catalog_rows': 728, 'both_rows': 653, 'buyer_screen': 57.158787000000004, 'catalog': 30.49405, 'both': 28.3493135, 'payback_batches': 20}

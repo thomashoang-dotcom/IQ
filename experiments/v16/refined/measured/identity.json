@@ -1,0 +1,9 @@
+{
+ "python": "3.12.16",
+ "workers": 3,
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "code": "a9fb7d4a07e5b58e4a10ca35f0bc8aa307abadfdc5cc7c347d13811acdfc2e19",
+ "search": "f5af75cdb892e14237593c7617b85c2e9f0c2b3fb42fee3eb34b4c3eeb9a3a14",
+ "inputs": "6590038358623776a87d2add6dc14d9c8801bfe6adc5d5bd64eacb156422884f"
+}

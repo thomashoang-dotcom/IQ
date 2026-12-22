@@ -1,0 +1,14 @@
+$ run.py --run --out @out
+nyc 60 of 324
+nyc 120 of 324
+nyc 180 of 324
+nyc 240 of 324
+nyc 300 of 324
+Recheck with protection 7 ordinary misses
+layouts 60 of 243
+layouts 120 of 243
+layouts 180 of 243
+layouts 240 of 243
+243 direct layouts per v20 filter. 14,400 crossed layouts give identical solver inputs and mapped answers.
+NYC 2023 ordinary filters [{'dataset': 'NYC_2023', 'condition': 'clean', 'sessions': 108, 'mean_rows': 50.648148148148145, 'changed_ids': 0, 'covered': 108, 'targets': 504, 'misses': 0}, {'dataset': 'NYC_2023', 'condition': 'abstain', 'sessions': 108, 'mean_rows': 50.4537037037037, 'changed_ids': 0, 'covered': 108, 'targets': 504, 'misses': 0}, {'dataset': 'NYC_2023', 'condition': 'flip', 'sessions': 108, 'mean_rows': 52.898148148148145, 'changed_ids': 0, 'covered': 101, 'targets': 504, 'misses': 13}]
+Protected wrapper retains all targets on all seven ordinary misses.

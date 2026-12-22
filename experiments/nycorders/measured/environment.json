@@ -1,0 +1,61 @@
+{
+  "cpus": [
+    4,
+    5
+  ],
+  "program": "acfb0bea6b21bac841ab35ad6991c5e59b3b99a99dcb31950c663b727e8e7c42",
+  "files": {
+    "search.py": "4472579f1c775fad5b75ccac60929fa70d20bfb5f41cc544254800c315683c18",
+    "check.py": "c6e76aa55075252ca4d02d02cd5166fc3aa78ba85374296e9180ea5d7091272f",
+    "proof/verify.py": "3d9a9546240b71e532ac292f6c0da688a916ddbdfa0f3dcdb2f920808022b408",
+    "proof/catalog.json": "da4abe889d28fd21571d347fb24f01a6242b0a384deccb2554fa1815ee2c8f90",
+    "finish.py": "95805e70c7d102ef7f7c19ffff184fb6588dc78c76ec265f0428603c4636e6c4",
+    "finish_check.py": "d65ab8559de9566d31f643c4b752f7e5e4bc44d33ab74b2e31731f9d5e0107f1",
+    "histories.json": "91289f012a7a70558ccff653d522e2a06c9987d4ac83954041bdfcebeb34256a",
+    "results/range.json.gz": "d9e62080d2934858c6ca29c2221d8f176adf0a6252f12cf8b12319e394c7dbc8",
+    "finish/proofs.json.gz": "77fbab3c9847f09cdc67ad68b31fe3489608881d6a27b386e703bc04b0e3126b"
+  },
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "reps": 3,
+  "smoke": false,
+  "tags": [
+    "73137-linear",
+    "73137-nonlinear",
+    "73139-linear",
+    "73139-nonlinear",
+    "73141-linear"
+  ],
+  "groups": [
+    [
+      [
+        "73141-linear",
+        4
+      ],
+      [
+        "73139-linear",
+        2
+      ]
+    ],
+    [
+      [
+        "73137-linear",
+        0
+      ],
+      [
+        "73137-nonlinear",
+        1
+      ],
+      [
+        "73139-nonlinear",
+        3
+      ]
+    ]
+  ],
+  "order": "reverse stable increasing mean of 4 benefits, both passes",
+  "budget": "1 range and 14 fixed comparisons, no volunteered judgments",
+  "truth": "evaluation only, after execution",
+  "clock": "v14 paired elapsed, excludes reusable preparation and diagnostic relaxation"
+}

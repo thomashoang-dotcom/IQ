@@ -1,0 +1,167 @@
+{
+  "case": "case_n10000_d500_seed42",
+  "n": 10000,
+  "d": 500,
+  "catalog_seed": 934219239,
+  "numeric_sha256": "3618d883313c9dd9d078fc2e0a13b1d363383a88c59a8885cbd4bff6a39d7fe6",
+  "range": [
+    0.5,
+    1.5
+  ],
+  "opening": "I am comparing complete records. Importance means the utility gain from an attribute's normalized worst value to its best, with other attributes held fixed. attribute_00442 is more important than attribute_00157. attribute_00157 is more important than attribute_00140. attribute_00442 has accelerating returns across its normalized scale. attribute_00157 has accelerating returns across its normalized scale. attribute_00140 has accelerating returns across its normalized scale. I am unsure about the remaining attributes and I am not supplying exact weights or powers.",
+  "orders": [
+    [
+      442,
+      157
+    ],
+    [
+      157,
+      140
+    ]
+  ],
+  "curvature": [
+    [
+      442,
+      "convex"
+    ],
+    [
+      157,
+      "convex"
+    ],
+    [
+      140,
+      "convex"
+    ]
+  ],
+  "transcript": [
+    {
+      "i": 5008,
+      "j": 6270,
+      "answer": -1
+    },
+    {
+      "i": 5237,
+      "j": 6962,
+      "answer": -1
+    },
+    {
+      "i": 4526,
+      "j": 4574,
+      "answer": -1
+    },
+    {
+      "i": 8744,
+      "j": 8815,
+      "answer": 1
+    },
+    {
+      "i": 2129,
+      "j": 6219,
+      "answer": 1
+    },
+    {
+      "i": 1804,
+      "j": 5110,
+      "answer": 1
+    },
+    {
+      "i": 3512,
+      "j": 6333,
+      "answer": 1
+    },
+    {
+      "i": 1253,
+      "j": 7396,
+      "answer": -1
+    },
+    {
+      "i": 1507,
+      "j": 7065,
+      "answer": -1
+    },
+    {
+      "i": 2414,
+      "j": 5179,
+      "answer": -1
+    },
+    {
+      "i": 1005,
+      "j": 5424,
+      "answer": 1
+    },
+    {
+      "i": 2081,
+      "j": 2604,
+      "answer": -1
+    },
+    {
+      "i": 2574,
+      "j": 7199,
+      "answer": 1
+    },
+    {
+      "i": 482,
+      "j": 1394,
+      "answer": -1
+    }
+  ],
+  "wins": [
+    [
+      6270,
+      5008
+    ],
+    [
+      6962,
+      5237
+    ],
+    [
+      4574,
+      4526
+    ],
+    [
+      8744,
+      8815
+    ],
+    [
+      2129,
+      6219
+    ],
+    [
+      1804,
+      5110
+    ],
+    [
+      3512,
+      6333
+    ],
+    [
+      7396,
+      1253
+    ],
+    [
+      7065,
+      1507
+    ],
+    [
+      5179,
+      2414
+    ],
+    [
+      1005,
+      5424
+    ],
+    [
+      2604,
+      2081
+    ],
+    [
+      2574,
+      7199
+    ],
+    [
+      1394,
+      482
+    ]
+  ],
+  "ties": []
+}

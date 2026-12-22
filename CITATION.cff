@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact and the accompanying IQ manuscript when using the code, proof records or measurements."
+type: software
+title: "IQ: Interactive Inference Loop Engineering Query for Multi-Dimensional Preference Learning"
+authors:
+  - family-names: Hoang
+    given-names: Thomas
+version: "20"
+keywords:
+  - preference learning
+  - interactive search
+  - query processing
+  - preference elicitation
+  - reproducibility

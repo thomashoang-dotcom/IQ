@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "solver": "highs-ds",
+  "threads": 1,
+  "grid_lps": 1940,
+  "warmup_lps": 4,
+  "seconds": 3.635761919002107,
+  "fixtures": 19
+}

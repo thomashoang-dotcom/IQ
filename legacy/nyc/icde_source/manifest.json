@@ -1,0 +1,22 @@
+{
+  "archived_file_hash_source": "isrl_comparison/linear/linear-full-614b1e2ed22d653d/linear-10000x4/isrl_ea_measurement.json",
+  "commit": "f0d85126d8e664a273ffb1b647891688cad7fe99",
+  "files": {
+    "Code/highRL.py": "0a3b1ad95123a685c495ea1a2a00c711cc0da315aed233ff9abfd4e5adb29562",
+    "Code/lowRL.py": "2a35155dd1126e1c4be365db20da38d050610606a94907cadf4b691bcd0cd83f",
+    "Code/structure/constant.py": "7f4dbab5f206d3ae0701c21d466068011b2fd36d50af01818b0c3d60df65e9eb",
+    "Code/structure/hyperplane.py": "5d34cbc09135dc3b719b292e9be14f3a8fd2e72fa19c644405c33a682a3f7055",
+    "Code/structure/hyperplane_set.py": "fba27e28d2747587449e23e977cd7e73a629e45a5cca033e08c2683ebc762fb0",
+    "Code/structure/others.py": "ca2c818d1c3a09cf8c423e680efe6b548a6e5d78675df724eb9609c3f87c30be",
+    "Code/structure/point.py": "5dc781a71b7e093419dd30018bf67f576a44c31035c5ecdc51b729c5a5f23063",
+    "Code/structure/point_set.py": "f6f161d2c397fa8bc2aa014f23bec81d90e6e69f884eb7959498b230496ceaa4",
+    "Code/structure/rtree.py": "18a70698f53d6cc41b270dcd4b585f17b25ee7a371d81ebc45e0a31e9d2a7c41"
+  },
+  "notebook": "IOD_Interactive_Search_Comparison_Full.ipynb, cell 20, comparison_blob",
+  "notebook_adapter_sha256": {
+    "isrl_adapter.py": "09534befeee9d7a6bcb920e0378cb758f1c01d624fd0139b79bb5999078fc4b8",
+    "isrl_feature_adapter.py": "642e9730829fd569ee23a0bd97379634278bf7a4243bc5f60f9ac8c31b115516"
+  },
+  "notebook_archive_sha256": "f59a93567d5c47d1b34f4bc03ff6f4cd18b45837cad03f5d519555d0f3989271",
+  "upstream": "https://github.com/WANGWC1996/2025ICDE-Interactive-Search-with-Reinforcement-Learning"
+}

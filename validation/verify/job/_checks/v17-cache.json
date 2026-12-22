@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v17-cache-db61f97e7ade.log",
+  "log_sha256": "952f66d895f49cca9955237ee76967ac5f7f58fbd877adf73d9af13141aeeffe",
+  "stage_wall_seconds": 9.301092296998831,
+  "study": "v17/cache"
+}

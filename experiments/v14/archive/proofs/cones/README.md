@@ -1,0 +1,11 @@
+# A catalog condition independent of question selection
+
+Run `python verify_cones.py` from this folder. An optional first argument supplies the serial ZIP. The index groups cases by SHA-256 of the visible little-endian binary64 matrix in row order. Each matrix occurs in two main and five stress sessions. The seven uses share the same rows. They do not yield seven independent catalogs. The file `recorded.json` stores the corresponding opening condition, range, signed choices and archived counts. Each record has fourteen strict, acyclic comparison orientations. The checker also confirms the neutral opening and the full retained count.
+
+## Exact positive solution
+
+Each NPZ contains a stored matrix X and an integer array B. Set B0 = B / 10^12 and G = 11ᵀ + I/20, where 1 is the vector of ones. We want a strictly positive matrix C with X C = G. Unit powers suffice. To propose B0 one can first find a strictly positive vector v with X v = 1, then add one twentieth of a right inverse of X to v 1ᵀ. If any entries fail positivity, one can instead maximize the minimum coefficient for each right-hand side of G by linear programming. The saved rounded proposals are sufficient to check the proof independently of the search.
+
+The checker expresses X as an integer matrix divided by a common power of two and evaluates E = X B0 − G exactly. All norms here are maximum absolute row sums. The inverse of G is 20(I − 11ᵀ/(n + 1/20)), whose norm is below 40. Therefore η = 40 ‖E‖ bounds ‖G⁻¹ E‖. When η < 1, C = B0 (I + G⁻¹ E)⁻¹ solves the equation exactly and ‖C − B0‖ ≤ ‖B0‖ η / (1 − η). This last upper bound is strictly below the smallest entry of B0. The printed columns give η, the smallest coefficient and the bound on the correction as exact fractions.
+
+The equation concerns the cone of unnormalized scores. Normalizing a positive coefficient vector divides all scores by a common positive scalar and preserves both rank and multiplicative membership. A strict ordering that extends a weak comparison is compatible with it. The arbitrary-ranking conclusion assumes no further restrictions beyond the range, simplex and supported comparison constraints. It does not extend automatically to the volunteered L4 opening judgments.

@@ -1,0 +1,19 @@
+{
+ "protocol":"NYC23-transfer-1",
+ "matrix_sha256":"0a6c68a032e19d96af75205321ab3b75f137284c261315277e25118f97ce5172",
+ "prior_use":"2023 held-out utility diagnostic using frozen 2024 empirical midranks. Here the 128 disjoint parcels constitute the entire interactive catalog.",
+ "policy_sha256":"fc1d3b238f4b2b3db404417cd4cbf1ab2a54bc5b5db08e7729aa16946f53b6b2",
+ "seed_policy":"18 independent PCG64 seeds. Draw weight vector Dirichlet(1,1,1,1) then 4 uniforms on [0.5,1.5). Paired linear truth uses same weights with powers fixed at one. Learner seed 8010000+block_index (0 based) shared by arms and truth families, separate from user RNG. One random trajectory per profile.",
+ "seeds":[912001,912002,912003,912004,912005,912006,912007,912008,912009,912010,912011,912012,912013,912014,912015,912016,912017,912018],
+ "truths":["linear","nonlinear"],
+ "arms":["reinforce","entropy","random"],
+ "arm_protocol":"Frozen IQ-Full checkpoint and common adaptive proposer. Up to 32 unasked pairs from all 128 rows. Each selector observes its own simulated replies. Rotate arm order by session index. Basic template wording, no volunteered judgements, fixed graph fallback. No retraining.",
+ "opening":"I am comparing properties and have not stated any definite priorities yet.",
+ "range_answer":"All my attribute powers lie between 0.5 and 1.5.",
+ "charged":"1 range and 14 pair responses. A wins +1, B wins -1, ties zero.",
+ "epsilon":0.05,
+ "absolute_tolerance":1e-12,
+ "evaluation":"Primary mean point F1, paired by 18 weight seeds and split by truth. Secondary recall, precision, size, full coverage and hit counts, empirical union, regret, held-out 512 random uniform probes per seed, model error and optimizer counts. Alpha only on jointly complete pairs, 1e-12 absolute ties. Use stable row order to break score ties. No target access before evaluation except simulator choices.",
+ "timing":"Two independent CPU processes, one thread each, resident inputs. Freeze learner and policy. Warm point and empirical timing as in v14 acquisition. No data load, simulation wait, independent verification, summary or I/O.",
+ "preflight":"One run per arm on a disjoint synthetic 4D 128-row catalog using PCG64 seed 371221, then resume-by-case check."
+}

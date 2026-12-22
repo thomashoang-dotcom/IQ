@@ -1,0 +1,212 @@
+{
+  "stress_500d_s84031_linear": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "true_targets": 128,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 2.5593745999999555,
+    "coverage_valid": true
+  },
+  "stress_500d_s84031_mild": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "true_targets": 128,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 2.5336774510001305,
+    "coverage_valid": true
+  },
+  "stress_500d_s84031_mixed": {
+    "precision": 0.96875,
+    "recall": 1.0,
+    "true_targets": 124,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.9018721889999597,
+    "coverage_valid": true
+  },
+  "stress_500d_s84031_strong_concave": {
+    "precision": 0.59375,
+    "recall": 1.0,
+    "true_targets": 76,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 2.444800449000013,
+    "coverage_valid": true
+  },
+  "stress_500d_s84031_strong_convex": {
+    "precision": 0.140625,
+    "recall": 1.0,
+    "true_targets": 18,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 4.105138507999982,
+    "coverage_valid": true
+  },
+  "synthetic_high_dim_500d_n128_structured_linear_s73137_neutral": {
+    "precision": 0.96875,
+    "recall": 1.0,
+    "true_targets": 124,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.002308006000021,
+    "coverage_valid": true
+  },
+  "synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral": {
+    "precision": 0.9765625,
+    "recall": 1.0,
+    "true_targets": 125,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 2.355765087000009,
+    "coverage_valid": true
+  },
+  "stress_500d_s84037_linear": {
+    "precision": 0.25,
+    "recall": 1.0,
+    "true_targets": 32,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.4612400040000466,
+    "coverage_valid": true
+  },
+  "stress_500d_s84037_mild": {
+    "precision": 0.2578125,
+    "recall": 1.0,
+    "true_targets": 33,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 4.3217547999997805,
+    "coverage_valid": true
+  },
+  "stress_500d_s84037_mixed": {
+    "precision": 0.2734375,
+    "recall": 1.0,
+    "true_targets": 35,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.391404159999638,
+    "coverage_valid": true
+  },
+  "stress_500d_s84037_strong_concave": {
+    "precision": 0.5625,
+    "recall": 1.0,
+    "true_targets": 72,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.3952971120002076,
+    "coverage_valid": true
+  },
+  "stress_500d_s84037_strong_convex": {
+    "precision": 0.1484375,
+    "recall": 1.0,
+    "true_targets": 19,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.331969708000088,
+    "coverage_valid": true
+  },
+  "synthetic_high_dim_500d_n128_structured_linear_s73139_neutral": {
+    "precision": 0.125,
+    "recall": 1.0,
+    "true_targets": 16,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 4.245773916999951,
+    "coverage_valid": true
+  },
+  "synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral": {
+    "precision": 0.078125,
+    "recall": 1.0,
+    "true_targets": 10,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 2.89744117500004,
+    "coverage_valid": true
+  },
+  "stress_500d_s84047_linear": {
+    "precision": 0.046875,
+    "recall": 1.0,
+    "true_targets": 6,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.370852523999929,
+    "coverage_valid": true
+  },
+  "stress_500d_s84047_mild": {
+    "precision": 0.046875,
+    "recall": 1.0,
+    "true_targets": 6,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.3331593910002084,
+    "coverage_valid": true
+  },
+  "stress_500d_s84047_mixed": {
+    "precision": 0.0703125,
+    "recall": 1.0,
+    "true_targets": 9,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 4.974191031999908,
+    "coverage_valid": true
+  },
+  "stress_500d_s84047_strong_concave": {
+    "precision": 0.125,
+    "recall": 1.0,
+    "true_targets": 16,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.207358643000134,
+    "coverage_valid": true
+  },
+  "stress_500d_s84047_strong_convex": {
+    "precision": 0.03125,
+    "recall": 1.0,
+    "true_targets": 4,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 4.913337580999723,
+    "coverage_valid": true
+  },
+  "synthetic_high_dim_500d_n128_structured_linear_s73141_neutral": {
+    "precision": 0.0625,
+    "recall": 1.0,
+    "true_targets": 8,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 4.460641243000055,
+    "coverage_valid": true
+  },
+  "synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral": {
+    "precision": 0.0546875,
+    "recall": 1.0,
+    "true_targets": 7,
+    "missed_targets": 0,
+    "returned": 128,
+    "epsilon": 0.05,
+    "output_seconds": 3.148961381999925,
+    "coverage_valid": true
+  }
+}

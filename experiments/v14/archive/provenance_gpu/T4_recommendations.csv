@@ -1,0 +1,46 @@
+truth_family,case_id,n_tuples,n_attributes,method,status,stop_reason,charged_turns,comparisons,volunteered_judgments,recommendation_id,regret,hit,training_status,training_seconds,candidate_count,effective_dimensions,feature_dimensions,online_seconds,runtime_scope
+linear,linear-5000x4,5000,4,New system v4,ok,question_cap,15,14,,619,0,True,,,,,,9.833662843000639,interaction through point output
+linear,linear-5000x4,5000,4,ISRL AA (bounded candidates),ok,native_box,13,13,,619,0,True,trained,18.963955455999894,20,4,,0.05513253200115287,inference through point output
+linear,linear-5000x4,5000,4,ISRL EA (bounded candidates),failed,no_training_updates,,,,,,False,no_training_updates,6.7423197780008195,20,4,,,inference through point output
+linear,linear-10000x4,10000,4,New system v4,ok,question_cap,15,14,,1117,0.05485606288998938,False,,,,,,9.384954799999832,interaction through point output
+linear,linear-10000x4,10000,4,ISRL AA (bounded candidates),ok,turn_cap,15,15,,8549,0,True,trained,33.111778640999546,32,4,,0.0920361549979134,inference through point output
+linear,linear-10000x4,10000,4,ISRL EA (bounded candidates),ok,native_exact,4,4,,8549,0,True,trained,13.392286212998442,32,4,,0.0362466869992204,inference through point output
+linear,linear-15000x4,15000,4,New system v4,ok,question_cap,15,14,,12967,0.004020139530841157,True,,,,,,10.320874049999475,interaction through point output
+linear,linear-15000x4,15000,4,ISRL AA (bounded candidates),ok,native_box,14,14,,6407,0,True,trained,19.87846203400113,24,4,,0.0709724219977943,inference through point output
+linear,linear-15000x4,15000,4,ISRL EA (bounded candidates),ok,native_exact,0,0,,12967,0.004020139530841157,True,trained,0.656524600000921,24,4,,0.003598487999624922,inference through point output
+linear,linear-5000x20,5000,20,New system v4,ok,question_cap,15,14,,3384,0,True,,,,,,10.621638178001376,interaction through point output
+linear,linear-5000x20,5000,20,ISRL AA (bounded candidates),ok,turn_cap,15,15,,3762,0.24183131436765867,False,trained_partial,180.0015372400012,97,20,,2.5717897029990127,inference through point output
+linear,linear-5000x20,5000,20,"ISRL EA (grouped features, bounded candidates)",ok,candidate_pool_terminal,7,7,,3453,0.14607513110201925,False,trained,30.28816648099928,35,4,,0.10301984199941217,inference through point output
+linear,linear-10000x20,10000,20,New system v4,ok,question_cap,15,14,,5554,0.050214683013453144,False,,,,,,10.084726794000744,interaction through point output
+linear,linear-10000x20,10000,20,ISRL AA (bounded candidates),ok,turn_cap,15,15,,6370,0.04191481350863575,True,trained_partial,180.00209292600084,91,20,,3.0233333430023777,inference through point output
+linear,linear-10000x20,10000,20,"ISRL EA (grouped features, bounded candidates)",ok,projected_model_exact,5,5,,8012,0.03624862828771714,True,trained,29.136829187998956,38,4,,0.13738516699777392,inference through point output
+linear,linear-15000x20,15000,20,New system v4,ok,question_cap,15,14,,3013,0.1962703954261157,False,,,,,,9.574655930000517,interaction through point output
+linear,linear-15000x20,15000,20,ISRL AA (bounded candidates),ok,turn_cap,15,15,,4110,0.017866731463337174,True,trained_partial,180.0019520980004,95,20,,1.8418726739964768,inference through point output
+linear,linear-15000x20,15000,20,"ISRL EA (grouped features, bounded candidates)",ok,projected_model_exact,7,7,,4110,0.017866731463337174,True,trained,38.5576811739993,41,4,,0.12791839100100333,inference through point output
+continuous_power,case_n5000_d500_seed42,5000,500,v4,ok,question_cap,15,14,5,3068,0.004898165911200997,True,,,,,,48.63721823800006,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n5000_d500_seed42,5000,500,ISRL AA (linear model),ok,native_box,12,12,0,1947,0.007509524689693515,True,,15.780112381000436,54,,4,0.1275124740022875,online point inference; projection separate
+continuous_power,case_n5000_d500_seed42,5000,500,ISRL EA (linear model),ok,linear_model_terminal,5,5,0,3510,0.011033768460188095,True,,9.17003041099997,54,,4,0.0910881670024537,online point inference; projection separate
+continuous_power,case_n5000_d1000_seed42,5000,1000,v4,ok,question_cap,15,14,5,3617,0.02722502186230119,True,,,,,,58.78311106500041,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n5000_d1000_seed42,5000,1000,ISRL AA (linear model),ok,native_box,10,10,0,3617,0.02722502186230119,True,,4.9491204189998825,34,,4,0.1096495390011114,online point inference; projection separate
+continuous_power,case_n5000_d1000_seed42,5000,1000,ISRL EA (linear model),ok,linear_model_terminal,2,2,0,3617,0.02722502186230119,True,,3.0202091379997,34,,4,0.025050175998330815,online point inference; projection separate
+continuous_power,case_n5000_d5000_seed42,5000,5000,v4,ok,question_cap,15,14,5,4959,0,True,,,,,,121.80842034299985,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n5000_d5000_seed42,5000,5000,ISRL AA (linear model),ok,native_box,11,11,0,4959,0,True,,5.029972369000461,34,,4,0.0778095720015699,online point inference; projection separate
+continuous_power,case_n5000_d5000_seed42,5000,5000,ISRL EA (linear model),ok,linear_model_terminal,6,6,0,4959,0,True,,6.35202321900033,34,,4,0.08286627500274335,online point inference; projection separate
+continuous_power,case_n10000_d500_seed42,10000,500,v4,ok,question_cap,15,14,5,7007,0.01189036629454105,True,,,,,,55.949061626999764,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n10000_d500_seed42,10000,500,ISRL AA (linear model),ok,native_box,13,13,0,754,0.010635190420294928,True,,8.932721707000383,53,,4,0.2465797730073973,online point inference; projection separate
+continuous_power,case_n10000_d500_seed42,10000,500,ISRL EA (linear model),ok,linear_model_terminal,4,4,0,1709,0.010233787357236495,True,,6.227865420001763,53,,4,0.09742222099885112,online point inference; projection separate
+continuous_power,case_n10000_d1000_seed42,10000,1000,v4,ok,question_cap,15,14,5,9079,0.033738379370979406,True,,,,,,73.46396880300017,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n10000_d1000_seed42,10000,1000,ISRL AA (linear model),ok,native_box,10,10,0,4096,0.03240094109169294,True,,6.573714592001124,34,,4,0.062096174000544124,online point inference; projection separate
+continuous_power,case_n10000_d1000_seed42,10000,1000,ISRL EA (linear model),ok,linear_model_terminal,2,2,0,5795,0.01623727979412368,True,,1.3334780679997493,34,,4,0.021419811997475335,online point inference; projection separate
+continuous_power,case_n10000_d5000_seed42,10000,5000,v4,ok,question_cap,15,14,5,2189,0.0012427761121089,True,,,,,,175.89760129000024,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n10000_d5000_seed42,10000,5000,ISRL AA (linear model),ok,native_box,9,9,0,1980,0.059576799733587954,False,,8.05820419200063,37,,4,0.060223197999221156,online point inference; projection separate
+continuous_power,case_n10000_d5000_seed42,10000,5000,ISRL EA (linear model),ok,linear_model_terminal,1,1,0,4380,0.06391743220642339,False,,0.6264108979994489,37,,4,0.011216988999876776,online point inference; projection separate
+continuous_power,case_n15000_d500_seed42,15000,500,v4,ok,question_cap,15,14,5,2869,0,True,,,,,,62.233485813000016,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n15000_d500_seed42,15000,500,ISRL AA (linear model),ok,turn_cap,15,15,0,9355,0.0769023936122768,False,,9.48835857800077,43,,4,0.21880518600301002,online point inference; projection separate
+continuous_power,case_n15000_d500_seed42,15000,500,ISRL EA (linear model),ok,linear_model_terminal,1,1,0,9355,0.0769023936122768,False,,0.7030313209997985,43,,4,0.011798010000347858,online point inference; projection separate
+continuous_power,case_n15000_d1000_seed42,15000,1000,v4,ok,question_cap,15,14,4,7815,0,True,,,,,,85.34247737600026,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n15000_d1000_seed42,15000,1000,ISRL AA (linear model),ok,native_box,11,11,0,7815,0,True,,6.86457554899971,46,,4,0.16998939799850632,online point inference; projection separate
+continuous_power,case_n15000_d1000_seed42,15000,1000,ISRL EA (linear model),ok,linear_model_terminal,7,7,0,7815,0,True,,5.836532740999246,46,,4,0.11862474300141912,online point inference; projection separate
+continuous_power,case_n15000_d5000_seed42,15000,5000,v4,ok,question_cap,15,14,4,14151,0.004674770009757615,True,,,,,,230.8297855159999,"legacy preprocessing, fitting, and both membership outputs"
+continuous_power,case_n15000_d5000_seed42,15000,5000,ISRL AA (linear model),ok,native_box,11,11,0,14703,0.062291263518639076,False,,6.257205944999441,32,,4,0.06644726400008949,online point inference; projection separate
+continuous_power,case_n15000_d5000_seed42,15000,5000,ISRL EA (linear model),ok,linear_model_terminal,1,1,0,13815,0.10350326797196971,False,,0.589001278998694,32,,4,0.010172436999710044,online point inference; projection separate

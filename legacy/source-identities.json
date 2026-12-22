@@ -1,0 +1,47 @@
+{
+  "iod": {
+    "notebook": {
+      "filename": "IOD_New_System_Complete_Updated_v4(4).ipynb",
+      "sha256": "d335627ed546c25f2c7b59df81e8c82ed94e14dd6116140f4ae4d879ffa9d149"
+    },
+    "archive": {
+      "filename": "iod_complete_updated_v4_results.zip",
+      "sha256": "404f8f8731f2812955e00c04dab6c7577d7de355f5337e922b603c741f56884e"
+    },
+    "joint_source_manifest_sha256": "d7008b8256618624f617a6c560ba2a1fd690f73bc0c04cdfaeb7172958cf3976"
+  },
+  "isrl": {
+    "notebook": {
+      "filename": "IOD_Interactive_Search_Comparison_Full.ipynb",
+      "sha256": "bafce490889256db2ad1159db89873006513b35548260bae011622e0349406c3"
+    },
+    "archive": {
+      "filename": "iod_full_comparison_results.zip",
+      "sha256": "35c2583eccf6b00f784e70a860a910d4fdebcf5af6fe89364f25bc2b0f22c451"
+    },
+    "embedded_zip_sha256": "f59a93567d5c47d1b34f4bc03ff6f4cd18b45837cad03f5d519555d0f3989271",
+    "joint_source_manifest_sha256": "d7008b8256618624f617a6c560ba2a1fd690f73bc0c04cdfaeb7172958cf3976"
+  },
+  "serial": {
+    "notebook": {
+      "filename": "IQ_AMPLe_Three_Experiments_Colab (1)(1).ipynb",
+      "sha256": "86266c794af0a56d1bab7c0fe5a12a951c825a2f3a1840bc40e59a23ba612532"
+    },
+    "archive": {
+      "filename": "iq_ample_v1_full_all_results (1).zip",
+      "sha256": "9adecdb8aea8830af911a47b106823e26bfac0d4f62b64e2a6e5922b96f095d3"
+    },
+    "embedded_zip_sha256": "5b75edd31bb51c2b97cc7da4a1fb31599f4e33471025917b8a218a346499524f"
+  },
+  "nyc": {
+    "notebook": {
+      "filename": "IQ_NYC_2024_Full_Scale (1)(1).ipynb",
+      "sha256": "ab5f8fbd7180f8176b3bff76c0e4347fdac475f2120f591aafa883e63233bf56"
+    },
+    "archive": {
+      "filename": "nyc-full-4db68d0289e1e82fb5b8-results(4).zip",
+      "sha256": "d89cb0f5fdbe98b01c6573939d17634b4171b43c694c7401c59e617257f87c08"
+    },
+    "embedded_zip_sha256": "7a969283b4d7141ec82d71073c2bc34f676af34cf4ab09124e2828b6ed28c3e7"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "report.py"
+  ],
+  "files": {},
+  "log": "check-transfer-ff88144c8a14.log",
+  "log_sha256": "b165fa565c9e8e887f27320c188e0f5862b10825bfd35cf744d9d220e00fc6f2",
+  "stage_wall_seconds": 1.0765649509994546,
+  "study": "transfer"
+}

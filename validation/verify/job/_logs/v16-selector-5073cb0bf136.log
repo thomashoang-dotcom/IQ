@@ -1,0 +1,3 @@
+$ run.py --verify
+Audited 98 distinct adaptive proof records, unresolved rows 0
+Verified selector data and tables: 1080 output records, 1620 paired rows

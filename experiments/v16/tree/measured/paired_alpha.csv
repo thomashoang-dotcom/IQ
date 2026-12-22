@@ -1,0 +1,3 @@
+dataset,truth,eligible,joint,common_alpha,lower,tie,higher
+NYC_2024,linear,3,3,0.22681112955367966,0,3,0
+NYC_2024,nonlinear,3,3,0.2141513045031387,0,3,0

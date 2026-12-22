@@ -1,0 +1,23 @@
+{
+  "cpu": [
+    8
+  ],
+  "model": "AMD EPYC 9V74 80-Core Processor",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "scipy": "1.17.0",
+  "sources": {
+    "cache": "0941e582df90d82cede189f1531e68d8cf41ceef06a0ad57f2e14659ff503864",
+    "driver": "bfaad0f9a0725c18736d3092250b60a6bd3108dafb5ee714aae48ec687ba6df8",
+    "v14/acquisition/engine/utility_compare/joint_learner.py": "23653f97507e54d356acc3d471e15d429aabfb6d98e4b1b33f24d376ae96c108",
+    "v14/batch/batch.py": "08a2e0ff5987a0ed4a4d9bb58b2918cf9df125328252fc608171c7d77818efac",
+    "v14/batch/data/hashes.json": "152272b0f9532df08e902158e5e722abb473f60cbc9250983c6269aa3b3db911",
+    "v14/batch/downstream.py": "cdcc7fdb142e377f200a3314fd473f5b452fe648a063a03a0caa34c9f671b954",
+    "v14/batch/verifier.py": "9381663e161ccf20f0bcff27d6f5d186bec8dec39518b5c5b503d1ed087fa92a",
+    "v16/downstream/PLAN.md": "0c0e0a0a5bf41371d27522c67d6a4381fc34b5b63d03e0679508073fb88485c3",
+    "v16/downstream/measure.py": "835b5ac7863041909ba4d8b1aeff2ea6aa1792c00ff32b5578e6b55417f2c983",
+    "v16/downstream/proofs.py": "272d357452eb8c874e5cf944b47c3d15e6f58d21a7e97d4eb91ba4cdcc562aa2"
+  },
+  "threads": 1
+}

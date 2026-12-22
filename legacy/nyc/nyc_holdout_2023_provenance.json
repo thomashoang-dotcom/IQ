@@ -1,0 +1,112 @@
+{
+  "catalog_year": 2024,
+  "counts_by_borough": {
+    "bronx": {
+      "area_year_eligible_2023": 3270,
+      "class_eligible_2023": 3385,
+      "dated_2023": 5920,
+      "dated_2024": 6203,
+      "price_eligible_2023": 1902,
+      "single_qualifying_sale_2023": 1799,
+      "unit_eligible_2023": 3272
+    },
+    "brooklyn": {
+      "area_year_eligible_2023": 10173,
+      "class_eligible_2023": 10758,
+      "dated_2023": 21635,
+      "dated_2024": 21994,
+      "price_eligible_2023": 4822,
+      "single_qualifying_sale_2023": 4647,
+      "unit_eligible_2023": 10176
+    },
+    "manhattan": {
+      "area_year_eligible_2023": 261,
+      "class_eligible_2023": 291,
+      "dated_2023": 17009,
+      "dated_2024": 17379,
+      "price_eligible_2023": 163,
+      "single_qualifying_sale_2023": 161,
+      "unit_eligible_2023": 261
+    },
+    "queens": {
+      "area_year_eligible_2023": 13686,
+      "class_eligible_2023": 14135,
+      "dated_2023": 24256,
+      "dated_2024": 25003,
+      "price_eligible_2023": 7056,
+      "single_qualifying_sale_2023": 6636,
+      "unit_eligible_2023": 13690
+    },
+    "staten_island": {
+      "area_year_eligible_2023": 5946,
+      "class_eligible_2023": 6024,
+      "dated_2023": 7591,
+      "dated_2024": 7664,
+      "price_eligible_2023": 3574,
+      "single_qualifying_sale_2023": 3401,
+      "unit_eligible_2023": 5959
+    }
+  },
+  "distinct_bbl_all_2024_sales": 63466,
+  "excluded_due_to_any_2024_sale": 1324,
+  "exclusion": "Exclude every BBL with any dated 2024 sale in the five raw city workbooks.",
+  "filters": "Same as 2024; transaction and latest eligible year built are 2023.",
+  "independent_2023_pool": 15320,
+  "landing_page": "https://www.nyc.gov/site/finance/property/property-annualized-sales-update.page",
+  "normalization": "Midranks against the entire frozen 2024 eligible catalog for all four features, complementing price. Never refit on 2023.",
+  "ordering": "Sort by SHA-256 of ASCII 'IQ-NYC-independent-holdout-2023-v1|' plus BBL, then BBL. Use the first 128.",
+  "purpose": "Offline evaluation of the fitted utility on separate parcels",
+  "sample_count": 128,
+  "sample_counts_by_borough_code": {
+    "1": 2,
+    "2": 14,
+    "3": 38,
+    "4": 38,
+    "5": 36
+  },
+  "sample_csv_sha256": "a95903c5336efb6c242cc20056912b3f35163465fba488adf4ff57ea92944b30",
+  "single_qualifying_sale_2023": 16644,
+  "source_year": 2023,
+  "workbooks": {
+    "2023_bronx.xlsx": {
+      "sha256": "8693c76f2c4db4737a625ed7e96e07039973116d96a089b39cdf685409297617",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2023/2023_bronx.xlsx"
+    },
+    "2023_brooklyn.xlsx": {
+      "sha256": "a96b0f9a4417e549e63080e2186f91a19e751e10ef03833d92e10245c8715129",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2023/2023_brooklyn.xlsx"
+    },
+    "2023_manhattan.xlsx": {
+      "sha256": "fba9da2ebf2f71dc9f25d04c3d74787ea200517cd5d6e9620b6c6b5cadb3c766",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2023/2023_manhattan.xlsx"
+    },
+    "2023_queens.xlsx": {
+      "sha256": "920965914abdbdb163abaa2dfc9a630b79df48def3bb69c1ba1b30b024c3a594",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2023/2023_queens.xlsx"
+    },
+    "2023_staten_island.xlsx": {
+      "sha256": "a1785db4a860715e66e9372f1d9b3583dae5c22434e3852ad71c2a018c57f7e1",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2023/2023_staten_island.xlsx"
+    },
+    "2024_bronx.xlsx": {
+      "sha256": "4b41940de31648afd59e6e420f83e5b00f29a520745922586b0f29a780703806",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2024/2024_bronx.xlsx"
+    },
+    "2024_brooklyn.xlsx": {
+      "sha256": "89dcea93331548d7798e2b57808633e581a5cc6e20a9ccac2c14ed0e79c70ab4",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2024/2024_brooklyn.xlsx"
+    },
+    "2024_manhattan.xlsx": {
+      "sha256": "ad56ec6e2139cd6b3873b296ea78af41f88448cdac844aabcfb9fdbe711981db",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2024/2024_manhattan.xlsx"
+    },
+    "2024_queens.xlsx": {
+      "sha256": "2a4dd2e74b663a5326463a1caa60b69c8a88164600e2c62f2992121a61a128b4",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2024/2024_queens.xlsx"
+    },
+    "2024_staten_island.xlsx": {
+      "sha256": "714771206bed91540cfa71141cd04603b08ab7267955885676a8cf5b0bcc934f",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/annualized-sales/2024/2024_staten_island.xlsx"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+dataset,truth,left,right,eligible,joint,alpha_left,alpha_right,lower,tied,higher
+London,linear,verify,range,3,3,0.7287734708857748,0.7408233904195691,2,1,0
+London,linear,verify,all,3,3,0.7287734708857748,0.7489306208850645,3,0,0

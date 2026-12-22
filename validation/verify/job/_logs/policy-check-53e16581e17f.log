@@ -1,0 +1,21 @@
+$ certify.py @out --check
+london_london_n500_structured_linear_s73137_neutral [130, 41, 241, 51, 130, 0]
+london_london_n500_structured_linear_s73139_neutral [85, 35, 38, 26, 85, 0]
+london_london_n500_structured_linear_s73141_neutral [3, 10, 10, 3, 3, 0]
+london_london_n500_structured_nonlinear_s73137_neutral [130, 127, 248, 51, 130, 0]
+london_london_n500_structured_nonlinear_s73139_neutral [85, 35, 383, 26, 85, 0]
+london_london_n500_structured_nonlinear_s73141_neutral [1, 4, 11, 3, 1, 0]
+uci_dallas_n500_structured_linear_s73137_neutral [72, 3, 160, 61, 72, 0]
+uci_dallas_n500_structured_linear_s73139_neutral [70, 111, 139, 73, 70, 0]
+uci_dallas_n500_structured_linear_s73141_neutral [63, 101, 143, 95, 93, 0]
+uci_dallas_n500_structured_nonlinear_s73137_neutral [72, 83, 78, 61, 72, 0]
+uci_dallas_n500_structured_nonlinear_s73139_neutral [66, 6, 119, 73, 66, 0]
+uci_dallas_n500_structured_nonlinear_s73141_neutral [134, 19, 153, 95, 122, 0]
+uci_denver_n500_structured_linear_s73137_neutral [151, 45, 255, 117, 151, 0]
+uci_denver_n500_structured_linear_s73139_neutral [247, 6, 165, 171, 247, 0]
+uci_denver_n500_structured_linear_s73141_neutral [11, 11, 164, 6, 11, 0]
+uci_denver_n500_structured_nonlinear_s73137_neutral [151, 45, 257, 117, 151, 0]
+uci_denver_n500_structured_nonlinear_s73139_neutral [224, 0, 165, 171, 224, 0]
+uci_denver_n500_structured_nonlinear_s73141_neutral [11, 11, 179, 6, 11, 0]
+$ report.py @out
+24 cases, 492 arm/output records, 330 paired outcomes verified

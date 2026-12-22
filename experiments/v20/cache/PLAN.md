@@ -1,0 +1,3 @@
+# Comparing three plans on a return request
+
+Use the same nine six-feature rental inputs and refits as in the two-visit delivery experiment. These requests trust the signed answers and narrow the interval from [0.5,1.5] to [1,1.5]. Compare the original buyer cache plus fresh 16-rival screen, a precomputed catalog-only range mask and its intersection with the buyer cache. Construct one new range mask per matrix and record that cost separately. After one warm-up per plan, rotate all six possible orders per input on one CPU. Check the reports against a complete set of serialized records and require coverage. Compute conditional payback in repeats of the identical three requests per city, holding all inputs including normalization fixed. No human time is observed.

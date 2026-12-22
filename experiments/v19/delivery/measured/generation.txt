@@ -1,0 +1,66 @@
+London_73137 0 all=401.9 screen=335.7 verify+screen=954.2
+London_73137 1 all=396.9 verify+screen=948.3 screen=347.3
+London_73137 2 screen=392.3 all=396.3 verify+screen=906.9
+London_73137 3 screen=516.8 verify+screen=901.8 all=381.6
+London_73137 4 verify+screen=1002.9 all=391.0 screen=332.0
+London_73137 5 verify+screen=948.1 screen=431.9 all=367.7
+London_73139 0 all=401.7 verify+screen=901.4 screen=360.3
+London_73139 1 screen=510.0 all=425.7 verify+screen=1096.9
+London_73139 2 screen=487.3 verify+screen=1033.5 all=449.6
+London_73139 3 verify+screen=1395.7 all=441.6 screen=409.7
+London_73139 4 verify+screen=1038.8 screen=369.9 all=421.3
+London_73139 5 all=426.0 screen=458.1 verify+screen=954.3
+London_73141 0 screen=371.9 all=477.6 verify+screen=1184.9
+London_73141 1 screen=398.1 verify+screen=1354.1 all=495.9
+London_73141 2 verify+screen=1281.5 all=445.4 screen=392.8
+London_73141 3 verify+screen=1493.5 screen=341.1 all=423.7
+London_73141 4 all=510.1 screen=376.1 verify+screen=1227.2
+London_73141 5 all=509.5 verify+screen=1244.7 screen=362.5
+Dallas_73137 0 all=85.6 screen=73.7 verify+screen=389.8
+Dallas_73137 1 all=87.9 verify+screen=414.6 screen=73.8
+Dallas_73137 2 screen=71.4 all=85.6 verify+screen=356.4
+Dallas_73137 3 screen=103.2 verify+screen=372.8 all=81.5
+Dallas_73137 4 verify+screen=418.4 all=97.3 screen=110.8
+Dallas_73137 5 verify+screen=326.8 screen=68.4 all=86.3
+Dallas_73139 0 all=84.8 verify+screen=352.2 screen=76.8
+Dallas_73139 1 screen=79.6 all=85.0 verify+screen=359.2
+Dallas_73139 2 screen=70.2 verify+screen=366.7 all=93.9
+Dallas_73139 3 verify+screen=425.3 all=96.0 screen=106.0
+Dallas_73139 4 verify+screen=365.8 screen=74.2 all=99.1
+Dallas_73139 5 all=89.1 screen=73.7 verify+screen=358.5
+Dallas_73141 0 screen=73.1 all=94.6 verify+screen=378.7
+Dallas_73141 1 screen=82.6 verify+screen=411.8 all=113.8
+Dallas_73141 2 verify+screen=343.1 all=82.6 screen=70.5
+Dallas_73141 3 verify+screen=372.9 screen=71.9 all=89.0
+Dallas_73141 4 all=86.7 screen=75.2 verify+screen=374.8
+Dallas_73141 5 all=87.0 verify+screen=385.6 screen=74.0
+Denver_73137 0 all=87.1 screen=77.1 verify+screen=363.6
+Denver_73137 1 all=90.5 verify+screen=467.9 screen=79.5
+Denver_73137 2 screen=78.4 all=86.0 verify+screen=351.9
+Denver_73137 3 screen=72.1 verify+screen=318.8 all=80.3
+Denver_73137 4 verify+screen=383.9 all=84.4 screen=70.7
+Denver_73137 5 verify+screen=395.6 screen=73.3 all=82.9
+Denver_73139 0 all=88.8 verify+screen=417.5 screen=74.4
+Denver_73139 1 screen=73.1 all=88.6 verify+screen=413.9
+Denver_73139 2 screen=77.5 verify+screen=445.4 all=88.0
+Denver_73139 3 verify+screen=400.0 all=161.9 screen=75.9
+Denver_73139 4 verify+screen=375.6 screen=68.3 all=86.0
+Denver_73139 5 all=84.6 screen=92.7 verify+screen=487.7
+Denver_73141 0 screen=64.0 all=68.8 verify+screen=294.5
+Denver_73141 1 screen=71.1 verify+screen=289.1 all=81.4
+Denver_73141 2 verify+screen=256.7 all=54.2 screen=47.9
+Denver_73141 3 verify+screen=233.0 screen=72.9 all=77.4
+Denver_73141 4 all=77.3 screen=100.9 verify+screen=275.5
+Denver_73141 5 all=78.9 verify+screen=250.9 screen=67.7
+Verified 324 visits and 162 two-visit sequences.
+city,arm,inputs,reps,first_rows,rows,first,narrow,combined,both_with_fit,both_reports,both_bytes,filter_ms,transform_ms,index_ms,neighbors_ms,encode_ms
+London,all,3,6,15000.0,15000.0,654.308012,619.5346455,1306.2387315,4344.2567005,30000.0,16831680.0,0.30890249999999997,2.0333525000000003,8.54541,370.0838155,926.357561
+London,screen,3,6,13977.0,12151.0,650.9019085,502.50126349999994,1177.6224865,4215.6404555,26128.0,14660495.0,5.6859375,2.0177025,8.486788,338.313231,779.513234
+London,verify+screen,3,6,11054.0,9966.0,2826.0525374999997,406.1595105,3247.400612,6285.418581,21020.0,11800893.0,2343.286156,1.9783979999999999,8.884475,278.137471,586.04841
+Dallas,all,3,6,3000.0,3000.0,133.8265065,128.375743,265.5047565,3025.6970345,6000.0,3428188.0,0.2372355,0.7048925,1.988601,79.84267349999999,180.3453055
+Dallas,screen,3,6,2549.0,2248.0,115.5743825,105.25321650000001,222.7652625,2982.9575405,4797.0,2743735.0,3.5366425,0.623606,1.8399385000000001,65.0726755,151.4186635
+Dallas,verify+screen,3,6,1360.0,1344.0,1056.6490565,63.755173,1120.625873,3880.818151,2704.0,1547985.0,978.250299,0.7141855,1.8613705,40.3184065,84.16166050000001
+Denver,all,3,6,3000.0,3000.0,125.27383,126.64888049999999,250.8544475,2759.1017195,6000.0,3422248.0,0.237291,0.642356,1.862079,75.672127,174.30633
+Denver,screen,3,6,2697.0,2410.0,113.0143525,104.0026635,219.7284975,2727.9757695000003,5107.0,2916301.0,3.350048,0.585326,1.774162,62.052539,150.81342949999998
+Denver,verify+screen,3,6,1420.0,1420.0,985.5514734999999,65.743097,1055.5562155,3563.8034875000003,2840.0,1626204.0,906.2204415,0.73257,1.9319315000000001,38.725644,87.221397
+

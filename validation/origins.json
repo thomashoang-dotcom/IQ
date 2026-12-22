@@ -1,0 +1,34 @@
+{
+  "report": {
+    "source_sha256": "a6d6546c7e9fa5c1c932b0f3a99e933c5262cb0c2fa75f66c7a2d2105a2a400a",
+    "source_bytes": 2504571,
+    "matched_reference_csv_images": 265
+  },
+  "smoke": {
+    "source_sha256": "e32e7739771d24b994688491d92ac3a2ae572fa88d2f7fc6b750fab3f22caa28",
+    "source_bytes": 2517921,
+    "matched_reference_csv_images": 265
+  },
+  "verify": {
+    "source_sha256": "7fe99e3b92de63757d873919765b331e48765ecb7f297e78a23f693b0de0adb3",
+    "source_bytes": 3194678,
+    "matched_reference_csv_images": 265
+  },
+  "new": {
+    "source_sha256": "3bd18a48895bcab75a571a64f398bffb3138d1ce8de373879c19b0c283b4b08c",
+    "source_bytes": 2614938,
+    "matched_reference_csv_images": 265
+  },
+  "IQ_v20_Experiments_and_Proofs.zip": {
+    "source_sha256": "edc7bd0b091dd9b157a01697e07174bbdb3b466b1ecf2b8620946c1ad5f79ffb",
+    "source_bytes": 49896527
+  },
+  "IQ_v20_Reproduction.ipynb": {
+    "source_sha256": "7586018577d4e09542477d600f4ea6d48934d2f3745f42f52900a8694461f442",
+    "source_bytes": 66830644
+  },
+  "IQ_v20_Compact.ipynb": {
+    "source_sha256": "300c2db945005e42bac15532140f645ca9343c00654c040efadf928918c1e477",
+    "source_bytes": 65596
+  }
+}

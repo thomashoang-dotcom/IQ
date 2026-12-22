@@ -1,0 +1,3 @@
+# Varying the number of corrections
+
+Use the five fixed truthful histories from the Dallas and Denver transfer study. Probe all 14 opposite answers. For a controlled change in the query, allow an error among the first 1, 2 or 4 nonredundant positions in interview order. Do not choose positions by costs, targets or results. Compare separate and transferred exclusion proofs with shared witnesses, charging all candidate LPs. These restricted queries help explain the mechanism. They do not promise safety against an arbitrary wrong reply. Record positive answer multiplier counts for every checked ceiling. Verify the unrestricted endpoint against the original first repetitions. Compare deterministic work only.

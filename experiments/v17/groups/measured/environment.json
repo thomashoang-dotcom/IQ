@@ -1,0 +1,29 @@
+{
+  "cpus": [
+    3,
+    4
+  ],
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "sources": {
+    "v17/groups/bench17.py": "d3ee67e740faa91e260abf5ac18f57677b8f37507a7f2cc856377ca0de38a604",
+    "v17/groups/PLAN.md": "1383af2d8b0551a0fc3cf13133ed53ed1cb00f7712edaefdf4bea6063c1e8fe4",
+    "v16/tree/bench.py": "02b7d07965eb57c69220b8502056ec85ef6db5ec31dc37fc420a3525c98f8daf",
+    "v14/nyc/search.py": "4472579f1c775fad5b75ccac60929fa70d20bfb5f41cc544254800c315683c18",
+    "v14/nyc/check.py": "c6e76aa55075252ca4d02d02cd5166fc3aa78ba85374296e9180ea5d7091272f",
+    "v14/nyc/finish.py": "95805e70c7d102ef7f7c19ffff184fb6588dc78c76ec265f0428603c4636e6c4",
+    "v14/nyc/finish_check.py": "d65ab8559de9566d31f643c4b752f7e5e4bc44d33ab74b2e31731f9d5e0107f1",
+    "v14/nyc/proof/verify.py": "3d9a9546240b71e532ac292f6c0da688a916ddbdfa0f3dcdb2f920808022b408",
+    "v14/nyc/proof/catalog.json": "da4abe889d28fd21571d347fb24f01a6242b0a384deccb2554fa1815ee2c8f90",
+    "v14/nyc/evaluation.json": "af50237bb0161a84ab95d19f16db1baccef1d3dff29ce0997834f628cc2640c8",
+    "v14/nyc/histories.json": "91289f012a7a70558ccff653d522e2a06c9987d4ac83954041bdfcebeb34256a",
+    "v14/batch/data/matrices.npz": "07c0f9268c85b00e6181d21adb4aef6a4e2bc95852f0e4829bca43bb92caf774",
+    "v14/batch/data/histories.json": "a3b9ddc382f5a4826637134e9eee41b6e5c25182b2ba79c9fd1ad206b9eebe7c"
+  },
+  "threads": 1,
+  "selector": "minimum median online time on held-out development history",
+  "reps": 4
+}

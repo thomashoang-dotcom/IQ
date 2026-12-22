@@ -1,0 +1,24 @@
+{
+  "commands": [
+    "run.py --run --out @out"
+  ],
+  "files": {
+    "v20-cache/Dallas_73137.gz": "0d9f06c6322f8ca5785e008b1a7547524d2ddd488dd3df8f0bf7aff4f3c099e9",
+    "v20-cache/Dallas_73139.gz": "93e2c2e47a5a26371a9d10c93b41efaad7437d3e36f86c9810d4cd0718a2fb74",
+    "v20-cache/Dallas_73141.gz": "0df5ea0be283e6d7b48cd4ec52497eec280a40968d92edcae7c45d2b3940fec7",
+    "v20-cache/Denver_73137.gz": "f6e9d2ea75968a4673a2397b63218782d5a523995c51f7d8c439f020407fc301",
+    "v20-cache/Denver_73139.gz": "af886bae6f905e5ff37ffe0cf4ac945660d35e215c7d0b203d01e4d78b5e123b",
+    "v20-cache/Denver_73141.gz": "b6d37341af398788d5fe1f413dd6ef49afc175c6ef29b60101cea34ff041f0f2",
+    "v20-cache/London_73137.gz": "48326e45e3b2bc1525db832391453e310dd08d33f20460a742fceba3b52f22fa",
+    "v20-cache/London_73139.gz": "9365ddaa1f4ca14f95cda93eb442f2fd36e086a2777b48f6d0914f879cd8dce1",
+    "v20-cache/London_73141.gz": "4661dd2642d741fee82eb1282846c2eac9c43ee28328ae229ee6dbbe355b54ad",
+    "v20-cache/environment.json": "02d7907ad85f78330ce1202d8673e6a4334d117609a1c6ec545a7804125cd0bc",
+    "v20-cache/inputs.csv": "ca39867c16e706a3cb104253eed808951373cdc379fab8d862ea46b53572bb1e",
+    "v20-cache/summary.csv": "84ac2141848f94945f7ea9651304a0664e9603e6a8d9cf00d379f4f5fd1aeb3d",
+    "v20-cache/trials.csv": "73ae7d403bdf75513223246a6a84fa883d7147ea29e71bd3ff396335377f799b"
+  },
+  "log": "v20-cache-32bd990ebdbf.log",
+  "log_sha256": "494b57bcf57ef66176683cc87a8a00dbcfce5859c106e3cbf1fb2252054ea1f5",
+  "stage_wall_seconds": 14.122820797001623,
+  "study": "v20/cache"
+}

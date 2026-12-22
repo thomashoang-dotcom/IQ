@@ -1,0 +1,11 @@
+{
+  "commands": [
+    "audit.py measured",
+    "prefix.py"
+  ],
+  "files": {},
+  "log": "check-orders-10d2a24f69f6.log",
+  "log_sha256": "0a9d244cdcdad67787fa0e46223e09df7b54147f226c5f24cb7017cad0c1fe5d",
+  "stage_wall_seconds": 25.275301750996732,
+  "study": "orders"
+}

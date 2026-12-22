@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v16-downstream-eb13cf8d99d3.log",
+  "log_sha256": "086f5e4753acf7c57c37ff31c41e65370e7f424b94ee47d9cf2ce0406c1e93c7",
+  "stage_wall_seconds": 3.0237206900019373,
+  "study": "v16/downstream"
+}

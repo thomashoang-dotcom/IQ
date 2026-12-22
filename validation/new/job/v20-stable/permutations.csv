@@ -1,0 +1,9 @@
+mode,permuted,layouts,one,five,six
+v19,rows,120,48,0,72
+v19,added,4,1,0,3
+ordinary,rows,120,120,0,0
+ordinary,columns,120,120,0,0
+ordinary,added,4,4,0,0
+protected,rows,120,0,120,0
+protected,columns,120,0,120,0
+protected,added,4,0,4,0

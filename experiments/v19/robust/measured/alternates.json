@@ -1,0 +1,1829 @@
+[
+  {
+    "index": 0,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "0afe544ff239d1c4239637632ee16dae1d9560ed880ce48463e3186240f07720",
+    "first": 6,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      144284989015,
+      806390319145,
+      9101578358,
+      139734741258
+    ],
+    "true_targets": [
+      1,
+      22,
+      23,
+      25,
+      34,
+      58,
+      67,
+      72,
+      73,
+      83,
+      92,
+      98,
+      112,
+      119,
+      122,
+      124,
+      125
+    ],
+    "missed": [
+      67,
+      92,
+      125
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 1,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "0afe544ff239d1c4239637632ee16dae1d9560ed880ce48463e3186240f07720",
+    "first": 6,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      144284989015,
+      806390319145,
+      9101578358,
+      139734741258
+    ],
+    "true_targets": [
+      1,
+      22,
+      23,
+      25,
+      34,
+      58,
+      67,
+      72,
+      73,
+      83,
+      92,
+      98,
+      112,
+      119,
+      122,
+      124,
+      125
+    ],
+    "missed": [
+      67,
+      92,
+      125
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 1,
+    "arm": "reinforce",
+    "original_truth": "nonlinear",
+    "history": "9b603937e4f5a2d94d3e95d65b0d41edf9bcbd9a3a4ffb2471646615da1d27e1",
+    "first": 2,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      100128813144,
+      685638894290,
+      107286725336,
+      206457195006
+    ],
+    "true_targets": [
+      23,
+      58,
+      83,
+      112,
+      119,
+      122,
+      124
+    ],
+    "missed": [
+      124
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 1,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "fa5a0428ba4ddca0d9d4203bac7cca99157239a6cccaf93503e0bca8bc1447c0",
+    "first": 3,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      167423103473,
+      593170053113,
+      116324682014,
+      222593789176
+    ],
+    "true_targets": [
+      1,
+      22,
+      23,
+      25,
+      34,
+      58,
+      73,
+      83,
+      98,
+      119,
+      122,
+      124
+    ],
+    "missed": [
+      22,
+      25,
+      73
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 2,
+    "arm": "reinforce",
+    "original_truth": "linear",
+    "history": "d8b644f90d3379a1c3167ea435f14abd6efcf40dd5ebf9692068923bfc1a7f48",
+    "first": 2,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      197676011204,
+      447158208403,
+      171457813887,
+      283219594283
+    ],
+    "true_targets": [
+      1,
+      6,
+      23,
+      34,
+      58,
+      63,
+      83,
+      98,
+      119,
+      122
+    ],
+    "missed": [
+      63
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 2,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "95aee97fbaee9ff8735cef2e1ee7ef51b22840bdb24539f1edbdee5feb5be61e",
+    "first": 1,
+    "powers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mass": [
+      242957744875,
+      454652773069,
+      211812154926,
+      190088954905
+    ],
+    "true_targets": [
+      23,
+      34,
+      58,
+      72,
+      83,
+      119,
+      122
+    ],
+    "missed": [
+      122
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 3,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "d45bd8cd949030a607304dc34edc0727358d9e25a1638d71c45588fb2944ff83",
+    "first": 2,
+    "powers": [
+      1.5,
+      1.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      168796593100,
+      506772992907,
+      174974261317,
+      248967780452
+    ],
+    "true_targets": [
+      23,
+      83,
+      112
+    ],
+    "missed": [
+      112
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 4,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "574baca14e236b94bcd4dd744e55eb2744c808b33aeee97349bac6101339dc9a",
+    "first": 7,
+    "powers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mass": [
+      519099327691,
+      21185810470,
+      206197622143,
+      353028867472
+    ],
+    "true_targets": [
+      1,
+      9,
+      17,
+      55,
+      113
+    ],
+    "missed": [
+      55
+    ],
+    "favorite": 113,
+    "lost_favorite": false
+  },
+  {
+    "index": 5,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "e257af8a60f6b9d0d17d3e8f9ca80f401b97fc0cd520b66d7d2248bad0fe31d5",
+    "first": 2,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      535165351102,
+      51967181076,
+      265251873572,
+      247127222025
+    ],
+    "true_targets": [
+      1,
+      9,
+      17,
+      24,
+      34,
+      36,
+      43,
+      55,
+      64,
+      72,
+      79,
+      93,
+      109,
+      113,
+      115
+    ],
+    "missed": [
+      64,
+      72
+    ],
+    "favorite": 9,
+    "lost_favorite": false
+  },
+  {
+    "index": 5,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "0bf877a9abf7b73b1b89d1cabb1b88ffd2522bb11660567fa5a9fb5b42711630",
+    "first": 7,
+    "powers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mass": [
+      528825217987,
+      73669710051,
+      183925676639,
+      313091023099
+    ],
+    "true_targets": [
+      1,
+      9,
+      17,
+      55,
+      113,
+      115,
+      118
+    ],
+    "missed": [
+      55
+    ],
+    "favorite": 17,
+    "lost_favorite": false
+  },
+  {
+    "index": 6,
+    "arm": "reinforce",
+    "original_truth": "linear",
+    "history": "d9a8af0c3daf415294b72a741ed4b6f071aed367df9674bc5b02473a6a911c64",
+    "first": 7,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      40502312564,
+      422179373721,
+      229587791570,
+      407242149922
+    ],
+    "true_targets": [
+      23,
+      58,
+      83,
+      112,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      112
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 7,
+    "arm": "reinforce",
+    "original_truth": "nonlinear",
+    "history": "d9a8af0c3daf415294b72a741ed4b6f071aed367df9674bc5b02473a6a911c64",
+    "first": 7,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      40502312564,
+      422179373721,
+      229587791570,
+      407242149922
+    ],
+    "true_targets": [
+      23,
+      58,
+      83,
+      112,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      112
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 7,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "59a59011427c42b6631b5155f5492a5b3be32bbecdc5af7830b7952a550c5a75",
+    "first": 2,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      202712395307,
+      272746243216,
+      260495350047,
+      363557639206
+    ],
+    "true_targets": [
+      6,
+      14,
+      18,
+      23,
+      34,
+      36,
+      58,
+      63,
+      83,
+      98,
+      101,
+      109,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      6,
+      14,
+      18,
+      34,
+      36,
+      101,
+      109
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 8,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "c42dba2623ecc81b34e0a1099af5b69668fecfbfdc5f35b5ff5be71b430a324a",
+    "first": 6,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      1.5
+    ],
+    "mass": [
+      59529642137,
+      477996511156,
+      386460909518,
+      175524564964
+    ],
+    "true_targets": [
+      23,
+      58,
+      83,
+      119,
+      127
+    ],
+    "missed": [
+      127
+    ],
+    "favorite": 23,
+    "lost_favorite": false
+  },
+  {
+    "index": 10,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "0832aa76622534a66fae4a527c75458f1b8b60a0dee59792cf930e72b1cd79a3",
+    "first": 4,
+    "powers": [
+      1.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      135937601996,
+      174768375863,
+      0,
+      788805649917
+    ],
+    "true_targets": [
+      1,
+      17,
+      18,
+      22,
+      25,
+      50,
+      58,
+      63,
+      67,
+      80,
+      83,
+      91,
+      98,
+      115,
+      118,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      118
+    ],
+    "favorite": 122,
+    "lost_favorite": false
+  },
+  {
+    "index": 11,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "0832aa76622534a66fae4a527c75458f1b8b60a0dee59792cf930e72b1cd79a3",
+    "first": 4,
+    "powers": [
+      1.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      135937601996,
+      174768375863,
+      0,
+      788805649917
+    ],
+    "true_targets": [
+      1,
+      17,
+      18,
+      22,
+      25,
+      50,
+      58,
+      63,
+      67,
+      80,
+      83,
+      91,
+      98,
+      115,
+      118,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      118
+    ],
+    "favorite": 122,
+    "lost_favorite": false
+  },
+  {
+    "index": 12,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "0876b1c395f0eeff17ab58064e7deca5a14e37f20d998b512cc254441303ffc5",
+    "first": 3,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      147234761396,
+      337140877325,
+      450792888582,
+      164343100473
+    ],
+    "true_targets": [
+      6,
+      23,
+      34,
+      58,
+      64,
+      70,
+      72,
+      83,
+      101,
+      112,
+      119,
+      127
+    ],
+    "missed": [
+      112
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 12,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "18c334400601c63c0762481742284972c98b4a8e93484416cefcdbb380942508",
+    "first": 2,
+    "powers": [
+      1.5,
+      0.5,
+      1.5,
+      0.5
+    ],
+    "mass": [
+      328662479030,
+      357331514297,
+      178914687091,
+      234602947357
+    ],
+    "true_targets": [
+      1,
+      34,
+      64,
+      72,
+      79
+    ],
+    "missed": [
+      1,
+      79
+    ],
+    "favorite": 72,
+    "lost_favorite": false
+  },
+  {
+    "index": 13,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "0876b1c395f0eeff17ab58064e7deca5a14e37f20d998b512cc254441303ffc5",
+    "first": 3,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      147234761396,
+      337140877325,
+      450792888582,
+      164343100473
+    ],
+    "true_targets": [
+      6,
+      23,
+      34,
+      58,
+      64,
+      70,
+      72,
+      83,
+      101,
+      112,
+      119,
+      127
+    ],
+    "missed": [
+      112
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 14,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "7c267a685d60bfbc68a4e256d13a08ea1ff68d7de9e9efbc970ca93aa0a32a2e",
+    "first": 1,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      165047113365,
+      0,
+      682088217831,
+      252376296579
+    ],
+    "true_targets": [
+      6,
+      9,
+      13,
+      16,
+      23,
+      24,
+      34,
+      36,
+      55,
+      58,
+      83,
+      93,
+      101,
+      119,
+      127
+    ],
+    "missed": [
+      36
+    ],
+    "favorite": 6,
+    "lost_favorite": false
+  },
+  {
+    "index": 15,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "12303d5fdfe5a4e6740992b4046c2ff7fb9895e8a090ac9eb0f8176603bd44f8",
+    "first": 7,
+    "powers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mass": [
+      64602381089,
+      24768348048,
+      56341400994,
+      953799497646
+    ],
+    "true_targets": [
+      18,
+      23,
+      25,
+      50,
+      58,
+      63,
+      83,
+      98,
+      113,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      18,
+      25,
+      50
+    ],
+    "favorite": 122,
+    "lost_favorite": false
+  },
+  {
+    "index": 16,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "296e4969c9a52004951b1b70977733e73ce8c999ac7c23189b04f70e31dc6148",
+    "first": 1,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      115005285697,
+      779625030004,
+      148007007238,
+      56874304837
+    ],
+    "true_targets": [
+      23,
+      34,
+      58,
+      70,
+      72,
+      83,
+      112,
+      119,
+      122,
+      124
+    ],
+    "missed": [
+      34
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 16,
+    "arm": "reinforce",
+    "original_truth": "linear",
+    "history": "432e59bfd1665deff8d842fd8637773eb4d9b74fbe44114492ba1d64cc4e341f",
+    "first": 5,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      69296147842,
+      1015963907623,
+      14251572311,
+      0
+    ],
+    "true_targets": [
+      22,
+      23,
+      25,
+      27,
+      58,
+      70,
+      72,
+      73,
+      83,
+      112,
+      119,
+      124,
+      125
+    ],
+    "missed": [
+      27
+    ],
+    "favorite": 125,
+    "lost_favorite": false
+  },
+  {
+    "index": 17,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "296e4969c9a52004951b1b70977733e73ce8c999ac7c23189b04f70e31dc6148",
+    "first": 1,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      115005285697,
+      779625030004,
+      148007007238,
+      56874304837
+    ],
+    "true_targets": [
+      23,
+      34,
+      58,
+      70,
+      72,
+      83,
+      112,
+      119,
+      122,
+      124
+    ],
+    "missed": [
+      34
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 17,
+    "arm": "reinforce",
+    "original_truth": "nonlinear",
+    "history": "432e59bfd1665deff8d842fd8637773eb4d9b74fbe44114492ba1d64cc4e341f",
+    "first": 5,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      69296147842,
+      1015963907623,
+      14251572311,
+      0
+    ],
+    "true_targets": [
+      22,
+      23,
+      25,
+      27,
+      58,
+      70,
+      72,
+      73,
+      83,
+      112,
+      119,
+      124,
+      125
+    ],
+    "missed": [
+      27
+    ],
+    "favorite": 125,
+    "lost_favorite": false
+  },
+  {
+    "index": 18,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "2be3e864c73d03dbf16c243c324624a6e2cbad1ba61a66176158bad85f0e7f3b",
+    "first": 13,
+    "powers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mass": [
+      648333590579,
+      85707429584,
+      278016437445,
+      87454170168
+    ],
+    "true_targets": [
+      55,
+      64,
+      72,
+      79
+    ],
+    "missed": [
+      79
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  },
+  {
+    "index": 18,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "cca6236a98ac641848ec8a7a6c6c8008f1dcadd977ffed348d6c9d0d4a497faf",
+    "first": 5,
+    "powers": [
+      0.5,
+      0.5,
+      1.5,
+      0.5
+    ],
+    "mass": [
+      749989266033,
+      0,
+      132474607420,
+      217047754323
+    ],
+    "true_targets": [
+      9,
+      17,
+      55,
+      93,
+      118
+    ],
+    "missed": [
+      118
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  },
+  {
+    "index": 19,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "2be3e864c73d03dbf16c243c324624a6e2cbad1ba61a66176158bad85f0e7f3b",
+    "first": 13,
+    "powers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mass": [
+      648333590579,
+      85707429584,
+      278016437445,
+      87454170168
+    ],
+    "true_targets": [
+      55,
+      64,
+      72,
+      79
+    ],
+    "missed": [
+      79
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  },
+  {
+    "index": 19,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "c8c571b6b395685c2a891bcad3763688c9c5463949f8f85a9f5ba887e8e36cd3",
+    "first": 5,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      697729787234,
+      0,
+      227309046596,
+      174472793947
+    ],
+    "true_targets": [
+      9,
+      17,
+      55,
+      79,
+      93,
+      113
+    ],
+    "missed": [
+      113
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  },
+  {
+    "index": 20,
+    "arm": "reinforce",
+    "original_truth": "linear",
+    "history": "b4c320e5d60c053629728b626d7c746b1e4a5a45f9c84fd4ce74b5cf73af3b36",
+    "first": 13,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      22051444772,
+      567257982181,
+      0,
+      510202200824
+    ],
+    "true_targets": [
+      23,
+      25,
+      58,
+      63,
+      67,
+      80,
+      83,
+      98,
+      119,
+      122,
+      124
+    ],
+    "missed": [
+      67,
+      80
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 20,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "696d7424c265763970b7a89e05fdaa3d880bd13a521ee220afb6ba9bd524c35a",
+    "first": 1,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      139704740452,
+      804914096315,
+      72144841014,
+      82747949995
+    ],
+    "true_targets": [
+      22,
+      23,
+      25,
+      27,
+      34,
+      58,
+      70,
+      72,
+      73,
+      83,
+      112,
+      119,
+      122,
+      124,
+      125
+    ],
+    "missed": [
+      27
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 21,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "84b6fd9a09334e292c5610091a57447f52070fd90f34ffc212a78058cebacbf2",
+    "first": 2,
+    "powers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "mass": [
+      215575825224,
+      671559798082,
+      80713487747,
+      131662516724
+    ],
+    "true_targets": [
+      23,
+      72,
+      83,
+      122
+    ],
+    "missed": [
+      122
+    ],
+    "favorite": 72,
+    "lost_favorite": false
+  },
+  {
+    "index": 21,
+    "arm": "reinforce",
+    "original_truth": "nonlinear",
+    "history": "30d1e58ce8fdad3f217f00bf6b4e45ca40f1e358717af5876788b4b01802149f",
+    "first": 6,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      175297762927,
+      666253772425,
+      94694514416,
+      163265578007
+    ],
+    "true_targets": [
+      1,
+      22,
+      23,
+      25,
+      34,
+      58,
+      70,
+      72,
+      73,
+      83,
+      98,
+      119,
+      122,
+      124
+    ],
+    "missed": [
+      98,
+      124
+    ],
+    "favorite": 83,
+    "lost_favorite": false
+  },
+  {
+    "index": 21,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "4c569dcc16553aef425322d47b995ee95fbc3f4622f8969f61e96bf2300848a6",
+    "first": 1,
+    "powers": [
+      1.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      166636527657,
+      690487890630,
+      85672412127,
+      156714797362
+    ],
+    "true_targets": [
+      1,
+      22,
+      23,
+      34,
+      72,
+      83,
+      115,
+      119,
+      122
+    ],
+    "missed": [
+      115
+    ],
+    "favorite": 72,
+    "lost_favorite": false
+  },
+  {
+    "index": 24,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "537ac27c1265c7079e49e4d21f77f69321cdbd46b188635c4a9331e6a7e0b678",
+    "first": 14,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      417265934757,
+      93840101271,
+      435890860298,
+      152514731450
+    ],
+    "true_targets": [
+      6,
+      19,
+      24,
+      34,
+      55,
+      64,
+      72,
+      79,
+      93,
+      109
+    ],
+    "missed": [
+      19
+    ],
+    "favorite": 64,
+    "lost_favorite": false
+  },
+  {
+    "index": 24,
+    "arm": "reinforce",
+    "original_truth": "linear",
+    "history": "9b260b819d3bc8c1a5fddb827eb065f9b58161b214fda5447c4d56658a34f7fa",
+    "first": 5,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      1.5
+    ],
+    "mass": [
+      467077343476,
+      82054683264,
+      400744475917,
+      149635125119
+    ],
+    "true_targets": [
+      6,
+      9,
+      17,
+      19,
+      24,
+      34,
+      36,
+      43,
+      55,
+      64,
+      72,
+      79,
+      93,
+      109,
+      113
+    ],
+    "missed": [
+      19
+    ],
+    "favorite": 34,
+    "lost_favorite": false
+  },
+  {
+    "index": 24,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "5c81ee2849719da6ca7a63f882dd03d75fa2d214b709fa1c343f7e1370648b03",
+    "first": 2,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      493292954875,
+      96469041385,
+      315541488363,
+      194208274224
+    ],
+    "true_targets": [
+      1,
+      6,
+      9,
+      17,
+      19,
+      24,
+      34,
+      36,
+      43,
+      55,
+      64,
+      72,
+      79,
+      93,
+      109
+    ],
+    "missed": [
+      19,
+      43
+    ],
+    "favorite": 34,
+    "lost_favorite": false
+  },
+  {
+    "index": 26,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "0ee8915c4802bae4a7ba952351b0327f46e00eb5b087ba07f95453fd4049560c",
+    "first": 5,
+    "powers": [
+      0.5,
+      1.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      506766947361,
+      113869902529,
+      0,
+      478874777886
+    ],
+    "true_targets": [
+      1,
+      17,
+      22,
+      91,
+      115,
+      118
+    ],
+    "missed": [
+      22
+    ],
+    "favorite": 1,
+    "lost_favorite": false
+  },
+  {
+    "index": 27,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "13b7178af708e254ca87454e4561257fb1192c395d0b8e76b728f2ca4837e4f5",
+    "first": 3,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      463806084408,
+      78055294417,
+      120829665410,
+      436820583541
+    ],
+    "true_targets": [
+      1,
+      9,
+      17,
+      18,
+      109,
+      113,
+      115,
+      122
+    ],
+    "missed": [
+      18,
+      122
+    ],
+    "favorite": 17,
+    "lost_favorite": false
+  },
+  {
+    "index": 27,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "367ce77f84563aed360b316beb166e51fb40a2dde359d83241794c9d7d40ab26",
+    "first": 5,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      521317976885,
+      92634887506,
+      0,
+      485558763385
+    ],
+    "true_targets": [
+      1,
+      17,
+      86,
+      91,
+      115,
+      118
+    ],
+    "missed": [
+      86
+    ],
+    "favorite": 1,
+    "lost_favorite": false
+  },
+  {
+    "index": 28,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "4cd425e4e4549aabc58736d49e4f9ba0c5fc43d1521afc4b72a3d351646c02a3",
+    "first": 6,
+    "powers": [
+      1.5,
+      0.5,
+      0.5,
+      1.5
+    ],
+    "mass": [
+      249899870083,
+      467739494828,
+      218779181292,
+      163093081574
+    ],
+    "true_targets": [
+      1,
+      23,
+      34,
+      64,
+      72,
+      83,
+      115,
+      122
+    ],
+    "missed": [
+      115
+    ],
+    "favorite": 72,
+    "lost_favorite": false
+  },
+  {
+    "index": 29,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "77f449ca8f61fd3daf510b488aa94a947c138b398c956f45b0024518ffba3520",
+    "first": 9,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      218171471620,
+      280863866107,
+      273525510897,
+      326950779151
+    ],
+    "true_targets": [
+      6,
+      14,
+      18,
+      23,
+      34,
+      36,
+      58,
+      63,
+      83,
+      98,
+      101,
+      109,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      14,
+      18,
+      36,
+      63,
+      109
+    ],
+    "favorite": 122,
+    "lost_favorite": false
+  },
+  {
+    "index": 29,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "aa7ecf2dffedb8e6151ef5a0d11e993996792e04cf08e6c9a9c49c913bc07dbb",
+    "first": 6,
+    "powers": [
+      1.5,
+      0.5,
+      0.5,
+      1.5
+    ],
+    "mass": [
+      285656794832,
+      348643060163,
+      270285750649,
+      194926022132
+    ],
+    "true_targets": [
+      1,
+      34,
+      64,
+      72,
+      79,
+      83,
+      115,
+      122
+    ],
+    "missed": [
+      79,
+      115
+    ],
+    "favorite": 72,
+    "lost_favorite": false
+  },
+  {
+    "index": 31,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "4643c12a32c0c52a19e9c3aee45b9c9bdb10d3783c25cb1d82caf6c19aba3daf",
+    "first": 2,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      32283264547,
+      0,
+      27330400158,
+      1039897963071
+    ],
+    "true_targets": [
+      17,
+      18,
+      23,
+      25,
+      44,
+      50,
+      58,
+      63,
+      67,
+      80,
+      83,
+      86,
+      98,
+      113,
+      119,
+      122,
+      127
+    ],
+    "missed": [
+      44
+    ],
+    "favorite": 122,
+    "lost_favorite": false
+  },
+  {
+    "index": 32,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "9381c6caa571213e716f2af24a383db25df956a4cee45bb0bc1988cbc1e5f682",
+    "first": 1,
+    "powers": [
+      1.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      190326008638,
+      388523286561,
+      319661730129,
+      201000602448
+    ],
+    "true_targets": [
+      6,
+      23,
+      34,
+      58,
+      64,
+      72,
+      79,
+      83,
+      119,
+      122
+    ],
+    "missed": [
+      79
+    ],
+    "favorite": 72,
+    "lost_favorite": false
+  },
+  {
+    "index": 34,
+    "arm": "random",
+    "original_truth": "linear",
+    "history": "f23d0afad8b348783cb85795751495d1bd47556aea59af92b7c6382d8cfa3382",
+    "first": 4,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      916499281026,
+      0,
+      70262091008,
+      112750255741
+    ],
+    "true_targets": [
+      1,
+      9,
+      10,
+      17,
+      20,
+      45,
+      55,
+      72,
+      79,
+      113,
+      115,
+      118
+    ],
+    "missed": [
+      113
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  },
+  {
+    "index": 34,
+    "arm": "entropy",
+    "original_truth": "linear",
+    "history": "b67ea1e8e75cef787690b31f3babef6e1f6052ea5063bb471e64f3887e3cf460",
+    "first": 4,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      1070123563355,
+      313860834,
+      29074203588,
+      0
+    ],
+    "true_targets": [
+      1,
+      2,
+      9,
+      10,
+      17,
+      20,
+      45,
+      47,
+      52,
+      55,
+      56,
+      60,
+      64,
+      72,
+      79,
+      118,
+      126
+    ],
+    "missed": [
+      2,
+      47,
+      56,
+      60,
+      126
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  },
+  {
+    "index": 35,
+    "arm": "random",
+    "original_truth": "nonlinear",
+    "history": "f23d0afad8b348783cb85795751495d1bd47556aea59af92b7c6382d8cfa3382",
+    "first": 4,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      916499281026,
+      0,
+      70262091008,
+      112750255741
+    ],
+    "true_targets": [
+      1,
+      9,
+      10,
+      17,
+      20,
+      45,
+      55,
+      72,
+      79,
+      113,
+      115,
+      118
+    ],
+    "missed": [
+      113
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  },
+  {
+    "index": 35,
+    "arm": "entropy",
+    "original_truth": "nonlinear",
+    "history": "b67ea1e8e75cef787690b31f3babef6e1f6052ea5063bb471e64f3887e3cf460",
+    "first": 4,
+    "powers": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "mass": [
+      1070123563355,
+      313860834,
+      29074203588,
+      0
+    ],
+    "true_targets": [
+      1,
+      2,
+      9,
+      10,
+      17,
+      20,
+      45,
+      47,
+      52,
+      55,
+      56,
+      60,
+      64,
+      72,
+      79,
+      118,
+      126
+    ],
+    "missed": [
+      2,
+      47,
+      56,
+      60,
+      126
+    ],
+    "favorite": 55,
+    "lost_favorite": false
+  }
+]

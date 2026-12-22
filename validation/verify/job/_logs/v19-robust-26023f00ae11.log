@@ -1,0 +1,19 @@
+$ run.py --verify
+Checked alternate profiles and signed interview records 49 regenerated False
+One range and 14 fixed pairs on NYC 73141. Only answer 2 reversed.
+linear close replies [2, 13] relative gap at 2 0.0013197813652073083
+nonlinear close replies [2, 13] relative gap at 2 0.016236734808678856
+single contradictions 0 row LPs 352 all LPs 362 exact size 86 seconds 2.4431
+  linear targets 10 missed [] favorite kept True
+  nonlinear targets 10 missed [] favorite kept True
+omit_share contradictions 0 row LPs 874 all LPs 1129 exact size 221 seconds 7.9041
+  linear targets 10 missed [] favorite kept True
+  nonlinear targets 10 missed [] favorite kept True
+omit contradictions 0 row LPs 3966 all LPs 4221 exact size 221 seconds 74.7687
+  linear targets 10 missed [] favorite kept True
+  nonlinear targets 10 missed [] favorite kept True
+Exact protected ID sets agree and include all 202 ordinary clean IDs.
+Alternate nonlinear buyer with masses [119, 2, 13, 66] all powers 1/2.
+Strict true answers match all 14 original replies. First close pair = 2, relative gap 0.049113277155169
+targets 109 ordinary kept 64 ordinary missed 45 protected missed 0
+Adaptive, fixed and rational checks passed.

@@ -1,0 +1,5 @@
+$ run.py --verify
+{'limit': '1', 'histories': 5, 'viable': 5, 'rows': 752, 'separate': 409, 'shared': 409, 'cuts': 371, 'support_sum': 651, 'support_max': 4, 'all_shared_improve': False}
+{'limit': '2', 'histories': 5, 'viable': 10, 'rows': 807, 'separate': 714, 'shared': 519, 'cuts': 483, 'support_sum': 860, 'support_max': 4, 'all_shared_improve': True}
+{'limit': '4', 'histories': 5, 'viable': 20, 'rows': 841, 'separate': 1266, 'shared': 670, 'cuts': 627, 'support_sum': 1155, 'support_max': 4, 'all_shared_improve': True}
+{'limit': 'all', 'histories': 5, 'viable': 36, 'rows': 859, 'separate': 2166, 'shared': 831, 'cuts': 785, 'support_sum': 1427, 'support_max': 4, 'all_shared_improve': True}

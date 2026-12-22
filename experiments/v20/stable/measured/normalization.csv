@@ -1,0 +1,7 @@
+mode,changed,stale_replay
+ordinary,origin,rejected
+ordinary,bytes,rejected
+ordinary,both,rejected
+protected,origin,rejected
+protected,bytes,rejected
+protected,both,rejected

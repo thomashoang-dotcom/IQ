@@ -1,0 +1,4 @@
+$ run.py --verify
+Verified 3,243 rational-power enclosures over 1,081 binary64 probes.
+Verified 20 new controls and two prior cycle ledgers.
+Replayed 20 historical four-feature rental ledgers against revised enclosures.

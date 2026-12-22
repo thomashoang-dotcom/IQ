@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "test_rejection.py",
+    "report.py results",
+    "review_downstream.py results"
+  ],
+  "files": {},
+  "log": "rental-check-e6ec14c03b04.log",
+  "log_sha256": "2677912a1b5a0faf20f4d5772a9591803c9add90b654ae8ec430d3dbb16ae368",
+  "stage_wall_seconds": 17.080802199001482,
+  "study": "v14/batch"
+}

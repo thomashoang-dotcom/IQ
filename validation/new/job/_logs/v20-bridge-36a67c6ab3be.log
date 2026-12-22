@@ -1,0 +1,42 @@
+$ run.py --run --out @out
+dallas-b83cd7b2ae -1 [('all', 1000, 0.474), ('screen', 754, 0.434), ('single', 121, 1.164), ('omit_share', 159, 2.12), ('omit', 159, 4.329)]
+dallas-b83cd7b2ae 0 [('all', 1000, 0.502), ('screen', 754, 0.429), ('single', 121, 1.285), ('omit_share', 159, 2.146), ('omit', 159, 4.431)]
+dallas-b83cd7b2ae 1 [('screen', 754, 0.434), ('single', 121, 1.478), ('omit_share', 159, 2.481), ('omit', 159, 4.231), ('all', 1000, 0.364)]
+dallas-b83cd7b2ae 2 [('single', 121, 0.95), ('omit_share', 159, 1.818), ('omit', 159, 4.637), ('all', 1000, 0.369), ('screen', 754, 0.356)]
+dallas-b83cd7b2ae 3 [('omit_share', 159, 1.927), ('omit', 159, 3.846), ('all', 1000, 0.364), ('screen', 754, 0.294), ('single', 121, 1.168)]
+dallas-b83cd7b2ae 4 [('omit', 159, 4.164), ('all', 1000, 0.54), ('screen', 754, 0.513), ('single', 121, 1.745), ('omit_share', 159, 3.363)]
+dallas-7d5387901a -1 [('all', 1000, 0.748), ('screen', 754, 0.531), ('single', 156, 0.999), ('omit_share', 159, 1.341), ('omit', 159, 2.879)]
+dallas-7d5387901a 0 [('all', 1000, 0.379), ('screen', 754, 0.355), ('single', 156, 0.842), ('omit_share', 159, 1.287), ('omit', 159, 3.136)]
+dallas-7d5387901a 1 [('screen', 754, 0.352), ('single', 156, 0.753), ('omit_share', 159, 1.156), ('omit', 159, 2.785), ('all', 1000, 0.281)]
+dallas-7d5387901a 2 [('single', 156, 0.763), ('omit_share', 159, 1.154), ('omit', 159, 2.52), ('all', 1000, 0.272), ('screen', 754, 0.289)]
+dallas-7d5387901a 3 [('omit_share', 159, 1.226), ('omit', 159, 2.915), ('all', 1000, 0.327), ('screen', 754, 0.301), ('single', 156, 0.986)]
+dallas-7d5387901a 4 [('omit', 159, 2.626), ('all', 1000, 0.332), ('screen', 754, 0.344), ('single', 156, 1.156), ('omit_share', 159, 1.138)]
+dallas-22ee98037c -1 [('all', 1000, 0.464), ('screen', 754, 0.409), ('single', 105, 1.832), ('omit_share', 155, 1.838), ('omit', 155, 2.66)]
+dallas-22ee98037c 0 [('all', 1000, 0.402), ('screen', 754, 0.43), ('single', 105, 1.728), ('omit_share', 155, 1.999), ('omit', 155, 2.314)]
+dallas-22ee98037c 1 [('screen', 754, 0.44), ('single', 105, 1.662), ('omit_share', 155, 1.849), ('omit', 155, 2.269), ('all', 1000, 0.394)]
+dallas-22ee98037c 2 [('single', 105, 1.788), ('omit_share', 155, 1.665), ('omit', 155, 2.076), ('all', 1000, 0.435), ('screen', 754, 0.36)]
+dallas-22ee98037c 3 [('omit_share', 155, 1.937), ('omit', 155, 2.796), ('all', 1000, 0.357), ('screen', 754, 0.382), ('single', 105, 1.656)]
+dallas-22ee98037c 4 [('omit', 155, 2.2), ('all', 1000, 0.391), ('screen', 754, 0.399), ('single', 105, 1.606), ('omit_share', 155, 1.789)]
+denver-4a22f83efb -1 [('all', 1000, 0.443), ('screen', 745, 0.444), ('single', 80, 1.097), ('omit_share', 204, 1.515), ('omit', 204, 2.16)]
+denver-4a22f83efb 0 [('all', 1000, 0.323), ('screen', 745, 0.358), ('single', 80, 1.013), ('omit_share', 204, 1.567), ('omit', 204, 2.343)]
+denver-4a22f83efb 1 [('screen', 745, 0.404), ('single', 80, 1.149), ('omit_share', 204, 1.563), ('omit', 204, 2.108), ('all', 1000, 0.362)]
+denver-4a22f83efb 2 [('single', 80, 0.991), ('omit_share', 204, 1.431), ('omit', 204, 2.055), ('all', 1000, 0.379), ('screen', 745, 0.318)]
+denver-4a22f83efb 3 [('omit_share', 204, 1.409), ('omit', 204, 2.256), ('all', 1000, 0.368), ('screen', 745, 0.336), ('single', 80, 1.09)]
+denver-4a22f83efb 4 [('omit', 204, 2.738), ('all', 1000, 0.358), ('screen', 745, 0.354), ('single', 80, 1.124), ('omit_share', 204, 1.682)]
+denver-1bd008ede5 -1 [('all', 1000, 0.355), ('screen', 745, 0.361), ('single', 180, 0.984), ('omit_share', 182, 1.529), ('omit', 182, 4.749)]
+denver-1bd008ede5 0 [('all', 1000, 0.445), ('screen', 745, 0.441), ('single', 180, 1.041), ('omit_share', 182, 1.646), ('omit', 182, 4.205)]
+denver-1bd008ede5 1 [('screen', 745, 0.392), ('single', 180, 1.064), ('omit_share', 182, 1.54), ('omit', 182, 4.059), ('all', 1000, 0.394)]
+denver-1bd008ede5 2 [('single', 180, 0.984), ('omit_share', 182, 1.549), ('omit', 182, 4.207), ('all', 1000, 0.375), ('screen', 745, 0.385)]
+denver-1bd008ede5 3 [('omit_share', 182, 1.464), ('omit', 182, 4.053), ('all', 1000, 0.391), ('screen', 745, 0.362), ('single', 180, 0.994)]
+denver-1bd008ede5 4 [('omit', 182, 4.061), ('all', 1000, 0.364), ('screen', 745, 0.426), ('single', 180, 0.909), ('omit_share', 182, 1.544)]
+dallas all 3000 reports, 103.37 ms selection + reporting, 1089.4 ms including fit
+dallas screen 2262 reports, 85.62 ms selection + reporting, 1172.66 ms including fit
+dallas single 382 reports, 2571.48 ms selection + reporting, 3789.57 ms including fit
+dallas omit_share 473 reports, 4103.93 ms selection + reporting, 5150.51 ms including fit
+dallas omit 473 reports, 8186.21 ms selection + reporting, 9285.75 ms including fit
+denver all 2000 reports, 73.67 ms selection + reporting, 752.75 ms including fit
+denver screen 1490 reports, 54.68 ms selection + reporting, 746.02 ms including fit
+denver single 260 reports, 1418.21 ms selection + reporting, 2084.14 ms including fit
+denver omit_share 386 reports, 2391.47 ms selection + reporting, 3106.87 ms including fit
+denver omit 386 reports, 5658.37 ms selection + reporting, 6317.44 ms including fit
+Checked all 125 payloads against full reports, both protected ID sets, ordinary proofs and 8 buyers.

@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v18-interface-525132ad55e0.log",
+  "log_sha256": "e4053b7c5fc5610832c3bbf7ec482227c1b9f588758b4fa953499333588d2b81",
+  "stage_wall_seconds": 7.3102115059991775,
+  "study": "v18/interface"
+}

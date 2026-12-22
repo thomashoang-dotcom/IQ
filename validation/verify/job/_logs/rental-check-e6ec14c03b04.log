@@ -1,0 +1,12 @@
+$ test_rejection.py
+Corrupted masses, omission, invalid ceilings, empty answers and interior violation rejected.
+$ report.py results
+Rechecked 1
+Rechecked 11
+Rechecked 21
+Rechecked 31
+Rechecked 41
+Rechecked 51
+Checked all 55 sessions and 1650 timed prefixes.
+$ review_downstream.py results
+Verified 144 measurements, all candidate mask references and recalculated downstream totals.

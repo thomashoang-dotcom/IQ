@@ -1,0 +1,11 @@
+{
+ "generator": "14fd03ec29231a2ae88b6583ecf162d5c73b315c36db55cdf79f8233bffe7651",
+ "inputs": {
+  "design": "5955a36ea11fc4eb025e1195815b754a894cac956044897630642916737cbef1",
+  "v14/batch/verifier.py": "9381663e161ccf20f0bcff27d6f5d186bec8dec39518b5c5b503d1ed087fa92a",
+  "v14/nyc/proof/verify.py": "3d9a9546240b71e532ac292f6c0da688a916ddbdfa0f3dcdb2f920808022b408",
+  "v17/adaptive/inference.py": "1dfd791726beaeda12c07f3e650c50e274a7612f8cccfea98de5f20871960c1a",
+  "v17/branches/search17.py": "2d10229d897ae9d4fe8f28d8b9b4e07f92b21e67f4162b46860dc3a342f553a3"
+ },
+ "workers": 2
+}

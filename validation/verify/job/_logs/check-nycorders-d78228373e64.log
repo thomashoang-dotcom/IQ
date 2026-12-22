@@ -1,0 +1,8 @@
+$ check_orders.py measured
+Development records agree with their five reported summaries.
+73137-linear dominance and ceiling kept 38 38 median ratio 1.878
+73137-nonlinear dominance and ceiling kept 41 41 median ratio 2.588
+73139-linear dominance and ceiling kept 51 51 median ratio 1.467
+73139-nonlinear dominance and ceiling kept 39 39 median ratio 1.963
+73141-linear dominance and ceiling kept 202 202 median ratio 1.199
+Proofs verified. Exact configurations 10 of 10

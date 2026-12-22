@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "study.py --verify"
+  ],
+  "files": {},
+  "log": "v19-transfer-9840827007bc.log",
+  "log_sha256": "9f50a143a7a938c7166b8634f16fdb5d5525b7ff3b2d748e5ab0c1385a86acb0",
+  "stage_wall_seconds": 2.1599523129989393,
+  "study": "v19/transfer"
+}

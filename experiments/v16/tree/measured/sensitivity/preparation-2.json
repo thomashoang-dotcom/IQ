@@ -1,0 +1,35 @@
+{
+  "cpu": 2,
+  "catalog_s": 0.7167753079993417,
+  "range_s": 1.789126395000494,
+  "cover_s": 0.14655437199962762,
+  "common_s": 2.6524560749994635,
+  "range_info": {
+    "range_possible": 5426,
+    "range_kept": 5426,
+    "range_seconds": 1.7891138560007676,
+    "range_lp_seconds": 1.685326022987283,
+    "exceptional_proofs": 793,
+    "skyline": 85
+  },
+  "indices": {
+    "128": {
+      "tree_s": 0.00594810199982021,
+      "tree_bytes": 359516,
+      "nodes": 127,
+      "index": "9b2c860bfef85bc534dc5b4fa71f559242947fe707d79c033550e24cca7bd117"
+    },
+    "2": {
+      "tree_s": 0.06712493799932417,
+      "tree_bytes": 3565152,
+      "nodes": 6755,
+      "index": "20bc7c9c7786c94740b8501589fac94cc7cf65270bf5b72da031be883c15e635"
+    },
+    "32": {
+      "tree_s": 0.011012119999577408,
+      "tree_bytes": 614396,
+      "nodes": 511,
+      "index": "3ba84481c83857f8ef1e68a221e929e34d28482f775388049a233728d7e3ae2d"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+truth_family,case_id,n_tuples,n_attributes,method,status,requested_k,selected_count,returned_fraction,true_positives,missed_targets,precision,recall,coverage_valid
+linear,linear-5000x4,5000,4,New system v4 ranked,ok,10,10,0.002,10,47,1,0.17543859649122806,False
+linear,linear-5000x4,5000,4,ISRL AA (bounded candidates) ranked,ok,10,10,0.002,10,47,1,0.17543859649122806,False
+linear,linear-5000x4,5000,4,ISRL EA (bounded candidates) ranked,failed,10,,,,,,,
+linear,linear-10000x4,10000,4,New system v4 ranked,ok,10,10,0.001,8,99,0.8,0.07476635514018691,False
+linear,linear-10000x4,10000,4,ISRL AA (bounded candidates) ranked,ok,10,10,0.001,10,97,1,0.09345794392523364,False
+linear,linear-10000x4,10000,4,ISRL EA (bounded candidates) ranked,ok,10,10,0.001,10,97,1,0.09345794392523364,False
+linear,linear-15000x4,15000,4,New system v4 ranked,ok,10,10,0.0006666666666666666,4,99,0.4,0.038834951456310676,False
+linear,linear-15000x4,15000,4,ISRL AA (bounded candidates) ranked,ok,10,10,0.0006666666666666666,10,93,1,0.0970873786407767,False
+linear,linear-15000x4,15000,4,ISRL EA (bounded candidates) ranked,ok,10,10,0.0006666666666666666,3,100,0.3,0.02912621359223301,False
+linear,linear-5000x20,5000,20,New system v4 ranked,ok,10,10,0.002,1,0,0.1,1,True
+linear,linear-5000x20,5000,20,ISRL AA (bounded candidates) ranked,ok,10,10,0.002,0,1,0,0,False
+linear,linear-5000x20,5000,20,"ISRL EA (grouped features, bounded candidates) ranked",ok,10,10,0.002,0,1,0,0,False
+linear,linear-10000x20,10000,20,New system v4 ranked,ok,10,10,0.001,7,17,0.7,0.2916666666666667,False
+linear,linear-10000x20,10000,20,ISRL AA (bounded candidates) ranked,ok,10,10,0.001,8,16,0.8,0.3333333333333333,False
+linear,linear-10000x20,10000,20,"ISRL EA (grouped features, bounded candidates) ranked",ok,10,10,0.001,3,21,0.3,0.125,False
+linear,linear-15000x20,15000,20,New system v4 ranked,ok,10,10,0.0006666666666666666,2,5,0.2,0.2857142857142857,False
+linear,linear-15000x20,15000,20,ISRL AA (bounded candidates) ranked,ok,10,10,0.0006666666666666666,1,6,0.1,0.14285714285714285,False
+linear,linear-15000x20,15000,20,"ISRL EA (grouped features, bounded candidates) ranked",ok,10,10,0.0006666666666666666,2,5,0.2,0.2857142857142857,False
+continuous_power,case_n5000_d500_seed42,5000,500,v4,ok,10,10,0.002,10,167,1,0.05649717514124294,False
+continuous_power,case_n5000_d500_seed42,5000,500,ISRL AA (linear model),ok,10,10,0.002,10,167,1,0.05649717514124294,False
+continuous_power,case_n5000_d500_seed42,5000,500,ISRL EA (linear model),ok,10,10,0.002,10,167,1,0.05649717514124294,False
+continuous_power,case_n5000_d1000_seed42,5000,1000,v4,ok,10,10,0.002,6,83,0.6,0.06741573033707865,False
+continuous_power,case_n5000_d1000_seed42,5000,1000,ISRL AA (linear model),ok,10,10,0.002,5,84,0.5,0.056179775280898875,False
+continuous_power,case_n5000_d1000_seed42,5000,1000,ISRL EA (linear model),ok,10,10,0.002,3,86,0.3,0.033707865168539325,False
+continuous_power,case_n5000_d5000_seed42,5000,5000,v4,ok,10,10,0.002,10,6,1,0.625,False
+continuous_power,case_n5000_d5000_seed42,5000,5000,ISRL AA (linear model),ok,10,10,0.002,10,6,1,0.625,False
+continuous_power,case_n5000_d5000_seed42,5000,5000,ISRL EA (linear model),ok,10,10,0.002,10,6,1,0.625,False
+continuous_power,case_n10000_d500_seed42,10000,500,v4,ok,10,10,0.001,10,1513,1,0.006565988181221274,False
+continuous_power,case_n10000_d500_seed42,10000,500,ISRL AA (linear model),ok,10,10,0.001,10,1513,1,0.006565988181221274,False
+continuous_power,case_n10000_d500_seed42,10000,500,ISRL EA (linear model),ok,10,10,0.001,10,1513,1,0.006565988181221274,False
+continuous_power,case_n10000_d1000_seed42,10000,1000,v4,ok,10,10,0.001,10,1115,1,0.008888888888888889,False
+continuous_power,case_n10000_d1000_seed42,10000,1000,ISRL AA (linear model),ok,10,10,0.001,8,1117,0.8,0.0071111111111111115,False
+continuous_power,case_n10000_d1000_seed42,10000,1000,ISRL EA (linear model),ok,10,10,0.001,9,1116,0.9,0.008,False
+continuous_power,case_n10000_d5000_seed42,10000,5000,v4,ok,10,10,0.001,10,8284,1,0.0012056908608632747,False
+continuous_power,case_n10000_d5000_seed42,10000,5000,ISRL AA (linear model),ok,10,10,0.001,1,8293,0.1,0.00012056908608632747,False
+continuous_power,case_n10000_d5000_seed42,10000,5000,ISRL EA (linear model),ok,10,10,0.001,0,8294,0,0,False
+continuous_power,case_n15000_d500_seed42,15000,500,v4,ok,10,10,0.0006666666666666666,10,9275,1,0.0010770059235325794,False
+continuous_power,case_n15000_d500_seed42,15000,500,ISRL AA (linear model),ok,10,10,0.0006666666666666666,0,9285,0,0,False
+continuous_power,case_n15000_d500_seed42,15000,500,ISRL EA (linear model),ok,10,10,0.0006666666666666666,0,9285,0,0,False
+continuous_power,case_n15000_d1000_seed42,15000,1000,v4,ok,10,10,0.0006666666666666666,10,92,1,0.09803921568627451,False
+continuous_power,case_n15000_d1000_seed42,15000,1000,ISRL AA (linear model),ok,10,10,0.0006666666666666666,10,92,1,0.09803921568627451,False
+continuous_power,case_n15000_d1000_seed42,15000,1000,ISRL EA (linear model),ok,10,10,0.0006666666666666666,10,92,1,0.09803921568627451,False
+continuous_power,case_n15000_d5000_seed42,15000,5000,v4,ok,10,10,0.0006666666666666666,10,10753,1,0.0009291089844838799,False
+continuous_power,case_n15000_d5000_seed42,15000,5000,ISRL AA (linear model),ok,10,10,0.0006666666666666666,1,10762,0.1,9.2910898448388e-05,False
+continuous_power,case_n15000_d5000_seed42,15000,5000,ISRL EA (linear model),ok,10,10,0.0006666666666666666,0,10763,0,0,False

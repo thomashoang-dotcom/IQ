@@ -1,0 +1,10 @@
+study,buyer,truth,lower,upper,turns,inside,guard,targets,ordinary_lb,protected_lb
+nyc24_08,square_root,nonlinear,0.5,1.5,15,1,unit,649,0,0
+nyc24_09,square_root,nonlinear,0.5625,1.5,15,0,unit,649,42,11
+nyc24_10,square_root,nonlinear,0.625,1.5,15,0,unit,649,105,38
+nyc24_11,square_root,nonlinear,0.6875,1.5,15,0,unit,649,165,70
+nyc24_12,square_root,nonlinear,0.75,1.5,15,0,unit,649,212,106
+nyc24_13,square_root,nonlinear,0.8125,1.5,15,0,unit,649,250,131
+nyc24_14,square_root,nonlinear,0.875,1.5,15,0,unit,649,289,156
+nyc24_15,square_root,nonlinear,0.9375,1.5,15,0,unit,649,318,182
+nyc24_16,square_root,nonlinear,1.0,1.5,15,0,unit,649,335,213

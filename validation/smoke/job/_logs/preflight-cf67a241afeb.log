@@ -1,0 +1,6 @@
+$ verify23.py preflight
+dominance_low 17 17 47
+ceiling_low 17 17 42
+dominance_high 17 17 48
+ceiling_high 17 17 40
+Preflight passed

@@ -1,0 +1,13 @@
+$ proof/verify.py --csv @out
+First witness has 649 qualifying rows and unique favorite 1157.
+7 compatible profiles witness 690 distinct rows.
+Single-rival proofs exclude 16,455 rows. Mixtures exclude 22 more.
+Range only: 5,426 possible. After all answers: 690 possible.
+Online intersection with range-possible: 5,384.
+Range alone rejects 586 online survivors. Among the rest,
+4,672 have one-rival exclusions and 22 need several.
+For every mixture row, all individual rivals have verified counterexamples.
+Of 5,970 online survivors, 5,280 are impossible.
+Breakdown: 5,258 admit one rival, 22 require more.
+Point set: 5 possible rows of 5.
+Verified. This is a fixed-transcript audit, with no online timing claim.

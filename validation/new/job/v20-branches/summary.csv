@@ -1,0 +1,5 @@
+limit,histories,viable,rows,separate,shared,cuts,support_sum,support_max,all_shared_improve
+1,5,5,752,409,409,371,651,4,False
+2,5,10,807,714,519,483,860,4,True
+4,5,20,841,1266,670,627,1155,4,True
+all,5,36,859,2166,831,785,1427,4,True

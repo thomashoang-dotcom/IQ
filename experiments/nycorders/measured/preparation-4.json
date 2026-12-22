@@ -1,0 +1,15 @@
+{
+  "cpu": 4,
+  "build_s": 2.700758381999549,
+  "range_s": 9.10359407100077,
+  "cover_s": 0.6488670700000512,
+  "range_rows": 5426,
+  "range_info": {
+    "range_possible": 5426,
+    "range_kept": 5426,
+    "range_seconds": 9.103581199999098,
+    "range_lp_seconds": 8.60018229997877,
+    "exceptional_proofs": 793,
+    "skyline": 85
+  }
+}

@@ -1,0 +1,4 @@
+$ run.py --verify
+729 directed graphs checked, 551 strict conflicts. Cycle, model, unknown and trust tests passed.
+Cutoff audit 150 profiles 413785 rows, 0 changed labels
+Dual exclusions 204 of 793 surviving branches with unknown rows 12 exact unions 60

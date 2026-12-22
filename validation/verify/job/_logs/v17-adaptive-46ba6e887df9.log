@@ -1,0 +1,23 @@
+$ run.py --verify
+Checked 324 trajectory replay records, including matched random indices.
+Replayed both checks on 220 distinct histories.
+Comparison-only subbox contradictions checked in secondary certificates 4
+Secondary stage 5 branches checked. Output counts apply to the primary run below.
+abstain entropy observed covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 17.056 changed 36 median seconds 0.334
+abstain entropy protected covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 22.917 changed 36 median seconds 0.937
+abstain random observed covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 33.472 changed 29 median seconds 0.167
+abstain random protected covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 43.056 changed 29 median seconds 0.329
+abstain reinforce observed covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 23.194 changed 36 median seconds 0.186
+abstain reinforce protected covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 36.472 changed 36 median seconds 0.396
+clean entropy observed covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 15.333 changed 0 median seconds 0.306
+clean entropy protected covered 36 exact 35 misses 0 unresolved 1 fallback 0 mean rows 21.333 changed 0 median seconds 1.038
+clean random observed covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 31.444 changed 0 median seconds 0.173
+clean random protected covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 41.389 changed 0 median seconds 0.36
+clean reinforce observed covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 24.444 changed 0 median seconds 0.209
+clean reinforce protected covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 34.694 changed 0 median seconds 0.508
+flip entropy observed covered 29 exact 27 misses 11 unresolved 567 fallback 9 mean rows 25.917 changed 36 median seconds 0.302
+flip entropy protected covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 21.417 changed 36 median seconds 0.906
+flip random observed covered 33 exact 21 misses 8 unresolved 945 fallback 15 mean rows 39.083 changed 36 median seconds 0.159
+flip random protected covered 36 exact 35 misses 0 unresolved 2 fallback 0 mean rows 37.361 changed 36 median seconds 0.328
+flip reinforce observed covered 24 exact 31 misses 29 unresolved 193 fallback 3 mean rows 21.556 changed 36 median seconds 0.224
+flip reinforce protected covered 36 exact 36 misses 0 unresolved 0 fallback 0 mean rows 33.556 changed 36 median seconds 0.552

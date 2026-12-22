@@ -1,0 +1,51 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "affinity": [
+    4,
+    5
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "code": {
+    "deadlines/design.json": "fd8c579bc129eccddd3d32ae3b9086bd98680781fc13bca0978f0869e188de22",
+    "deadlines/run.py": "a3c087b49663a83ace882a8f81178b1be77c13239766fd54bed199b1bdab1a25",
+    "cert23/verify23.py": "f5af75cdb892e14237593c7617b85c2e9f0c2b3fb42fee3eb34b4c3eeb9a3a14",
+    "v14/nyc/search.py": "4472579f1c775fad5b75ccac60929fa70d20bfb5f41cc544254800c315683c18",
+    "v14/nyc/check.py": "c6e76aa55075252ca4d02d02cd5166fc3aa78ba85374296e9180ea5d7091272f",
+    "v14/nyc/proof/verify.py": "3d9a9546240b71e532ac292f6c0da688a916ddbdfa0f3dcdb2f920808022b408"
+  },
+  "inputs": {
+    "fixture.json": "0a6c68a032e19d96af75205321ab3b75f137284c261315277e25118f97ce5172",
+    "interviews.json": "1e8b69be524c66a98003472a2efd70828d24d3bfef537207674c88dd5eb95fb5"
+  },
+  "preflight": {
+    "dominance_low": {
+      "tests": 47,
+      "kept": 17,
+      "seen": 17
+    },
+    "ceiling_low": {
+      "tests": 42,
+      "kept": 17,
+      "seen": 17
+    },
+    "dominance_high": {
+      "tests": 48,
+      "kept": 17,
+      "seen": 17
+    },
+    "ceiling_high": {
+      "tests": 40,
+      "kept": 17,
+      "seen": 17
+    }
+  },
+  "run_id": "5e5f6e6aed4742a0a80ac66f06d2dfeb"
+}

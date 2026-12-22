@@ -1,0 +1,3 @@
+$ run.py --verify
+Threshold, zero, inconclusive, strict, tie, near, abstain and cap checks passed.
+28 range masks unchanged. All rows resolved.

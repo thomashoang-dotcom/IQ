@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v16-selector-5073cb0bf136.log",
+  "log_sha256": "11b5b6efb7bd8db58930b28ca692e1326abc4ba886ad816aa521bbdae66247ac",
+  "stage_wall_seconds": 7.892126971997641,
+  "study": "v16/selector"
+}

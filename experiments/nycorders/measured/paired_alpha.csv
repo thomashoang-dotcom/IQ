@@ -1,0 +1,3 @@
+dataset,family,eligible,joint,ceiling,dominance,lower,tie,higher
+NYC2024,linear,3,3,0.22681112955367966,0.22681112955367966,0,3,0
+NYC2024,nonlinear,3,3,0.2141513045031387,0.2141513045031387,0,3,0

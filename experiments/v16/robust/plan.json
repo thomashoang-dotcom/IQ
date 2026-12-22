@@ -1,0 +1,11 @@
+{
+"catalog":"transfer/fixture.json, 128 NYC 2023 rows",
+"development":"36 archived entropy sessions on seeds 912001..912018",
+"new_weights":[953101,953102,953103,953104,953105,953106,953107,953108,953109,953110,953111,953112],
+"draw":"PCG64(seed) Dirichlet(1,1,1,1) then Uniform[0.5,1.5]^4; paired unit and nonlinear powers. Frozen original entropy implementation, learner seed 9000000+seed. No volunteered orders.",
+"conditions":["clean","last","smallest","largest"],
+"intervention":"fixed queried pairs, flip only specified observed binary reply. Margin determined by simulator, first index breaks ties. Keep repeated scenarios identifiable.",
+"budget":"one range plus fourteen paid replies, simulated. No re-fitting after corruption. Range [0.5,1.5], c=21/20.",
+"proof":"24 ascending mean candidates from the same checked range set for each history. Compare all 15 histories with the branch using support of the observed proofs. In shared mode omit only proposals for an already excluded pivot and pass along the reusable exclusions. Both are outer sets. No exactness claim.",
+"timing":"primary time from solving the observed interview through all corrections including union. Shared base generated once per distinct observed history. Alternate order of additional plans. Range and acquisition, memoization across identical scenarios, I/O, scoring and independent replay excluded."
+}

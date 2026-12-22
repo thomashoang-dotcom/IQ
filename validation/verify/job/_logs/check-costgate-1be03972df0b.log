@@ -1,0 +1,12 @@
+$ check.py results
+81 invocations, 3 distinct inputs, 6 users, all prompt identities, decisions, hashes and timing totals checked.
+Calibration search total in ms: 5731.477171
+index skip 0 0.77
+index verify 9 1.203
+index policy 0 0.875
+scan skip 0 6.218
+scan verify 9 4.643
+scan policy 3 4.711
+distribution skip 0 32.532
+distribution verify 9 26.776
+distribution policy 7 28.957

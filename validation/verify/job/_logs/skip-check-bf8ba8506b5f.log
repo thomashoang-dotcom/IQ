@@ -1,0 +1,3 @@
+$ verify.py
+Passed 6 regenerated catalog proofs, 21 transcripts, and 20 measured batch checks.
+Passed 9 offline L4 proofs and negative controls. Minimum order, choice and spread bounds [1.90046320e-05 1.04861843e-05 1.13052549e-05]

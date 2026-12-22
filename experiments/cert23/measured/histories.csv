@@ -1,0 +1,83 @@
+history,first_id,appearances,ids
+0,s00re,2,s00re s01re
+1,s00en,1,s00en
+2,s00ra,2,s00ra s01ra
+3,s01en,1,s01en
+4,s02re,2,s02re s03re
+5,s02en,1,s02en
+6,s02ra,1,s02ra
+7,s03en,1,s03en
+8,s03ra,1,s03ra
+9,s04re,1,s04re
+10,s04en,1,s04en
+11,s04ra,2,s04ra s05ra
+12,s05re,1,s05re
+13,s05en,1,s05en
+14,s06re,2,s06re s07re
+15,s06en,1,s06en
+16,s06ra,2,s06ra s07ra
+17,s07en,1,s07en
+18,s08re,2,s08re s09re
+19,s08en,1,s08en
+20,s08ra,1,s08ra
+21,s09en,1,s09en
+22,s09ra,1,s09ra
+23,s10re,2,s10re s11re
+24,s10en,1,s10en
+25,s10ra,2,s10ra s11ra
+26,s11en,1,s11en
+27,s12re,1,s12re
+28,s12en,1,s12en
+29,s12ra,1,s12ra
+30,s13re,1,s13re
+31,s13en,1,s13en
+32,s13ra,1,s13ra
+33,s14re,2,s14re s15re
+34,s14en,1,s14en
+35,s14ra,2,s14ra s15ra
+36,s15en,1,s15en
+37,s16re,2,s16re s17re
+38,s16en,2,s16en s17en
+39,s16ra,2,s16ra s17ra
+40,s18re,1,s18re
+41,s18en,2,s18en s19en
+42,s18ra,2,s18ra s19ra
+43,s19re,1,s19re
+44,s20re,1,s20re
+45,s20en,1,s20en
+46,s20ra,1,s20ra
+47,s21re,1,s21re
+48,s21en,1,s21en
+49,s21ra,1,s21ra
+50,s22re,1,s22re
+51,s22en,2,s22en s23en
+52,s22ra,1,s22ra
+53,s23re,1,s23re
+54,s23ra,1,s23ra
+55,s24re,1,s24re
+56,s24en,1,s24en
+57,s24ra,2,s24ra s25ra
+58,s25re,1,s25re
+59,s25en,1,s25en
+60,s26re,1,s26re
+61,s26en,1,s26en
+62,s26ra,2,s26ra s27ra
+63,s27re,1,s27re
+64,s27en,1,s27en
+65,s28re,1,s28re
+66,s28en,1,s28en
+67,s28ra,2,s28ra s29ra
+68,s29re,1,s29re
+69,s29en,1,s29en
+70,s30re,1,s30re
+71,s30en,2,s30en s31en
+72,s30ra,2,s30ra s31ra
+73,s31re,1,s31re
+74,s32re,1,s32re
+75,s32en,1,s32en
+76,s32ra,2,s32ra s33ra
+77,s33re,1,s33re
+78,s33en,1,s33en
+79,s34re,2,s34re s35re
+80,s34en,2,s34en s35en
+81,s34ra,2,s34ra s35ra

@@ -1,0 +1,4 @@
+$ run.py --verify
+London {'build': 2123.4149589999997, 'targets': 57, 'buyer_screen_rows': 9966, 'catalog_rows': 9113, 'both_rows': 8051, 'buyer_screen': 406.4952885, 'catalog': 372.967017, 'both': 334.71415850000005, 'payback_batches': 30}
+Dallas {'build': 751.207845, 'targets': 22, 'buyer_screen_rows': 1344, 'catalog_rows': 1111, 'both_rows': 921, 'buyer_screen': 64.860466, 'catalog': 56.88501149999999, 'both': 45.4347785, 'payback_batches': 39}
+Denver {'build': 679.7243110000001, 'targets': 7, 'buyer_screen_rows': 1420, 'catalog_rows': 728, 'both_rows': 653, 'buyer_screen': 67.61547, 'catalog': 35.7254875, 'both': 32.05075, 'payback_batches': 20}

@@ -1,0 +1,19 @@
+{
+  "IQ_PVLDB_v1_reproducibility.zip": {
+    "sha256": "a0ab45fc0c4cf3076b67103106d80dcf95e03c8c0694d56ebf3c2c6191d06943",
+    "members": {
+      "analysis/diagnostic/results/low-witnesses.json": "e31fd06778f2ae1c9c930c8b78d8391fda300a3e0dbd26697376a78ba36b520e"
+    }
+  },
+  "IQ_Reviewer_Diagnostics.zip": {
+    "sha256": "90b93bb4c74a4fc3ac96cc6b4cf5246a0a37c6cfccb06cdfae11ecea70569d13",
+    "members": {
+      "checked/endpoint_witnesses.json": "e98c97593d36e907634ee1562ed32ffc5a623d5e6d611552505bef06e3eb7e80",
+      "checked/mixed_proofs.json": "0dd274691c8830b0a5834852b055adc651788db2b44fa9c5960de3f237ec9d81"
+    }
+  },
+  "iq_ample_v1_full_all_results (1).zip": {
+    "sha256": "9adecdb8aea8830af911a47b106823e26bfac0d4f62b64e2a6e5922b96f095d3",
+    "members": {}
+  }
+}

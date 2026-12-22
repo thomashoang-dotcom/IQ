@@ -1,0 +1,33 @@
+\section{The IQ interview}
+\label{sec:iq}
+Each answer updates the ranking model. Validated answers also constrain the filter directly.
+
+
+\subsection{Fitting scores and selecting questions}
+IQ sets $w=\mathrm{softmax}(z)$ and $p_j=\ell+(h-\ell)\sigma(r_j)$, where $\sigma$ is logistic. The initial model assigns equal weights and midpoint powers. We call the main estimate the \emph{point fit} and the eight alternatives the \emph{ensemble}. For $t>0$ answers, encode a choice of $a_i$, $b_i$ or a tie as $y_i=1,0,\tfrac12$, respectively. Set $s_i=\tau[U_\theta(a_i)-U_\theta(b_i)]$. IQ minimizes
+\begin{equation}
+ \frac1t\sum_i[\log(1+e^{s_i})-y_i s_i]
+ +\lambda R(z,r)+\gamma L_{\rm open}(z,r).
+ \label{eq:loss}
+\end{equation}
+$R$ penalizes squared centered weight logits, a shared shift in power logits and individual deviations. $L_{\rm open}$ penalizes violations of stated orders and curvature, vanishing for neutral openings. An accepted order $w_i\geq w_j$ adds $\log(1+\exp(z_j-z_i))$ to this penalty and a mandatory constraint to the filter. With $\tau=100$, $\lambda=.1$ and $\gamma=.25$, IQ reruns L-BFGS-B after each answer for up to 80 iterations on the point fit and 12 on each of eight additional fits with perturbed priors and exponentially reweighted observations.
+
+\paragraph{Choosing a pair}
+IQ samples up to 256 rows uniformly without replacement. The pool combines the top twelve rows by point score with each additional fit's favorite in the sample. In each of at most 384 draws, IQ picks the first item uniformly from this pool with probability .75 and from the entire sample otherwise. It draws the second uniformly from the sample. IQ keeps up to 32 distinct unasked pairs. If none remain, it takes the first available pair in the sample.
+
+For pair $(a,b)$ let $D_e=U_{\theta_e}(a)-U_{\theta_e}(b)$ and $q=\frac18\sum_e\sigma(\tau D_e)$. IQ ranks pairs by $\beta^\top f$. In order, $f$ contains a constant, binary entropy of $q$, $4q(1-q)$, normalized standard deviation $s$ of $D_e$, normalized Euclidean distance, the higher point score scaled to the sample range, balance and $s$ times the remaining budget fraction. Divide distance by $\sqrt d$, then normalize spread and distance by their respective maxima over pairs plus $10^{-12}$. Balance is $1-\min(1,|\bar D|/[5(\mathrm{sd}(D)+10^{-8})])$.
+
+During training IQ samples pairs by softmax. REINFORCE~\cite{reinforce} multiplies the selected features minus their policy mean by the remaining cumulative reward minus a running baseline. Rewards reflect estimation error, regret, coverage, normalized excess utility gap, set size and computation. The serial policy trained on 48 simulated episodes of 32 rows, cycling through 6, 12, 24 and 48 attributes. At query time IQ picks the highest-scoring pair with fixed coefficients $(0,.081,.144,.497,.125,.138,.005,.028)$ rounded here to three decimals.
+
+\subsection{What the attribute graph records}
+After selecting a pair, IQ projects up to 128 observations per attribute into 16 dimensions, links attributes by absolute cosine similarity and retrieves two-hop neighborhoods. The serial runs use Leiden~\cite{leiden} for communities, with connected components as a fallback. The six-attribute graphs contain all 15 edges. Computing similarities in blocks uses $O(d^2)$ time and $O(64d)$ temporary scores.
+
+\paragraph{One gate, three signals}
+For $\Delta_j=|a_j-b_j|$ set $u_j=\mathrm{sd}_e(w_{ej})+\hat w_j\mathrm{sd}_e(p_{ej})/(h-\ell)$. Retrieval starts at the three attributes with largest $\Delta_j(\hat w_j+u_j+10^{-12})$. A heuristic mixture-of-experts (MoE) gate~\cite{shazeer2017,graphmoerag} records weights for trade-offs, uncertainty and text
+\[
+  g=\mathrm{softmax}\left(\sum_j\Delta_j\hat w_j,\ \sum_j\Delta_j u_j,\ 1\right).
+\]
+The text logit is constant. IQ records the weights without training separate experts or changing the pair. The serial template shows both records and the simulator chooses by ID. Qwen3-8B~\cite{qwen}, when enabled, proposes weight comparisons for literal checks and writes summaries.
+
+\paragraph{Ranking and membership}
+Scoring in blocks costs $O((E+1)nd)$ for $E=8$ additional fits. IQ returns a ranking, the \emph{point set} $T_\epsilon(\hat\theta)$ from the main fit and the \emph{empirical union} of the target sets from all nine fits. Neither empirical set guarantees coverage. The fits may violate answers or omit compatible profiles.

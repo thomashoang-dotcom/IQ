@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v18-reports-41450436e3b8.log",
+  "log_sha256": "d2b7e0d6336836d6fd86a588941549cec77d430f07c1e1bce3d6921098416990",
+  "stage_wall_seconds": 17.377987547002704,
+  "study": "v18/reports"
+}

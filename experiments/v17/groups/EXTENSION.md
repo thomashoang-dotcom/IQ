@@ -1,0 +1,3 @@
+# Additional NYC study
+
+Use the original 17,167 features and existing development choice for each index. Draw six new independent weight vectors from the uniform simplex using PCG64 seeds 961701 through 961706. Use unit powers and separately sampled Uniform[.5,1.5] powers for each vector. The original filtered entropy selector uses the 80-step auxiliary limit and paired learner seed 8400000 plus the profile index (0 to 5). It can ask at most 14 comparisons after the range answer. Hold all questions and answers fixed across verifiers. No volunteered preferences. Verify the same four arms. Four rotations for each distinct history. Keep the new timings separate from the earlier test runs.

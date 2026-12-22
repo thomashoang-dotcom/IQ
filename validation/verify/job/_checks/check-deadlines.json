@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "check.py measured"
+  ],
+  "files": {},
+  "log": "check-deadlines-13f8caf98061.log",
+  "log_sha256": "2b8d92c4b7e5d99006d360a6d97df54fef2ee57bf19a38ac94289b98da93efd5",
+  "stage_wall_seconds": 10.094081189999997,
+  "study": "deadlines"
+}

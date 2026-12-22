@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "verify.py",
+    "proofs/nyc/verify_nyc.py",
+    "proofs/six/verify_partition.py"
+  ],
+  "files": {},
+  "log": "archive-check-0021213e121c.log",
+  "log_sha256": "760bfb2b3d1c5c863361f6904a73b48681ff6e9b52ad8be2093e579d8dd0393e",
+  "stage_wall_seconds": 4.784397658000671,
+  "study": "v14/archive"
+}

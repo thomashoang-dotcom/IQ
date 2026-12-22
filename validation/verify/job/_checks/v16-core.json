@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v16-core-3a4e5c9a8b8d.log",
+  "log_sha256": "c249acd0ce512dd4ea20f0a87db1be0772694c0ca973f4ba776af5a0b4197448",
+  "stage_wall_seconds": 12.020737345999805,
+  "study": "v16/core"
+}

@@ -1,0 +1,1621 @@
+dataset,phase,truth,output,left,left_cap,right,right_cap,seed,eligible,joint,left_misses,right_misses,size_delta,f1_delta,left_alpha,right_alpha,comparison,reason
+NYC_2023,fixed,linear,point,random,80,random,12,912001,1,1,0,0,0,0.0,0.0011499706891383576,0.0011499706891383576,tie,
+NYC_2023,fixed,linear,point,random,80,random,12,912002,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912003,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,random,80,random,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,random,80,random,12,912006,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,random,80,random,12,912008,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912009,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912010,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912011,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912012,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912013,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912015,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912016,1,0,8,8,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,random,80,random,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,random,80,random,12,912018,1,0,4,4,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912002,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912003,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912006,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.0004919128393947592,0.0004919128393947592,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912008,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912009,1,1,0,0,0,0.0,0.015510320208849127,0.015510320208849127,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912010,1,1,0,0,0,0.0,0.12434505176505717,0.12434505176505717,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912011,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912013,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.00020995216287766905,0.00020995216287766905,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912016,1,0,10,10,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.0011499706891383576,0.0011499706891383576,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912002,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912003,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.009299489308528863,0.009299489308528863,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912006,1,1,0,0,0,0.0,0.0026715069314644513,0.0026715069314644513,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912008,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912010,1,1,0,0,0,0.0,0.023724783096952917,0.023724783096952917,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912012,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912013,1,1,0,0,0,0.0,0.017583425963457855,0.017583425963457855,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912015,1,1,0,0,0,0.0,0.00020995216287766905,0.00020995216287766905,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912016,1,0,11,11,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,entropy,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912001,1,1,0,0,1,-0.1428571428571429,0.0011499706891383576,0.0,higher,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912002,1,0,1,2,1,0.10909090909090902,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912003,1,0,2,3,1,0.13333333333333341,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912004,1,1,0,0,1,-0.11111111111111116,0.009299489308528863,0.0,higher,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912006,1,0,0,1,0,0.15384615384615385,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912007,1,1,0,0,-1,0.19999999999999996,0.0,0.0004919128393947592,lower,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912008,1,0,2,1,-1,-0.08974358974358976,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912009,1,1,0,0,-2,0.25,0.0,0.015510320208849127,lower,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912010,1,1,0,0,-5,0.2777777777777778,0.023724783096952917,0.12434505176505717,lower,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912011,1,0,1,2,1,0.1785714285714286,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912012,1,0,1,0,-1,-0.19999999999999996,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912013,1,0,0,2,1,0.32727272727272727,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912014,1,0,2,2,-1,0.09523809523809523,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912015,1,1,0,0,0,0.0,0.00020995216287766905,0.00020995216287766905,tie,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912016,1,0,11,10,0,-0.1111111111111111,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,12,reinforce,12,912018,1,0,2,3,0,0.2222222222222222,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912001,1,1,0,0,1,-0.1428571428571429,0.0011499706891383576,0.0,higher,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912002,1,0,1,2,1,0.10909090909090902,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912003,1,0,2,3,1,0.13333333333333341,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912004,1,1,0,0,1,-0.11111111111111116,0.009299489308528863,0.0,higher,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912006,1,0,0,1,0,0.15384615384615385,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912007,1,1,0,0,-1,0.19999999999999996,0.0,0.0004919128393947592,lower,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912008,1,0,2,1,-1,-0.08974358974358976,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912009,1,1,0,0,-2,0.25,0.0,0.015510320208849127,lower,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912010,1,1,0,0,-5,0.2777777777777778,0.023724783096952917,0.12434505176505717,lower,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912011,1,0,1,2,1,0.1785714285714286,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912012,1,0,1,0,-1,-0.19999999999999996,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912013,1,0,0,2,1,0.32727272727272727,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912014,1,0,2,2,-1,0.09523809523809523,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912015,1,1,0,0,0,0.0,0.00020995216287766905,0.00020995216287766905,tie,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912016,1,0,11,10,0,-0.1111111111111111,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,reinforce,80,912018,1,0,2,3,0,0.2222222222222222,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912001,1,1,0,0,0,0.0,0.0011499706891383576,0.0011499706891383576,tie,
+NYC_2023,fixed,linear,point,entropy,12,random,12,912002,1,0,1,2,0,0.18181818181818177,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912003,1,0,2,3,-1,0.25454545454545463,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912004,1,1,0,0,1,-0.11111111111111116,0.009299489308528863,0.0,higher,
+NYC_2023,fixed,linear,point,entropy,12,random,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,12,random,12,912006,1,0,0,2,2,0.19580419580419584,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,12,random,12,912008,1,0,2,3,1,0.10606060606060608,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912009,1,0,0,1,-4,0.6,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912010,1,0,0,1,-2,0.5,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912011,1,0,1,3,3,0.35,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912012,1,0,1,2,-1,0.46666666666666673,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912013,1,0,0,2,2,0.2828282828282829,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912015,1,0,0,1,-1,0.20879120879120883,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912016,1,0,11,8,-3,-0.25396825396825395,,,,missed target
+NYC_2023,fixed,linear,point,entropy,12,random,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,12,random,12,912018,1,0,2,4,3,0.4444444444444444,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912001,1,1,0,0,0,0.0,0.0011499706891383576,0.0011499706891383576,tie,
+NYC_2023,fixed,linear,point,entropy,80,random,80,912002,1,0,1,2,0,0.18181818181818177,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912003,1,0,2,3,-1,0.25454545454545463,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912004,1,1,0,0,1,-0.11111111111111116,0.009299489308528863,0.0,higher,
+NYC_2023,fixed,linear,point,entropy,80,random,80,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,random,80,912006,1,0,0,2,2,0.19580419580419584,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,random,80,912008,1,0,2,3,1,0.10606060606060608,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912009,1,0,0,1,-4,0.6,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912010,1,0,0,1,-2,0.5,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912011,1,0,1,3,3,0.35,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912012,1,0,1,2,-1,0.46666666666666673,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912013,1,0,0,2,2,0.2828282828282829,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912015,1,0,0,1,-1,0.20879120879120883,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912016,1,0,11,8,-3,-0.25396825396825395,,,,missed target
+NYC_2023,fixed,linear,point,entropy,80,random,80,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,entropy,80,random,80,912018,1,0,2,4,3,0.4444444444444444,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912001,1,1,0,0,-1,0.1428571428571429,0.0,0.0011499706891383576,lower,
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912002,1,0,2,2,-1,0.07272727272727275,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912003,1,0,3,3,-2,0.12121212121212122,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912006,1,0,1,2,2,0.04195804195804198,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912007,1,1,0,0,1,-0.19999999999999996,0.0004919128393947592,0.0,higher,
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912008,1,0,1,3,2,0.19580419580419584,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912009,1,0,0,1,-2,0.35,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912010,1,0,0,1,3,0.2222222222222222,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912011,1,0,2,3,2,0.17142857142857137,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912012,1,0,0,2,0,0.6666666666666667,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912013,1,0,2,2,1,-0.0444444444444444,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912014,1,0,2,2,1,-0.09523809523809523,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912015,1,0,0,1,-1,0.20879120879120883,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912016,1,0,10,8,-3,-0.14285714285714285,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,12,random,12,912018,1,0,3,4,3,0.2222222222222222,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912001,1,1,0,0,-1,0.1428571428571429,0.0,0.0011499706891383576,lower,
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912002,1,0,2,2,-1,0.07272727272727275,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912003,1,0,3,3,-2,0.12121212121212122,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912006,1,0,1,2,2,0.04195804195804198,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912007,1,1,0,0,1,-0.19999999999999996,0.0004919128393947592,0.0,higher,
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912008,1,0,1,3,2,0.19580419580419584,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912009,1,0,0,1,-2,0.35,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912010,1,0,0,1,3,0.2222222222222222,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912011,1,0,2,3,2,0.17142857142857137,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912012,1,0,0,2,0,0.6666666666666667,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912013,1,0,2,2,1,-0.0444444444444444,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912014,1,0,2,2,1,-0.09523809523809523,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912015,1,0,0,1,-1,0.20879120879120883,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912016,1,0,10,8,-3,-0.14285714285714285,,,,missed target
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,point,reinforce,80,random,80,912018,1,0,3,4,3,0.2222222222222222,,,,missed target
+NYC_2023,fixed,linear,empirical,random,80,random,12,912001,1,1,0,0,0,0.0,0.11085784305786284,0.11085784305786284,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912002,1,1,0,0,0,0.0,0.07935526398082482,0.07935526398082482,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912003,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,random,80,random,12,912004,1,1,0,0,0,0.0,0.17773022057191834,0.17773022057191834,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912005,1,1,0,0,0,0.0,0.2034960929151013,0.2034960929151013,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912006,1,1,0,0,0,0.0,0.16880354474146597,0.16880354474146597,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912007,1,1,0,0,0,0.0,0.1560720824293108,0.1560720824293108,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912008,1,1,0,0,0,0.0,0.16711696039055102,0.16711696039055102,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912009,1,1,0,0,0,0.0,0.4295055731430069,0.4295055731430069,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912010,1,1,0,0,0,0.0,0.12434505176505717,0.12434505176505717,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912011,1,1,0,0,0,0.0,0.0277302026214562,0.0277302026214562,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912012,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,random,80,random,12,912013,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,random,80,random,12,912014,1,1,0,0,0,0.0,0.15373173825549136,0.15373173825549136,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912015,1,1,0,0,0,0.0,0.0851935489793586,0.0851935489793586,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912016,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,random,80,random,12,912017,1,1,0,0,0,0.0,0.14296198566124663,0.14296198566124663,tie,
+NYC_2023,fixed,linear,empirical,random,80,random,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912001,1,1,0,0,0,0.0,0.10382151605129963,0.10382151605129963,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.02199991744183727,0.02199991744183727,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912003,1,1,0,0,0,0.0,0.005731922274610612,0.005731922274610612,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.09342358234588821,0.09342358234588821,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912005,1,1,0,0,0,0.0,0.33594978510025086,0.33594978510025086,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912006,1,1,0,0,0,0.0,0.02672390431921845,0.02672390431921845,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.0004919128393947592,0.0004919128393947592,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.026482484563213893,0.026482484563213893,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912009,1,1,0,0,0,0.0,0.015510320208849127,0.015510320208849127,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912010,1,1,0,0,0,0.0,0.14680616447734085,0.14680616447734085,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.09988285571626965,0.09988285571626965,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912013,1,1,0,0,0,0.0,0.03814224486586226,0.03814224486586226,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912014,1,1,0,0,0,0.0,0.0390837224930799,0.0390837224930799,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.00943691472643271,0.00943691472643271,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912016,1,0,7,6,-1,-0.06493506493506496,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.04587521903168423,0.04587521903168423,tie,
+NYC_2023,fixed,linear,empirical,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.04028622491797662,0.04028622491797662,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912002,1,1,0,0,0,0.0,0.004359831494962663,0.004359831494962663,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912003,1,1,0,0,0,0.0,0.00955278590080022,0.00955278590080022,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.009299489308528863,0.009299489308528863,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.13288474061483313,0.13288474061483313,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912006,1,1,0,0,0,0.0,0.012127196629078685,0.012127196629078685,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912007,1,1,0,0,-1,0.0714285714285714,0.05302804887185253,0.05302804887185253,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912008,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.012618640524722502,0.012618640524722502,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912010,1,1,0,0,0,0.0,0.029054283488656907,0.029054283488656907,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.07849896956118463,0.07849896956118463,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912013,1,1,0,0,-1,0.02941176470588236,0.03357412746842958,0.03357412746842958,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912014,1,1,0,0,0,0.0,0.0786894599671959,0.0786894599671959,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912015,1,1,0,0,0,0.0,0.01732688049218678,0.01732688049218678,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912016,1,0,8,8,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,linear,empirical,entropy,80,entropy,12,912018,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912001,1,1,0,0,-3,0.20454545454545459,0.04028622491797662,0.10382151605129963,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912002,1,1,0,0,-1,0.06593406593406603,0.004359831494962663,0.02199991744183727,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912003,1,1,0,0,1,-0.06593406593406603,0.00955278590080022,0.005731922274610612,higher,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912004,1,1,0,0,-1,0.0888888888888888,0.009299489308528863,0.09342358234588821,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912005,1,1,0,0,-5,0.2272727272727273,0.13288474061483313,0.33594978510025086,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912006,1,1,0,0,3,-0.13333333333333341,0.012127196629078685,0.02672390431921845,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912007,1,1,0,0,3,-0.30000000000000004,0.05302804887185253,0.0004919128393947592,higher,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912008,1,0,1,0,-2,-0.01025641025641022,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912009,1,1,0,0,0,0.0,0.012618640524722502,0.015510320208849127,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912010,1,1,0,0,-6,0.2181818181818182,0.029054283488656907,0.14680616447734085,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912011,1,0,1,1,1,-0.06666666666666665,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912012,1,1,0,0,-1,0.08333333333333337,0.07849896956118463,0.09988285571626965,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912013,1,1,0,0,0,0.0,0.03357412746842958,0.03814224486586226,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912014,1,1,0,0,1,-0.07272727272727275,0.0786894599671959,0.0390837224930799,higher,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912015,1,1,0,0,1,-0.050000000000000044,0.01732688049218678,0.00943691472643271,higher,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912016,1,0,8,6,-1,-0.1601731601731602,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912017,1,1,0,0,-3,0.2727272727272727,0.0,0.04587521903168423,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,reinforce,12,912018,1,0,1,3,5,0.2,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912001,1,1,0,0,-3,0.20454545454545459,0.04028622491797662,0.10382151605129963,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912002,1,1,0,0,-1,0.06593406593406603,0.004359831494962663,0.02199991744183727,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912003,1,1,0,0,1,-0.06593406593406603,0.00955278590080022,0.005731922274610612,higher,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912004,1,1,0,0,-1,0.0888888888888888,0.009299489308528863,0.09342358234588821,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912005,1,1,0,0,-5,0.2272727272727273,0.13288474061483313,0.33594978510025086,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912006,1,1,0,0,3,-0.13333333333333341,0.012127196629078685,0.02672390431921845,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912007,1,1,0,0,2,-0.22857142857142865,0.05302804887185253,0.0004919128393947592,higher,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912008,1,0,1,0,-2,-0.01025641025641022,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912009,1,1,0,0,0,0.0,0.012618640524722502,0.015510320208849127,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912010,1,1,0,0,-6,0.2181818181818182,0.029054283488656907,0.14680616447734085,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912011,1,0,1,1,1,-0.06666666666666665,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912012,1,1,0,0,-1,0.08333333333333337,0.07849896956118463,0.09988285571626965,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912013,1,1,0,0,-1,0.02941176470588236,0.03357412746842958,0.03814224486586226,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912014,1,1,0,0,1,-0.07272727272727275,0.0786894599671959,0.0390837224930799,higher,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912015,1,1,0,0,1,-0.050000000000000044,0.01732688049218678,0.00943691472643271,higher,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912016,1,0,8,7,0,-0.09523809523809523,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912017,1,1,0,0,-3,0.2727272727272727,0.0,0.04587521903168423,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,reinforce,80,912018,1,0,1,3,5,0.2,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912001,1,1,0,0,-6,0.32142857142857145,0.04028622491797662,0.11085784305786284,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912002,1,1,0,0,-6,0.2914979757085021,0.004359831494962663,0.07935526398082482,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912003,1,0,0,2,-3,0.38655462184873945,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912004,1,1,0,0,-8,0.4183006535947712,0.009299489308528863,0.17773022057191834,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912005,1,1,0,0,-3,0.1558441558441559,0.13288474061483313,0.2034960929151013,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912006,1,1,0,0,-2,0.06666666666666665,0.012127196629078685,0.16880354474146597,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912007,1,1,0,0,-3,0.13636363636363635,0.05302804887185253,0.1560720824293108,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912008,1,0,1,0,-9,0.2867132867132868,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912009,1,1,0,0,-8,0.375,0.012618640524722502,0.4295055731430069,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912010,1,1,0,0,-5,0.2,0.029054283488656907,0.12434505176505717,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912011,1,0,1,0,-3,-0.015384615384615441,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912012,1,0,0,1,-4,0.4166666666666667,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912013,1,0,0,1,4,0.009049773755656076,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912014,1,1,0,0,-2,0.11188811188811187,0.0786894599671959,0.15373173825549136,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912015,1,1,0,0,-4,0.15000000000000002,0.01732688049218678,0.0851935489793586,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912016,1,0,8,3,-6,-0.26455026455026454,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912017,1,1,0,0,-6,0.4285714285714286,0.0,0.14296198566124663,lower,
+NYC_2023,fixed,linear,empirical,entropy,12,random,12,912018,1,0,1,2,4,0.036363636363636376,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912001,1,1,0,0,-6,0.32142857142857145,0.04028622491797662,0.11085784305786284,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912002,1,1,0,0,-6,0.2914979757085021,0.004359831494962663,0.07935526398082482,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912003,1,0,0,2,-3,0.38655462184873945,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912004,1,1,0,0,-8,0.4183006535947712,0.009299489308528863,0.17773022057191834,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912005,1,1,0,0,-3,0.1558441558441559,0.13288474061483313,0.2034960929151013,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912006,1,1,0,0,-2,0.06666666666666665,0.012127196629078685,0.16880354474146597,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912007,1,1,0,0,-4,0.20779220779220775,0.05302804887185253,0.1560720824293108,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912008,1,0,1,0,-9,0.2867132867132868,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912009,1,1,0,0,-8,0.375,0.012618640524722502,0.4295055731430069,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912010,1,1,0,0,-5,0.2,0.029054283488656907,0.12434505176505717,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912011,1,0,1,0,-3,-0.015384615384615441,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912012,1,0,0,1,-4,0.4166666666666667,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912013,1,0,0,1,3,0.038461538461538436,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912014,1,1,0,0,-2,0.11188811188811187,0.0786894599671959,0.15373173825549136,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912015,1,1,0,0,-4,0.15000000000000002,0.01732688049218678,0.0851935489793586,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912016,1,0,8,3,-6,-0.26455026455026454,,,,missed target
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912017,1,1,0,0,-6,0.4285714285714286,0.0,0.14296198566124663,lower,
+NYC_2023,fixed,linear,empirical,entropy,80,random,80,912018,1,0,1,2,4,0.036363636363636376,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912001,1,1,0,0,-3,0.11688311688311687,0.10382151605129963,0.11085784305786284,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912002,1,1,0,0,-5,0.22556390977443608,0.02199991744183727,0.07935526398082482,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912003,1,0,0,2,-4,0.4524886877828055,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912004,1,1,0,0,-7,0.3294117647058824,0.09342358234588821,0.17773022057191834,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912005,1,1,0,0,2,-0.0714285714285714,0.33594978510025086,0.2034960929151013,higher,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912006,1,1,0,0,-5,0.20000000000000007,0.02672390431921845,0.16880354474146597,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912007,1,1,0,0,-6,0.4363636363636364,0.0004919128393947592,0.1560720824293108,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912008,1,1,0,0,-7,0.296969696969697,0.026482484563213893,0.16711696039055102,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912009,1,1,0,0,-8,0.375,0.015510320208849127,0.4295055731430069,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912010,1,1,0,0,1,-0.018181818181818188,0.14680616447734085,0.12434505176505717,higher,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912011,1,0,1,0,-4,0.05128205128205121,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912012,1,0,0,1,-3,0.3333333333333333,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912013,1,0,0,1,4,0.009049773755656076,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912014,1,1,0,0,-3,0.18461538461538463,0.0390837224930799,0.15373173825549136,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912015,1,1,0,0,-5,0.20000000000000007,0.00943691472643271,0.0851935489793586,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912016,1,0,6,3,-5,-0.10437710437710435,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912017,1,1,0,0,-3,0.1558441558441559,0.04587521903168423,0.14296198566124663,lower,
+NYC_2023,fixed,linear,empirical,reinforce,12,random,12,912018,1,0,3,2,-1,-0.16363636363636364,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912001,1,1,0,0,-3,0.11688311688311687,0.10382151605129963,0.11085784305786284,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912002,1,1,0,0,-5,0.22556390977443608,0.02199991744183727,0.07935526398082482,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912003,1,0,0,2,-4,0.4524886877828055,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912004,1,1,0,0,-7,0.3294117647058824,0.09342358234588821,0.17773022057191834,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912005,1,1,0,0,2,-0.0714285714285714,0.33594978510025086,0.2034960929151013,higher,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912006,1,1,0,0,-5,0.20000000000000007,0.02672390431921845,0.16880354474146597,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912007,1,1,0,0,-6,0.4363636363636364,0.0004919128393947592,0.1560720824293108,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912008,1,1,0,0,-7,0.296969696969697,0.026482484563213893,0.16711696039055102,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912009,1,1,0,0,-8,0.375,0.015510320208849127,0.4295055731430069,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912010,1,1,0,0,1,-0.018181818181818188,0.14680616447734085,0.12434505176505717,higher,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912011,1,0,1,0,-4,0.05128205128205121,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912012,1,0,0,1,-3,0.3333333333333333,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912013,1,0,0,1,4,0.009049773755656076,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912014,1,1,0,0,-3,0.18461538461538463,0.0390837224930799,0.15373173825549136,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912015,1,1,0,0,-5,0.20000000000000007,0.00943691472643271,0.0851935489793586,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912016,1,0,7,3,-6,-0.1693121693121693,,,,missed target
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912017,1,1,0,0,-3,0.1558441558441559,0.04587521903168423,0.14296198566124663,lower,
+NYC_2023,fixed,linear,empirical,reinforce,80,random,80,912018,1,0,3,2,-1,-0.16363636363636364,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912001,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912002,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912003,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912006,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912007,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912008,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912009,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912010,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912011,1,1,0,0,0,0.0,0.01888511240947255,0.01888511240947255,tie,
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912012,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912013,1,0,4,4,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912014,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912015,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912016,1,0,7,7,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912017,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,random,80,random,12,912018,1,0,4,4,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912001,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.009781963276198846,0.009781963276198846,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912003,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912006,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912008,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912009,1,1,0,0,0,0.0,0.024108938748096942,0.024108938748096942,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912010,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912011,1,1,0,0,0,0.0,0.019913689396824696,0.019913689396824696,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.00614341690924558,0.00614341690924558,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912013,1,1,0,0,0,0.0,0.03188342269672351,0.03188342269672351,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912014,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.0035189142946540075,0.0035189142946540075,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912016,1,0,12,12,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.042356536522775934,0.042356536522775934,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912001,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912002,1,1,0,0,0,0.0,0.00015568699119328233,0.00015568699119328233,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912003,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912006,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912007,1,1,0,0,0,0.0,0.012658629661340681,0.012658629661340681,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912008,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912010,1,1,0,0,0,0.0,0.03430271762211956,0.03430271762211956,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912013,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912014,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912015,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912016,1,0,10,10,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912017,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,entropy,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912001,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912002,1,1,0,0,0,0.0,0.00015568699119328233,0.009781963276198846,lower,
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912003,1,0,2,2,1,-0.08333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912005,1,0,0,1,1,0.11111111111111116,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912006,1,0,0,1,-3,0.4545454545454546,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912007,1,1,0,0,1,-0.1428571428571429,0.012658629661340681,0.0,higher,
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912008,1,0,0,1,1,0.07692307692307687,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912009,1,1,0,0,-2,0.25,0.0,0.024108938748096942,lower,
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912010,1,0,0,1,-3,0.5,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912011,1,0,1,0,-4,0.06666666666666665,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912012,1,1,0,0,-1,0.19999999999999996,0.0,0.00614341690924558,lower,
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912013,1,0,2,0,-6,-0.0161943319838056,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912014,1,0,3,1,-4,-0.1558441558441559,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912015,1,1,0,0,-1,0.09090909090909094,0.0,0.0035189142946540075,lower,
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912016,1,0,10,12,3,0.19999999999999998,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912017,1,0,1,0,-3,0.05555555555555547,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,reinforce,12,912018,1,0,2,3,0,0.19999999999999996,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912001,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912002,1,1,0,0,0,0.0,0.00015568699119328233,0.009781963276198846,lower,
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912003,1,0,2,2,1,-0.08333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912005,1,0,0,1,1,0.11111111111111116,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912006,1,0,0,1,-3,0.4545454545454546,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912007,1,1,0,0,1,-0.1428571428571429,0.012658629661340681,0.0,higher,
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912008,1,0,0,1,1,0.07692307692307687,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912009,1,1,0,0,-2,0.25,0.0,0.024108938748096942,lower,
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912010,1,0,0,1,-3,0.5,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912011,1,0,1,0,-4,0.06666666666666665,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912012,1,1,0,0,-1,0.19999999999999996,0.0,0.00614341690924558,lower,
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912013,1,0,2,0,-6,-0.0161943319838056,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912014,1,0,3,1,-4,-0.1558441558441559,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912015,1,1,0,0,-1,0.09090909090909094,0.0,0.0035189142946540075,lower,
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912016,1,0,10,12,3,0.19999999999999998,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912017,1,0,1,0,-3,0.05555555555555547,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,reinforce,80,912018,1,0,2,3,0,0.19999999999999996,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912001,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912002,1,1,0,0,1,-0.1428571428571429,0.00015568699119328233,0.0,higher,
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912003,1,0,2,2,-1,0.06666666666666665,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912005,1,0,0,1,1,0.11111111111111116,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912006,1,0,0,1,-1,0.33333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912007,1,0,0,2,-3,0.657142857142857,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912008,1,0,0,3,3,0.2727272727272727,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912009,1,0,0,1,-4,0.6,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912010,1,0,0,1,-2,0.5,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912011,1,0,1,0,-1,-0.19047619047619047,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912012,1,0,0,2,-3,1.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912013,1,0,2,4,2,0.2517482517482518,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912014,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912015,1,0,0,1,-3,0.3846153846153846,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912016,1,0,10,7,-3,-0.23809523809523808,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912017,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,12,random,12,912018,1,0,2,4,3,0.3142857142857143,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912001,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912002,1,1,0,0,1,-0.1428571428571429,0.00015568699119328233,0.0,higher,
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912003,1,0,2,2,-1,0.06666666666666665,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912005,1,0,0,1,1,0.11111111111111116,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912006,1,0,0,1,-1,0.33333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912007,1,0,0,2,-3,0.657142857142857,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912008,1,0,0,3,3,0.2727272727272727,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912009,1,0,0,1,-4,0.6,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912010,1,0,0,1,-2,0.5,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912011,1,0,1,0,-1,-0.19047619047619047,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912012,1,0,0,2,-3,1.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912013,1,0,2,4,2,0.2517482517482518,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912014,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912015,1,0,0,1,-3,0.3846153846153846,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912016,1,0,10,7,-3,-0.23809523809523808,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912017,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,entropy,80,random,80,912018,1,0,2,4,3,0.3142857142857143,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912001,1,0,2,1,-1,-0.13888888888888884,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912002,1,1,0,0,1,-0.1428571428571429,0.009781963276198846,0.0,higher,
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912003,1,0,2,2,-2,0.15000000000000002,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912006,1,0,1,1,2,-0.12121212121212122,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912007,1,0,0,2,-4,0.8,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912008,1,0,1,3,2,0.19580419580419584,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912009,1,0,0,1,-2,0.35,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912010,1,0,1,1,1,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912011,1,1,0,0,3,-0.2571428571428571,0.019913689396824696,0.01888511240947255,higher,
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912012,1,0,0,2,-2,0.8,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912013,1,0,0,4,8,0.26794258373205737,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912014,1,0,1,3,4,0.1558441558441559,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912015,1,0,0,1,-2,0.29370629370629364,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912016,1,0,12,7,-6,-0.4380952380952381,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912017,1,0,0,1,3,-0.05555555555555547,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,12,random,12,912018,1,0,3,4,3,0.11428571428571432,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912001,1,0,2,1,-1,-0.13888888888888884,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912002,1,1,0,0,1,-0.1428571428571429,0.009781963276198846,0.0,higher,
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912003,1,0,2,2,-2,0.15000000000000002,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912006,1,0,1,1,2,-0.12121212121212122,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912007,1,0,0,2,-4,0.8,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912008,1,0,1,3,2,0.19580419580419584,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912009,1,0,0,1,-2,0.35,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912010,1,0,1,1,1,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912011,1,1,0,0,3,-0.2571428571428571,0.019913689396824696,0.01888511240947255,higher,
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912012,1,0,0,2,-2,0.8,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912013,1,0,0,4,8,0.26794258373205737,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912014,1,0,1,3,4,0.1558441558441559,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912015,1,0,0,1,-2,0.29370629370629364,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912016,1,0,12,7,-6,-0.4380952380952381,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912017,1,0,0,1,3,-0.05555555555555547,,,,missed target
+NYC_2023,fixed,nonlinear,point,reinforce,80,random,80,912018,1,0,3,4,3,0.11428571428571432,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912001,1,1,0,0,0,0.0,0.0663879473198935,0.0663879473198935,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912002,1,1,0,0,0,0.0,0.029449482328597676,0.029449482328597676,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912003,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912004,1,1,0,0,0,0.0,0.18329225091787982,0.18329225091787982,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912005,1,1,0,0,0,0.0,0.14182996815463667,0.14182996815463667,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912006,1,1,0,0,0,0.0,0.17647316535130309,0.17647316535130309,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912007,1,1,0,0,0,0.0,0.1967088964312802,0.1967088964312802,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912008,1,1,0,0,0,0.0,0.0803238900626636,0.0803238900626636,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912009,1,1,0,0,0,0.0,0.4654632366430534,0.4654632366430534,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912010,1,1,0,0,0,0.0,0.14525485195172594,0.14525485195172594,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912011,1,1,0,0,0,0.0,0.027875024709524854,0.027875024709524854,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912012,1,1,0,0,0,0.0,0.3239098493960451,0.3239098493960451,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912013,1,1,0,0,0,0.0,0.019042393398153057,0.019042393398153057,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912014,1,1,0,0,0,0.0,0.10344524501150998,0.10344524501150998,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912015,1,1,0,0,0,0.0,0.0689868827151997,0.0689868827151997,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912016,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912017,1,1,0,0,0,0.0,0.1302459996558275,0.1302459996558275,tie,
+NYC_2023,fixed,nonlinear,empirical,random,80,random,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912001,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.029449482328597676,0.029449482328597676,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912003,1,1,0,0,0,0.0,0.00888861644204575,0.00888861644204575,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.10117946258484922,0.10117946258484922,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912006,1,1,0,0,0,0.0,0.047276958080902376,0.047276958080902376,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.03588044632350362,0.03588044632350362,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.0041020773051519965,0.0041020773051519965,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912009,1,1,0,0,0,0.0,0.024108938748096942,0.024108938748096942,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912010,1,1,0,0,0,0.0,0.14735328401934122,0.14735328401934122,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912011,1,1,0,0,0,0.0,0.03660322319372167,0.03660322319372167,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.06884816769292812,0.06884816769292812,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912013,1,1,0,0,0,0.0,0.04868938105181697,0.04868938105181697,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912014,1,1,0,0,0,0.0,0.047608237115224994,0.047608237115224994,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.0245079650144695,0.0245079650144695,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912016,1,0,4,4,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.10253963322112647,0.10253963322112647,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912002,1,1,0,0,0,0.0,0.009781963276198846,0.009781963276198846,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912003,1,1,0,0,0,0.0,0.00888861644204575,0.00888861644204575,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.01810481956905552,0.01810481956905552,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.06844951177635994,0.06844951177635994,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912006,1,1,0,0,0,0.0,0.02238093441523492,0.02238093441523492,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912007,1,1,0,0,0,0.0,0.03588044632350362,0.03588044632350362,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912008,1,1,0,0,0,0.0,0.010160403265690676,0.010160403265690676,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.018118456645911274,0.018118456645911274,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912010,1,1,0,0,0,0.0,0.0461270775087641,0.0461270775087641,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912011,1,1,0,0,0,0.0,0.019913689396824696,0.019913689396824696,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.12288726752451373,0.12288726752451373,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912013,1,1,0,0,0,0.0,0.019042393398153057,0.019042393398153057,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912015,1,1,0,0,-1,0.05494505494505497,0.006209260046189713,0.009006598910717978,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912016,1,0,7,7,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.04573345339330959,0.04573345339330959,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,entropy,12,912018,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912001,1,0,0,1,-3,0.3846153846153846,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912002,1,1,0,0,-2,0.12121212121212122,0.009781963276198846,0.029449482328597676,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912003,1,1,0,0,1,-0.0641025641025641,0.00888861644204575,0.00888861644204575,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912004,1,1,0,0,-1,0.0888888888888888,0.01810481956905552,0.10117946258484922,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912005,1,0,0,1,-6,0.4385026737967914,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912006,1,1,0,0,0,0.0,0.02238093441523492,0.047276958080902376,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912007,1,1,0,0,1,-0.08333333333333337,0.03588044632350362,0.03588044632350362,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912008,1,1,0,0,0,0.0,0.010160403265690676,0.0041020773051519965,higher,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912009,1,1,0,0,0,0.0,0.018118456645911274,0.024108938748096942,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912010,1,1,0,0,-6,0.2181818181818182,0.0461270775087641,0.14735328401934122,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912011,1,1,0,0,-4,0.20512820512820507,0.019913689396824696,0.03660322319372167,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912012,1,1,0,0,1,-0.09523809523809523,0.12288726752451373,0.06884816769292812,higher,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912013,1,1,0,0,-5,0.1785714285714286,0.019042393398153057,0.04868938105181697,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912014,1,0,2,0,-4,-0.08333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912015,1,1,0,0,-1,0.04761904761904767,0.009006598910717978,0.0245079650144695,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912016,1,0,7,4,-11,0.008928571428571397,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912017,1,1,0,0,-4,0.24242424242424243,0.04573345339330959,0.10253963322112647,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,reinforce,12,912018,1,0,1,3,5,0.13636363636363635,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912001,1,0,0,1,-3,0.3846153846153846,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912002,1,1,0,0,-2,0.12121212121212122,0.009781963276198846,0.029449482328597676,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912003,1,1,0,0,1,-0.0641025641025641,0.00888861644204575,0.00888861644204575,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912004,1,1,0,0,-1,0.0888888888888888,0.01810481956905552,0.10117946258484922,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912005,1,0,0,1,-6,0.4385026737967914,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912006,1,1,0,0,0,0.0,0.02238093441523492,0.047276958080902376,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912007,1,1,0,0,1,-0.08333333333333337,0.03588044632350362,0.03588044632350362,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912008,1,1,0,0,0,0.0,0.010160403265690676,0.0041020773051519965,higher,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912009,1,1,0,0,0,0.0,0.018118456645911274,0.024108938748096942,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912010,1,1,0,0,-6,0.2181818181818182,0.0461270775087641,0.14735328401934122,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912011,1,1,0,0,-4,0.20512820512820507,0.019913689396824696,0.03660322319372167,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912012,1,1,0,0,1,-0.09523809523809523,0.12288726752451373,0.06884816769292812,higher,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912013,1,1,0,0,-5,0.1785714285714286,0.019042393398153057,0.04868938105181697,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912014,1,0,2,0,-4,-0.08333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912015,1,1,0,0,-2,0.10256410256410264,0.006209260046189713,0.0245079650144695,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912016,1,0,7,4,-11,0.008928571428571397,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912017,1,1,0,0,-4,0.24242424242424243,0.04573345339330959,0.10253963322112647,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,reinforce,80,912018,1,0,1,3,5,0.13636363636363635,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912001,1,1,0,0,-6,0.375,0.0,0.0663879473198935,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912002,1,1,0,0,-1,0.06666666666666665,0.009781963276198846,0.029449482328597676,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912003,1,0,0,1,-3,0.2692307692307693,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912004,1,1,0,0,-8,0.4183006535947712,0.01810481956905552,0.18329225091787982,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912005,1,1,0,0,-5,0.28409090909090906,0.06844951177635994,0.14182996815463667,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912006,1,1,0,0,-5,0.170940170940171,0.02238093441523492,0.17647316535130309,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912007,1,1,0,0,-14,0.40579710144927533,0.03588044632350362,0.1967088964312802,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912008,1,1,0,0,-7,0.296969696969697,0.010160403265690676,0.0803238900626636,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912009,1,1,0,0,-8,0.375,0.018118456645911274,0.4654632366430534,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912010,1,1,0,0,-5,0.2,0.0461270775087641,0.14525485195172594,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912011,1,1,0,0,-2,0.12121212121212122,0.019913689396824696,0.027875024709524854,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912012,1,1,0,0,-17,0.40476190476190477,0.12288726752451373,0.3239098493960451,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912013,1,1,0,0,1,-0.050000000000000044,0.019042393398153057,0.019042393398153057,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912014,1,0,2,0,-6,0.0357142857142857,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912015,1,1,0,0,-5,0.18796992481203012,0.009006598910717978,0.0689868827151997,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912016,1,0,7,2,-6,-0.24338624338624337,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912017,1,1,0,0,-4,0.24242424242424243,0.04573345339330959,0.1302459996558275,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,12,random,12,912018,1,0,1,2,4,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912001,1,1,0,0,-6,0.375,0.0,0.0663879473198935,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912002,1,1,0,0,-1,0.06666666666666665,0.009781963276198846,0.029449482328597676,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912003,1,0,0,1,-3,0.2692307692307693,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912004,1,1,0,0,-8,0.4183006535947712,0.01810481956905552,0.18329225091787982,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912005,1,1,0,0,-5,0.28409090909090906,0.06844951177635994,0.14182996815463667,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912006,1,1,0,0,-5,0.170940170940171,0.02238093441523492,0.17647316535130309,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912007,1,1,0,0,-14,0.40579710144927533,0.03588044632350362,0.1967088964312802,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912008,1,1,0,0,-7,0.296969696969697,0.010160403265690676,0.0803238900626636,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912009,1,1,0,0,-8,0.375,0.018118456645911274,0.4654632366430534,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912010,1,1,0,0,-5,0.2,0.0461270775087641,0.14525485195172594,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912011,1,1,0,0,-2,0.12121212121212122,0.019913689396824696,0.027875024709524854,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912012,1,1,0,0,-17,0.40476190476190477,0.12288726752451373,0.3239098493960451,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912013,1,1,0,0,1,-0.050000000000000044,0.019042393398153057,0.019042393398153057,tie,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912014,1,0,2,0,-6,0.0357142857142857,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912015,1,1,0,0,-6,0.2429149797570851,0.006209260046189713,0.0689868827151997,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912016,1,0,7,2,-6,-0.24338624338624337,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912017,1,1,0,0,-4,0.24242424242424243,0.04573345339330959,0.1302459996558275,lower,
+NYC_2023,fixed,nonlinear,empirical,entropy,80,random,80,912018,1,0,1,2,4,0.0,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912001,1,0,1,0,-3,-0.009615384615384581,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912002,1,1,0,0,1,-0.054545454545454564,0.029449482328597676,0.029449482328597676,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912003,1,0,0,1,-4,0.33333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912004,1,1,0,0,-7,0.3294117647058824,0.10117946258484922,0.18329225091787982,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912005,1,0,1,0,1,-0.15441176470588236,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912006,1,1,0,0,-5,0.170940170940171,0.047276958080902376,0.17647316535130309,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912007,1,1,0,0,-15,0.4891304347826087,0.03588044632350362,0.1967088964312802,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912008,1,1,0,0,-7,0.296969696969697,0.0041020773051519965,0.0803238900626636,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912009,1,1,0,0,-8,0.375,0.024108938748096942,0.4654632366430534,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912010,1,1,0,0,1,-0.018181818181818188,0.14735328401934122,0.14525485195172594,higher,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912011,1,1,0,0,2,-0.08391608391608385,0.03660322319372167,0.027875024709524854,higher,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912012,1,1,0,0,-18,0.5,0.06884816769292812,0.3239098493960451,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912013,1,1,0,0,6,-0.22857142857142865,0.04868938105181697,0.019042393398153057,higher,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912014,1,1,0,0,-2,0.11904761904761907,0.047608237115224994,0.10344524501150998,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912015,1,1,0,0,-4,0.14035087719298245,0.0245079650144695,0.0689868827151997,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912016,1,0,4,2,5,-0.25231481481481477,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912017,1,1,0,0,0,0.0,0.10253963322112647,0.1302459996558275,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,12,random,12,912018,1,0,3,2,-1,-0.13636363636363635,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912001,1,0,1,0,-3,-0.009615384615384581,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912002,1,1,0,0,1,-0.054545454545454564,0.029449482328597676,0.029449482328597676,tie,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912003,1,0,0,1,-4,0.33333333333333337,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912004,1,1,0,0,-7,0.3294117647058824,0.10117946258484922,0.18329225091787982,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912005,1,0,1,0,1,-0.15441176470588236,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912006,1,1,0,0,-5,0.170940170940171,0.047276958080902376,0.17647316535130309,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912007,1,1,0,0,-15,0.4891304347826087,0.03588044632350362,0.1967088964312802,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912008,1,1,0,0,-7,0.296969696969697,0.0041020773051519965,0.0803238900626636,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912009,1,1,0,0,-8,0.375,0.024108938748096942,0.4654632366430534,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912010,1,1,0,0,1,-0.018181818181818188,0.14735328401934122,0.14525485195172594,higher,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912011,1,1,0,0,2,-0.08391608391608385,0.03660322319372167,0.027875024709524854,higher,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912012,1,1,0,0,-18,0.5,0.06884816769292812,0.3239098493960451,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912013,1,1,0,0,6,-0.22857142857142865,0.04868938105181697,0.019042393398153057,higher,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912014,1,1,0,0,-2,0.11904761904761907,0.047608237115224994,0.10344524501150998,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912015,1,1,0,0,-4,0.14035087719298245,0.0245079650144695,0.0689868827151997,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912016,1,0,4,2,5,-0.25231481481481477,,,,missed target
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912017,1,1,0,0,0,0.0,0.10253963322112647,0.1302459996558275,lower,
+NYC_2023,fixed,nonlinear,empirical,reinforce,80,random,80,912018,1,0,3,2,-1,-0.13636363636363635,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,random,80,random,12,912002,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912003,1,0,4,4,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912004,1,1,0,0,0,0.0,0.009299489308528863,0.009299489308528863,tie,
+NYC_2023,adaptive,linear,point,random,80,random,12,912005,1,1,0,0,0,0.0,0.19527532256364655,0.19527532256364655,tie,
+NYC_2023,adaptive,linear,point,random,80,random,12,912006,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912007,1,0,1,1,-2,0.08333333333333331,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912008,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912009,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912010,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912012,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,random,80,random,12,912013,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912015,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912016,1,0,8,8,-1,0.023809523809523836,,,,missed target
+NYC_2023,adaptive,linear,point,random,80,random,12,912017,1,1,0,0,0,0.0,0.04952453790916689,0.04952453790916689,tie,
+NYC_2023,adaptive,linear,point,random,80,random,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912002,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912003,1,0,3,1,-1,-0.3090909090909091,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.009299489308528863,0.009299489308528863,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912006,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.0004919128393947592,0.0004919128393947592,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912009,1,0,0,1,2,0.08333333333333337,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912010,1,1,0,0,-3,0.15000000000000002,0.029054283488656907,0.1071215887013599,lower,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.07849896956118463,0.07849896956118463,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912013,1,1,0,0,0,0.0,0.021572370742016456,0.021572370742016456,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912014,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912015,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912016,1,0,10,10,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.017497478080027773,0.017497478080027773,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912002,1,0,0,2,2,0.19580419580419584,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912003,1,0,1,0,-1,-0.09090909090909094,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912006,1,0,0,1,1,0.08974358974358976,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912008,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912010,1,1,0,0,-2,0.08333333333333331,0.029054283488656907,0.1071215887013599,lower,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912013,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912014,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912015,1,0,3,1,-5,-0.04761904761904767,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912016,1,0,8,8,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,entropy,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912002,1,0,2,2,1,-0.07272727272727275,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912003,1,0,0,1,1,0.09090909090909094,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.009299489308528863,lower,
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912006,1,0,1,1,-1,0.0641025641025641,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912007,1,1,0,0,-1,0.19999999999999996,0.0,0.0004919128393947592,lower,
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912008,1,0,1,0,-1,-0.07692307692307687,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912009,1,0,0,1,0,0.33333333333333337,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912010,1,1,0,0,0,0.0,0.1071215887013599,0.1071215887013599,tie,
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912011,1,0,1,1,-4,0.3116883116883117,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912012,1,1,0,0,-3,0.33333333333333337,0.0,0.07849896956118463,lower,
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912013,1,0,2,0,-5,-0.06060606060606066,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912014,1,0,1,3,2,0.4166666666666667,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912015,1,0,1,2,4,-0.08571428571428574,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912016,1,0,8,10,4,0.1232492997198879,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912017,1,1,0,0,-1,0.11111111111111116,0.0,0.017497478080027773,lower,
+NYC_2023,adaptive,linear,point,entropy,12,reinforce,12,912018,1,0,3,3,1,-0.02777777777777779,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912002,1,0,0,2,3,0.12307692307692308,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912003,1,0,1,3,1,0.3090909090909091,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.009299489308528863,lower,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912005,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912006,1,0,0,1,0,0.15384615384615385,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912007,1,1,0,0,-1,0.19999999999999996,0.0,0.0004919128393947592,lower,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912008,1,0,1,0,-1,-0.07692307692307687,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912009,1,1,0,0,-2,0.25,0.0,0.012618640524722502,lower,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912010,1,1,0,0,1,-0.06666666666666671,0.029054283488656907,0.029054283488656907,tie,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912011,1,0,1,1,-4,0.3116883116883117,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912012,1,1,0,0,-3,0.33333333333333337,0.0,0.07849896956118463,lower,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912013,1,0,2,0,-5,-0.06060606060606066,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912014,1,0,1,3,2,0.4166666666666667,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912015,1,0,3,2,-1,-0.13333333333333341,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912016,1,0,8,10,4,0.1232492997198879,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912017,1,1,0,0,-1,0.11111111111111116,0.0,0.017497478080027773,lower,
+NYC_2023,adaptive,linear,point,entropy,80,reinforce,80,912018,1,0,3,3,1,-0.02777777777777779,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912002,1,0,2,1,-1,-0.10606060606060608,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912003,1,0,0,4,4,0.5,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.009299489308528863,lower,
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912005,1,1,0,0,-4,0.33333333333333337,0.0,0.19527532256364655,lower,
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912006,1,0,1,3,2,0.2333333333333334,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912007,1,0,0,1,-4,0.75,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912008,1,0,1,3,2,0.19580419580419584,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912009,1,0,0,1,0,0.33333333333333337,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912010,1,0,0,1,4,0.25,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912011,1,0,1,1,-3,0.2571428571428571,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912012,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912013,1,0,2,2,-3,0.2222222222222222,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912014,1,0,1,2,0,0.25,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912015,1,0,1,3,3,0.1688311688311689,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912016,1,0,8,8,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912017,1,1,0,0,-3,0.2727272727272727,0.0,0.04952453790916689,lower,
+NYC_2023,adaptive,linear,point,entropy,12,random,12,912018,1,0,3,2,-1,-0.1777777777777778,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912002,1,0,0,1,1,0.08974358974358976,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912003,1,0,1,4,3,0.40909090909090906,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.009299489308528863,lower,
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912005,1,1,0,0,-4,0.33333333333333337,0.0,0.19527532256364655,lower,
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912006,1,0,0,3,3,0.32307692307692315,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912007,1,0,0,1,-2,0.6666666666666667,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912008,1,0,1,3,2,0.19580419580419584,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912009,1,0,0,1,0,0.33333333333333337,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912010,1,0,0,1,2,0.3333333333333333,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912011,1,0,1,1,-3,0.2571428571428571,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912012,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912013,1,0,2,2,-3,0.2222222222222222,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912014,1,0,1,2,0,0.25,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912015,1,0,3,3,-2,0.12121212121212122,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912016,1,0,8,8,1,-0.023809523809523836,,,,missed target
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912017,1,1,0,0,-3,0.2727272727272727,0.0,0.04952453790916689,lower,
+NYC_2023,adaptive,linear,point,entropy,80,random,80,912018,1,0,3,2,-1,-0.1777777777777778,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912002,1,0,2,1,-2,-0.033333333333333326,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912003,1,0,1,4,3,0.40909090909090906,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912004,1,1,0,0,0,0.0,0.009299489308528863,0.009299489308528863,tie,
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912005,1,1,0,0,-4,0.33333333333333337,0.0,0.19527532256364655,lower,
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912006,1,0,1,3,3,0.1692307692307693,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912007,1,0,0,1,-3,0.55,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912008,1,0,0,3,3,0.2727272727272727,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912009,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912010,1,0,0,1,4,0.25,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912011,1,0,1,1,1,-0.054545454545454564,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912012,1,1,0,0,3,-0.33333333333333337,0.07849896956118463,0.0,higher,
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912013,1,0,0,2,2,0.2828282828282829,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912014,1,0,3,2,-2,-0.16666666666666669,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912015,1,0,2,3,-1,0.25454545454545463,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912016,1,0,10,8,-4,-0.1232492997198879,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912017,1,1,0,0,-2,0.16161616161616155,0.017497478080027773,0.04952453790916689,lower,
+NYC_2023,adaptive,linear,point,reinforce,12,random,12,912018,1,0,3,2,-2,-0.15000000000000002,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912002,1,0,2,1,-2,-0.033333333333333326,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912003,1,0,3,4,2,0.09999999999999998,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912004,1,1,0,0,0,0.0,0.009299489308528863,0.009299489308528863,tie,
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912005,1,1,0,0,-4,0.33333333333333337,0.0,0.19527532256364655,lower,
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912006,1,0,1,3,3,0.1692307692307693,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912007,1,0,0,1,-1,0.46666666666666673,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912008,1,0,0,3,3,0.2727272727272727,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912009,1,0,0,1,2,0.08333333333333337,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912010,1,0,0,1,1,0.4,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912011,1,0,1,1,1,-0.054545454545454564,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912012,1,1,0,0,3,-0.33333333333333337,0.07849896956118463,0.0,higher,
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912013,1,0,0,2,2,0.2828282828282829,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912014,1,0,3,2,-2,-0.16666666666666669,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912015,1,0,2,3,-1,0.25454545454545463,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912016,1,0,10,8,-3,-0.14705882352941174,,,,missed target
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912017,1,1,0,0,-2,0.16161616161616155,0.017497478080027773,0.04952453790916689,lower,
+NYC_2023,adaptive,linear,point,reinforce,80,random,80,912018,1,0,3,2,-2,-0.15000000000000002,,,,missed target
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912001,1,1,0,0,0,0.0,0.11085784305786284,0.11085784305786284,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912002,1,1,0,0,0,0.0,0.05286504674774317,0.05286504674774317,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912003,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912004,1,1,0,0,0,0.0,0.12431035256997303,0.12431035256997303,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912005,1,1,0,0,0,0.0,0.3376687476311788,0.3376687476311788,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912006,1,1,0,0,0,0.0,0.06346804823564056,0.06346804823564056,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912007,1,1,0,0,-13,0.2626262626262626,0.06563239031408052,0.1992030577008449,lower,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912008,1,1,0,0,0,0.0,0.1445764394916611,0.1445764394916611,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912009,1,1,0,0,0,0.0,0.12985013061478967,0.12985013061478967,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912010,1,1,0,0,0,0.0,0.34677338833695825,0.34677338833695825,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912011,1,1,0,0,0,0.0,0.4774293820161638,0.4774293820161638,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912012,1,1,0,0,-1,0.08333333333333337,0.07849896956118463,0.07849896956118463,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912013,1,1,0,0,0,0.0,0.10712151356034694,0.10712151356034694,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912014,1,1,0,0,-1,0.033333333333333326,0.14068793017275638,0.14068793017275638,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912015,1,1,0,0,0,0.0,0.00943691472643271,0.00943691472643271,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912016,1,0,3,2,-3,0.0021551724137931494,,,,missed target
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912017,1,1,0,0,0,0.0,0.31580258107067294,0.31580258107067294,tie,
+NYC_2023,adaptive,linear,empirical,random,80,random,12,912018,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912001,1,1,0,0,0,0.0,0.04127023797744922,0.04127023797744922,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.039524098980514566,0.039524098980514566,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912003,1,0,1,0,2,-0.2564102564102565,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.09342358234588821,0.09342358234588821,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912005,1,1,0,0,0,0.0,0.19527532256364655,0.19527532256364655,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912006,1,1,0,0,0,0.0,0.02672390431921845,0.02672390431921845,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.06022136733261041,0.06022136733261041,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.026482484563213893,0.026482484563213893,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912009,1,1,0,0,0,0.0,0.015510320208849127,0.015510320208849127,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912010,1,1,0,0,0,0.0,0.14901781455032248,0.14680616447734085,higher,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912011,1,1,0,0,0,0.0,0.08866436155069557,0.08866436155069557,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.2191476158002722,0.2191476158002722,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912013,1,1,0,0,0,0.0,0.021572370742016456,0.021572370742016456,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912014,1,1,0,0,0,0.0,0.0786894599671959,0.0786894599671959,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.01732688049218678,0.01732688049218678,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912016,1,0,5,5,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.04587521903168423,0.04587521903168423,tie,
+NYC_2023,adaptive,linear,empirical,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.009342383924939135,0.009342383924939135,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912002,1,0,0,1,1,0.08974358974358976,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912003,1,1,0,0,8,-0.4,0.055281036745211565,0.0,higher,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.009299489308528863,0.009299489308528863,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.13288474061483313,0.13288474061483313,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912006,1,1,0,0,4,-0.16842105263157903,0.02672390431921845,0.02672390431921845,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912007,1,1,0,0,1,-0.13333333333333341,0.03106661783139053,0.0004919128393947592,higher,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912008,1,1,0,0,-1,0.06666666666666665,0.0,0.02379821532417481,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.012618640524722502,0.012618640524722502,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912010,1,1,0,0,1,-0.015151515151515166,0.12434505176505717,0.12434505176505717,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912011,1,1,0,0,0,0.0,0.013705134171945854,0.013705134171945854,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912013,1,1,0,0,0,0.0,0.021572370742016456,0.021572370742016456,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912014,1,1,0,0,0,0.0,0.001026966436202148,0.001026966436202148,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912015,1,1,0,0,-1,0.044117647058823484,0.01732688049218678,0.04026313765766121,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912016,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,entropy,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912001,1,1,0,0,-2,0.15000000000000002,0.009342383924939135,0.04127023797744922,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912002,1,0,1,0,-2,-0.023809523809523725,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912003,1,1,0,0,-1,0.07692307692307687,0.0,0.005731922274610612,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912004,1,1,0,0,-2,0.16161616161616155,0.009299489308528863,0.09342358234588821,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912005,1,1,0,0,-1,0.05128205128205121,0.13288474061483313,0.19527532256364655,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912006,1,1,0,0,-1,0.050000000000000044,0.02672390431921845,0.02672390431921845,tie,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912007,1,1,0,0,-4,0.3555555555555556,0.0004919128393947592,0.06022136733261041,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912008,1,1,0,0,-1,0.05833333333333335,0.02379821532417481,0.026482484563213893,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912009,1,1,0,0,-1,0.08333333333333337,0.012618640524722502,0.015510320208849127,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912010,1,1,0,0,1,-0.018181818181818188,0.12434505176505717,0.14680616447734085,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912011,1,1,0,0,-3,0.1558441558441559,0.013705134171945854,0.08866436155069557,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912012,1,1,0,0,-7,0.5384615384615384,0.0,0.2191476158002722,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912013,1,1,0,0,-5,0.2272727272727273,0.021572370742016456,0.021572370742016456,tie,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912014,1,1,0,0,-1,0.0888888888888888,0.001026966436202148,0.0786894599671959,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912015,1,1,0,0,3,-0.15126050420168058,0.04026313765766121,0.01732688049218678,higher,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912016,1,0,3,5,1,0.12535612535612528,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912017,1,1,0,0,-3,0.2727272727272727,0.0,0.04587521903168423,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,reinforce,12,912018,1,0,2,3,6,0.04444444444444445,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912001,1,1,0,0,-2,0.15000000000000002,0.009342383924939135,0.04127023797744922,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912002,1,1,0,0,-1,0.06593406593406603,0.004359831494962663,0.039524098980514566,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912003,1,0,0,1,5,-0.06666666666666665,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912004,1,1,0,0,-2,0.16161616161616155,0.009299489308528863,0.09342358234588821,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912005,1,1,0,0,-1,0.05128205128205121,0.13288474061483313,0.19527532256364655,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912006,1,1,0,0,3,-0.11842105263157898,0.02672390431921845,0.02672390431921845,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912007,1,1,0,0,-3,0.2222222222222222,0.03106661783139053,0.06022136733261041,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912008,1,1,0,0,-2,0.125,0.0,0.026482484563213893,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912009,1,1,0,0,-1,0.08333333333333337,0.012618640524722502,0.015510320208849127,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912010,1,1,0,0,2,-0.033333333333333354,0.12434505176505717,0.14901781455032248,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912011,1,1,0,0,-3,0.1558441558441559,0.013705134171945854,0.08866436155069557,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912012,1,1,0,0,-7,0.5384615384615384,0.0,0.2191476158002722,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912013,1,1,0,0,-5,0.2272727272727273,0.021572370742016456,0.021572370742016456,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912014,1,1,0,0,-1,0.0888888888888888,0.001026966436202148,0.0786894599671959,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912015,1,1,0,0,2,-0.1071428571428571,0.01732688049218678,0.01732688049218678,tie,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912016,1,0,3,5,1,0.12535612535612528,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912017,1,1,0,0,-3,0.2727272727272727,0.0,0.04587521903168423,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,reinforce,80,912018,1,0,2,3,6,0.04444444444444445,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912001,1,1,0,0,-5,0.28846153846153844,0.009342383924939135,0.11085784305786284,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912002,1,0,1,0,-5,0.12745098039215685,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912003,1,0,0,1,-9,0.5238095238095238,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912004,1,1,0,0,-7,0.38888888888888884,0.009299489308528863,0.12431035256997303,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912005,1,1,0,0,-8,0.2666666666666666,0.13288474061483313,0.3376687476311788,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912006,1,1,0,0,-8,0.27826086956521745,0.02672390431921845,0.06346804823564056,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912007,1,1,0,0,-17,0.6181818181818182,0.0004919128393947592,0.1992030577008449,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912008,1,1,0,0,-9,0.35,0.02379821532417481,0.1445764394916611,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912009,1,1,0,0,-1,0.08333333333333337,0.012618640524722502,0.12985013061478967,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912010,1,1,0,0,-6,0.06417112299465241,0.12434505176505717,0.34677338833695825,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912011,1,1,0,0,-7,0.2828282828282829,0.013705134171945854,0.4774293820161638,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912012,1,1,0,0,-3,0.33333333333333337,0.0,0.07849896956118463,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912013,1,1,0,0,-9,0.32727272727272727,0.021572370742016456,0.10712151356034694,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912014,1,1,0,0,-7,0.38888888888888884,0.001026966436202148,0.14068793017275638,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912015,1,1,0,0,2,-0.09411764705882353,0.04026313765766121,0.00943691472643271,higher,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912016,1,0,3,2,-5,0.0532407407407407,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912017,1,1,0,0,-12,0.6,0.0,0.31580258107067294,lower,
+NYC_2023,adaptive,linear,empirical,entropy,12,random,12,912018,1,0,2,1,2,-0.1948717948717949,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912001,1,1,0,0,-5,0.28846153846153844,0.009342383924939135,0.11085784305786284,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912002,1,1,0,0,-4,0.2171945701357466,0.004359831494962663,0.05286504674774317,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912003,1,0,0,1,-1,0.12380952380952381,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912004,1,1,0,0,-7,0.38888888888888884,0.009299489308528863,0.12431035256997303,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912005,1,1,0,0,-8,0.2666666666666666,0.13288474061483313,0.3376687476311788,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912006,1,1,0,0,-4,0.10983981693363842,0.02672390431921845,0.06346804823564056,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912007,1,1,0,0,-3,0.2222222222222222,0.03106661783139053,0.06563239031408052,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912008,1,1,0,0,-10,0.41666666666666663,0.0,0.1445764394916611,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912009,1,1,0,0,-1,0.08333333333333337,0.012618640524722502,0.12985013061478967,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912010,1,1,0,0,-5,0.04901960784313725,0.12434505176505717,0.34677338833695825,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912011,1,1,0,0,-7,0.2828282828282829,0.013705134171945854,0.4774293820161638,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912012,1,1,0,0,-2,0.25,0.0,0.07849896956118463,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912013,1,1,0,0,-9,0.32727272727272727,0.021572370742016456,0.10712151356034694,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912014,1,1,0,0,-6,0.3555555555555555,0.001026966436202148,0.14068793017275638,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912015,1,1,0,0,1,-0.050000000000000044,0.01732688049218678,0.00943691472643271,higher,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912016,1,0,3,3,-2,0.05108556832694755,,,,missed target
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912017,1,1,0,0,-12,0.6,0.0,0.31580258107067294,lower,
+NYC_2023,adaptive,linear,empirical,entropy,80,random,80,912018,1,0,2,1,2,-0.1948717948717949,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912001,1,1,0,0,-3,0.1384615384615384,0.04127023797744922,0.11085784305786284,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912002,1,1,0,0,-3,0.15126050420168058,0.039524098980514566,0.05286504674774317,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912003,1,0,0,1,-8,0.44688644688644696,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912004,1,1,0,0,-5,0.2272727272727273,0.09342358234588821,0.12431035256997303,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912005,1,1,0,0,-7,0.2153846153846154,0.19527532256364655,0.3376687476311788,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912006,1,1,0,0,-7,0.2282608695652174,0.02672390431921845,0.06346804823564056,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912007,1,1,0,0,-13,0.2626262626262626,0.06022136733261041,0.1992030577008449,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912008,1,1,0,0,-8,0.29166666666666663,0.026482484563213893,0.1445764394916611,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912009,1,1,0,0,0,0.0,0.015510320208849127,0.12985013061478967,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912010,1,1,0,0,-7,0.0823529411764706,0.14680616447734085,0.34677338833695825,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912011,1,1,0,0,-4,0.12698412698412698,0.08866436155069557,0.4774293820161638,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912012,1,1,0,0,4,-0.20512820512820507,0.2191476158002722,0.07849896956118463,higher,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912013,1,1,0,0,-4,0.09999999999999998,0.021572370742016456,0.10712151356034694,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912014,1,1,0,0,-6,0.30000000000000004,0.0786894599671959,0.14068793017275638,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912015,1,1,0,0,-1,0.05714285714285705,0.01732688049218678,0.00943691472643271,higher,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912016,1,0,5,2,-6,-0.07211538461538458,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912017,1,1,0,0,-9,0.32727272727272727,0.04587521903168423,0.31580258107067294,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,12,random,12,912018,1,0,3,1,-4,-0.23931623931623935,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912001,1,1,0,0,-3,0.1384615384615384,0.04127023797744922,0.11085784305786284,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912002,1,1,0,0,-3,0.15126050420168058,0.039524098980514566,0.05286504674774317,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912003,1,0,1,1,-6,0.19047619047619047,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912004,1,1,0,0,-5,0.2272727272727273,0.09342358234588821,0.12431035256997303,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912005,1,1,0,0,-7,0.2153846153846154,0.19527532256364655,0.3376687476311788,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912006,1,1,0,0,-7,0.2282608695652174,0.02672390431921845,0.06346804823564056,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912007,1,1,0,0,0,0.0,0.06022136733261041,0.06563239031408052,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912008,1,1,0,0,-8,0.29166666666666663,0.026482484563213893,0.1445764394916611,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912009,1,1,0,0,0,0.0,0.015510320208849127,0.12985013061478967,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912010,1,1,0,0,-7,0.0823529411764706,0.14901781455032248,0.34677338833695825,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912011,1,1,0,0,-4,0.12698412698412698,0.08866436155069557,0.4774293820161638,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912012,1,1,0,0,5,-0.28846153846153844,0.2191476158002722,0.07849896956118463,higher,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912013,1,1,0,0,-4,0.09999999999999998,0.021572370742016456,0.10712151356034694,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912014,1,1,0,0,-5,0.2666666666666667,0.0786894599671959,0.14068793017275638,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912015,1,1,0,0,-1,0.05714285714285705,0.01732688049218678,0.00943691472643271,higher,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912016,1,0,5,3,-3,-0.07427055702917773,,,,missed target
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912017,1,1,0,0,-9,0.32727272727272727,0.04587521903168423,0.31580258107067294,lower,
+NYC_2023,adaptive,linear,empirical,reinforce,80,random,80,912018,1,0,3,1,-4,-0.23931623931623935,,,,missed target
+NYC_2023,adaptive,linear,verified,random,80,random,12,912001,1,1,0,0,0,0.0,0.33391406831609993,0.33391406831609993,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912002,1,1,0,0,0,0.0,0.38389990911837063,0.38389990911837063,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912003,1,1,0,0,0,0.0,0.24702677799525585,0.24702677799525585,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912004,1,1,0,0,0,0.0,0.37164359546457043,0.37164359546457043,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912005,1,1,0,0,0,0.0,0.5184246868621062,0.5184246868621062,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912006,1,1,0,0,0,0.0,0.15116287885339896,0.15116287885339896,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912007,1,1,0,0,-17,0.07391304347826086,0.2256048144620133,0.24540212051809052,lower,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912008,1,1,0,0,0,0.0,0.1582640558947236,0.1582640558947236,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912009,1,1,0,0,0,0.0,0.22633210047681784,0.22633210047681784,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912010,1,1,0,0,0,0.0,0.3881104305831751,0.3881104305831751,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912011,1,1,0,0,0,0.0,0.16037426395747778,0.16037426395747778,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912012,1,1,0,0,0,0.0,0.23717149030943396,0.23717149030943396,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912013,1,1,0,0,0,0.0,0.15427509786402838,0.15427509786402838,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912014,1,1,0,0,0,0.0,0.2893491051426843,0.2893491051426843,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912015,1,1,0,0,0,0.0,0.19177683855820504,0.19177683855820504,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912016,1,1,0,0,1,-0.016666666666666607,0.139617725371612,0.10950415045684947,higher,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912017,1,1,0,0,0,0.0,0.4554020091834795,0.4554020091834795,tie,
+NYC_2023,adaptive,linear,verified,random,80,random,12,912018,1,1,0,0,0,0.0,0.08988324530075675,0.08988324530075675,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912001,1,1,0,0,0,0.0,0.33391406831609993,0.33391406831609993,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.10714582814794771,0.10714582814794771,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912003,1,1,0,0,1,-0.018461538461538418,0.07325371616980714,0.0644918959176003,higher,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.22110115660201468,0.22110115660201468,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912005,1,1,0,0,0,0.0,0.43223830548660047,0.43223830548660047,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912006,1,1,0,0,0,0.0,0.1706103352084838,0.1706103352084838,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.1663448866942855,0.1663448866942855,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.21479009971088903,0.21479009971088903,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912009,1,1,0,0,-1,0.009230769230769209,0.15525844986999582,0.17665126280990284,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912010,1,1,0,0,-8,0.02857142857142858,0.20946488125542317,0.2607768782767007,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912011,1,1,0,0,0,0.0,0.1655605815150466,0.1655605815150466,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.28602338495889057,0.28602338495889057,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912013,1,1,0,0,0,0.0,0.113788092127455,0.113788092127455,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912014,1,1,0,0,0,0.0,0.14068793017275638,0.14068793017275638,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.08604093644805189,0.08604093644805189,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912016,1,1,0,0,0,0.0,0.139617725371612,0.139617725371612,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.29921945031813935,0.29921945031813935,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,reinforce,12,912018,1,1,0,0,0,0.0,0.20077115152260872,0.20077115152260872,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.05922427970550248,0.05922427970550248,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912002,1,1,0,0,0,0.0,0.08024183042675748,0.0819654855302383,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912003,1,1,0,0,0,0.0,0.07325371616980714,0.07325371616980714,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.11033596639457854,0.11033596639457854,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.32640773663838685,0.32640773663838685,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912006,1,1,0,0,-1,0.008534850640113834,0.1706103352084838,0.1706103352084838,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912007,1,1,0,0,4,-0.20779220779220775,0.10445178719842996,0.03303930248736342,higher,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912008,1,1,0,0,0,0.0,0.09036813346170636,0.09036813346170636,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.13066458235418288,0.13066458235418288,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912010,1,1,0,0,-1,0.004761904761904773,0.22325771366394342,0.22325771366394342,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912011,1,1,0,0,0,0.0,0.04681112685979394,0.04681112685979394,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.10427969551964034,0.10427969551964034,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912013,1,1,0,0,0,0.0,0.113788092127455,0.113788092127455,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912014,1,1,0,0,0,0.0,0.07693074443039594,0.07693074443039594,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912015,1,1,0,0,2,-0.0496894409937888,0.06142565396737276,0.06142565396737276,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912016,1,1,0,0,0,0.0,0.05587646740324059,0.05587646740324059,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.04952453790916689,0.04952453790916689,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,entropy,12,912018,1,1,0,0,0,0.0,0.20077115152260872,0.20077115152260872,tie,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912001,1,1,0,0,-15,0.2472527472527473,0.05922427970550248,0.33391406831609993,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912002,1,1,0,0,-7,0.15555555555555556,0.0819654855302383,0.10714582814794771,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912003,1,1,0,0,3,-0.051428571428571435,0.07325371616980714,0.0644918959176003,higher,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912004,1,1,0,0,-11,0.22564102564102562,0.11033596639457854,0.22110115660201468,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912005,1,1,0,0,-8,0.1367521367521367,0.32640773663838685,0.43223830548660047,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912006,1,1,0,0,-7,0.049122807017543846,0.1706103352084838,0.1706103352084838,tie,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912007,1,1,0,0,-14,0.38095238095238093,0.03303930248736342,0.1663448866942855,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912008,1,1,0,0,-10,0.14957264957264954,0.09036813346170636,0.21479009971088903,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912009,1,1,0,0,-7,0.08502024291497973,0.13066458235418288,0.17665126280990284,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912010,1,1,0,0,-7,0.023809523809523808,0.22325771366394342,0.2607768782767007,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912011,1,1,0,0,-18,0.2222222222222222,0.04681112685979394,0.1655605815150466,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912012,1,1,0,0,-26,0.3076923076923077,0.10427969551964034,0.28602338495889057,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912013,1,1,0,0,-5,0.07326007326007322,0.113788092127455,0.113788092127455,tie,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912014,1,1,0,0,-8,0.2666666666666666,0.07693074443039594,0.14068793017275638,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912015,1,1,0,0,-8,0.15763546798029554,0.06142565396737276,0.08604093644805189,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912016,1,1,0,0,-4,0.08049535603715163,0.05587646740324059,0.139617725371612,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912017,1,1,0,0,-24,0.3282051282051282,0.04952453790916689,0.29921945031813935,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,reinforce,12,912018,1,1,0,0,-1,0.010582010582010581,0.20077115152260872,0.20077115152260872,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912001,1,1,0,0,-15,0.2472527472527473,0.05922427970550248,0.33391406831609993,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912002,1,1,0,0,-7,0.15555555555555556,0.08024183042675748,0.10714582814794771,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912003,1,1,0,0,2,-0.032967032967033016,0.07325371616980714,0.07325371616980714,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912004,1,1,0,0,-11,0.22564102564102562,0.11033596639457854,0.22110115660201468,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912005,1,1,0,0,-8,0.1367521367521367,0.32640773663838685,0.43223830548660047,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912006,1,1,0,0,-8,0.05765765765765768,0.1706103352084838,0.1706103352084838,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912007,1,1,0,0,-10,0.17316017316017318,0.10445178719842996,0.1663448866942855,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912008,1,1,0,0,-10,0.14957264957264954,0.09036813346170636,0.21479009971088903,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912009,1,1,0,0,-6,0.07578947368421052,0.13066458235418288,0.15525844986999582,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912010,1,1,0,0,0,0.0,0.22325771366394342,0.20946488125542317,higher,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912011,1,1,0,0,-18,0.2222222222222222,0.04681112685979394,0.1655605815150466,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912012,1,1,0,0,-26,0.3076923076923077,0.10427969551964034,0.28602338495889057,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912013,1,1,0,0,-5,0.07326007326007322,0.113788092127455,0.113788092127455,tie,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912014,1,1,0,0,-8,0.2666666666666666,0.07693074443039594,0.14068793017275638,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912015,1,1,0,0,-6,0.10794602698650674,0.06142565396737276,0.08604093644805189,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912016,1,1,0,0,-4,0.08049535603715163,0.05587646740324059,0.139617725371612,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912017,1,1,0,0,-24,0.3282051282051282,0.04952453790916689,0.29921945031813935,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,reinforce,80,912018,1,1,0,0,-1,0.010582010582010581,0.20077115152260872,0.20077115152260872,tie,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912001,1,1,0,0,-17,0.26153846153846155,0.05922427970550248,0.33391406831609993,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912002,1,1,0,0,-27,0.3446808510638298,0.0819654855302383,0.38389990911837063,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912003,1,1,0,0,-6,0.07563025210084029,0.07325371616980714,0.24702677799525585,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912004,1,1,0,0,-27,0.34285714285714286,0.11033596639457854,0.37164359546457043,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912005,1,1,0,0,-26,0.2626262626262626,0.32640773663838685,0.5184246868621062,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912006,1,1,0,0,-7,0.049122807017543846,0.1706103352084838,0.15116287885339896,higher,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912007,1,1,0,0,-33,0.4714285714285714,0.03303930248736342,0.24540212051809052,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912008,1,1,0,0,-5,0.086848635235732,0.09036813346170636,0.1582640558947236,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912009,1,1,0,0,-6,0.07578947368421052,0.13066458235418288,0.22633210047681784,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912010,1,1,0,0,-17,0.042606516290726815,0.22325771366394342,0.3881104305831751,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912011,1,1,0,0,-13,0.18637992831541217,0.04681112685979394,0.16037426395747778,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912012,1,1,0,0,-4,0.1085972850678733,0.10427969551964034,0.23717149030943396,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912013,1,1,0,0,-14,0.15238095238095237,0.113788092127455,0.15427509786402838,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912014,1,1,0,0,-26,0.45614035087719296,0.07693074443039594,0.2893491051426843,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912015,1,1,0,0,-11,0.1964285714285714,0.06142565396737276,0.19177683855820504,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912016,1,1,0,0,-5,0.0980392156862745,0.05587646740324059,0.10950415045684947,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912017,1,1,0,0,-29,0.3515151515151515,0.04952453790916689,0.4554020091834795,lower,
+NYC_2023,adaptive,linear,verified,entropy,12,random,12,912018,1,1,0,0,3,-0.037037037037037035,0.20077115152260872,0.08988324530075675,higher,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912001,1,1,0,0,-17,0.26153846153846155,0.05922427970550248,0.33391406831609993,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912002,1,1,0,0,-27,0.3446808510638298,0.08024183042675748,0.38389990911837063,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912003,1,1,0,0,-6,0.07563025210084029,0.07325371616980714,0.24702677799525585,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912004,1,1,0,0,-27,0.34285714285714286,0.11033596639457854,0.37164359546457043,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912005,1,1,0,0,-26,0.2626262626262626,0.32640773663838685,0.5184246868621062,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912006,1,1,0,0,-8,0.05765765765765768,0.1706103352084838,0.15116287885339896,higher,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912007,1,1,0,0,-12,0.18972332015810278,0.10445178719842996,0.2256048144620133,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912008,1,1,0,0,-5,0.086848635235732,0.09036813346170636,0.1582640558947236,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912009,1,1,0,0,-6,0.07578947368421052,0.13066458235418288,0.22633210047681784,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912010,1,1,0,0,-18,0.04736842105263159,0.22325771366394342,0.3881104305831751,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912011,1,1,0,0,-13,0.18637992831541217,0.04681112685979394,0.16037426395747778,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912012,1,1,0,0,-4,0.1085972850678733,0.10427969551964034,0.23717149030943396,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912013,1,1,0,0,-14,0.15238095238095237,0.113788092127455,0.15427509786402838,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912014,1,1,0,0,-26,0.45614035087719296,0.07693074443039594,0.2893491051426843,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912015,1,1,0,0,-9,0.1467391304347826,0.06142565396737276,0.19177683855820504,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912016,1,1,0,0,-6,0.1147058823529411,0.05587646740324059,0.139617725371612,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912017,1,1,0,0,-29,0.3515151515151515,0.04952453790916689,0.4554020091834795,lower,
+NYC_2023,adaptive,linear,verified,entropy,80,random,80,912018,1,1,0,0,3,-0.037037037037037035,0.20077115152260872,0.08988324530075675,higher,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912001,1,1,0,0,-2,0.014285714285714263,0.33391406831609993,0.33391406831609993,tie,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912002,1,1,0,0,-20,0.18912529550827423,0.10714582814794771,0.38389990911837063,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912003,1,1,0,0,-9,0.12705882352941172,0.0644918959176003,0.24702677799525585,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912004,1,1,0,0,-16,0.11721611721611724,0.22110115660201468,0.37164359546457043,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912005,1,1,0,0,-18,0.1258741258741259,0.43223830548660047,0.5184246868621062,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912006,1,1,0,0,0,0.0,0.1706103352084838,0.15116287885339896,higher,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912007,1,1,0,0,-19,0.09047619047619046,0.1663448866942855,0.24540212051809052,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912008,1,1,0,0,5,-0.06272401433691754,0.21479009971088903,0.1582640558947236,higher,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912009,1,1,0,0,1,-0.009230769230769209,0.17665126280990284,0.22633210047681784,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912010,1,1,0,0,-10,0.018796992481203006,0.2607768782767007,0.3881104305831751,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912011,1,1,0,0,5,-0.03584229390681004,0.1655605815150466,0.16037426395747778,higher,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912012,1,1,0,0,22,-0.1990950226244344,0.28602338495889057,0.23717149030943396,higher,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912013,1,1,0,0,-9,0.07912087912087915,0.113788092127455,0.15427509786402838,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912014,1,1,0,0,-18,0.18947368421052635,0.14068793017275638,0.2893491051426843,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912015,1,1,0,0,-3,0.038793103448275856,0.08604093644805189,0.19177683855820504,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912016,1,1,0,0,-1,0.01754385964912286,0.139617725371612,0.10950415045684947,higher,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912017,1,1,0,0,-5,0.023310023310023298,0.29921945031813935,0.4554020091834795,lower,
+NYC_2023,adaptive,linear,verified,reinforce,12,random,12,912018,1,1,0,0,4,-0.047619047619047616,0.20077115152260872,0.08988324530075675,higher,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912001,1,1,0,0,-2,0.014285714285714263,0.33391406831609993,0.33391406831609993,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912002,1,1,0,0,-20,0.18912529550827423,0.10714582814794771,0.38389990911837063,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912003,1,1,0,0,-8,0.1085972850678733,0.07325371616980714,0.24702677799525585,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912004,1,1,0,0,-16,0.11721611721611724,0.22110115660201468,0.37164359546457043,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912005,1,1,0,0,-18,0.1258741258741259,0.43223830548660047,0.5184246868621062,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912006,1,1,0,0,0,0.0,0.1706103352084838,0.15116287885339896,higher,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912007,1,1,0,0,-2,0.0165631469979296,0.1663448866942855,0.2256048144620133,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912008,1,1,0,0,5,-0.06272401433691754,0.21479009971088903,0.1582640558947236,higher,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912009,1,1,0,0,0,0.0,0.15525844986999582,0.22633210047681784,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912010,1,1,0,0,-18,0.04736842105263159,0.20946488125542317,0.3881104305831751,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912011,1,1,0,0,5,-0.03584229390681004,0.1655605815150466,0.16037426395747778,higher,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912012,1,1,0,0,22,-0.1990950226244344,0.28602338495889057,0.23717149030943396,higher,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912013,1,1,0,0,-9,0.07912087912087915,0.113788092127455,0.15427509786402838,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912014,1,1,0,0,-18,0.18947368421052635,0.14068793017275638,0.2893491051426843,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912015,1,1,0,0,-3,0.038793103448275856,0.08604093644805189,0.19177683855820504,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912016,1,1,0,0,-2,0.03421052631578947,0.139617725371612,0.139617725371612,tie,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912017,1,1,0,0,-5,0.023310023310023298,0.29921945031813935,0.4554020091834795,lower,
+NYC_2023,adaptive,linear,verified,reinforce,80,random,80,912018,1,1,0,0,4,-0.047619047619047616,0.20077115152260872,0.08988324530075675,higher,
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912001,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912002,1,1,0,0,0,0.0,0.07654153307921363,0.07654153307921363,tie,
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912003,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912004,1,1,0,0,0,0.0,0.01810481956905552,0.01810481956905552,tie,
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912006,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912007,1,0,1,1,-1,0.05555555555555558,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912008,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912009,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912010,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912012,1,1,0,0,0,0.0,0.00614341690924558,0.00614341690924558,tie,
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912013,1,0,2,0,-4,-0.08333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912015,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912016,1,0,7,7,-1,0.02857142857142858,,,,missed target
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912017,1,1,0,0,0,0.0,0.04573345339330959,0.04573345339330959,tie,
+NYC_2023,adaptive,nonlinear,point,random,80,random,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912001,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.009781963276198846,0.009781963276198846,tie,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912003,1,0,2,1,-1,-0.13333333333333341,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.01810481956905552,0.01810481956905552,tie,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912006,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912009,1,0,0,1,2,0.08333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912010,1,1,0,0,-3,0.15000000000000002,0.0461270775087641,0.12892368344640592,lower,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912012,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912013,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912014,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912015,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912016,1,0,9,9,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912001,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912002,1,1,0,0,0,0.0,0.007154124151436236,0.007154124151436236,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912003,1,0,2,0,-3,-0.16666666666666674,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912006,1,0,0,1,0,0.20000000000000007,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912008,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912010,1,1,0,0,-2,0.08333333333333331,0.0461270775087641,0.12892368344640592,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.00614341690924558,0.00614341690924558,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912013,1,1,0,0,0,0.0,0.0003600029275211414,0.0003600029275211414,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912014,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912015,1,0,2,1,-1,-0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912016,1,0,7,7,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,entropy,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912001,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912002,1,1,0,0,0,0.0,0.007154124151436236,0.009781963276198846,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912003,1,0,0,1,2,0.033333333333333326,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.01810481956905552,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912006,1,0,1,1,-1,0.054545454545454564,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912008,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912009,1,0,0,1,0,0.33333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912010,1,1,0,0,0,0.0,0.12892368344640592,0.12892368344640592,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912011,1,0,1,1,-3,0.30000000000000004,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912012,1,0,0,1,2,0.13333333333333341,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912013,1,0,0,3,0,0.46153846153846156,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912014,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912015,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912016,1,0,7,9,3,0.12698412698412698,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,12,reinforce,12,912018,1,0,3,3,1,-0.0444444444444444,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912001,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912002,1,1,0,0,0,0.0,0.007154124151436236,0.009781963276198846,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912003,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.01810481956905552,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912005,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912006,1,0,0,1,-1,0.25454545454545463,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912007,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912008,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912009,1,1,0,0,-2,0.25,0.0,0.018118456645911274,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912010,1,1,0,0,1,-0.06666666666666671,0.0461270775087641,0.0461270775087641,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912011,1,0,1,1,-3,0.30000000000000004,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912012,1,0,0,1,2,0.13333333333333341,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912013,1,0,0,3,0,0.46153846153846156,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912014,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912015,1,0,2,1,-1,-0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912016,1,0,7,9,3,0.12698412698412698,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,reinforce,80,912018,1,0,3,3,1,-0.0444444444444444,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912001,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912002,1,1,0,0,-2,0.19047619047619047,0.007154124151436236,0.07654153307921363,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912003,1,0,0,3,5,0.261904761904762,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.01810481956905552,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912005,1,0,1,1,-4,0.2735042735042734,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912006,1,0,1,0,2,-0.4,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912007,1,0,0,1,-3,0.5555555555555556,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912008,1,0,0,1,0,0.1428571428571429,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912009,1,0,0,1,0,0.33333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912010,1,0,0,1,4,0.25,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912011,1,0,1,1,-4,0.3555555555555556,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912012,1,1,0,0,0,0.0,0.00614341690924558,0.00614341690924558,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912013,1,1,0,0,-3,0.17307692307692313,0.0003600029275211414,0.019042393398153057,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912014,1,0,1,2,0,0.2222222222222222,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912015,1,0,1,2,-3,0.38888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912016,1,0,7,7,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912017,1,1,0,0,-2,0.16666666666666663,0.0,0.04573345339330959,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,12,random,12,912018,1,0,3,2,-1,-0.1454545454545454,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912001,1,0,1,2,1,0.13888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912002,1,1,0,0,-2,0.19047619047619047,0.007154124151436236,0.07654153307921363,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912003,1,0,2,3,2,0.09523809523809523,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912004,1,1,0,0,-1,0.11111111111111116,0.0,0.01810481956905552,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912005,1,0,1,1,-4,0.2735042735042734,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912006,1,1,0,0,2,-0.19999999999999996,0.01774728737254927,0.0,higher,
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912007,1,0,0,1,-2,0.5,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912008,1,0,0,1,0,0.1428571428571429,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912009,1,0,0,1,0,0.33333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912010,1,0,0,1,2,0.3333333333333333,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912011,1,0,1,1,-4,0.3555555555555556,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912012,1,1,0,0,0,0.0,0.00614341690924558,0.00614341690924558,tie,
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912013,1,0,0,2,1,0.2564102564102565,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912014,1,0,1,2,0,0.2222222222222222,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912015,1,0,2,2,-4,0.25,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912016,1,0,7,7,1,-0.02857142857142858,,,,missed target
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912017,1,1,0,0,-2,0.16666666666666663,0.0,0.04573345339330959,lower,
+NYC_2023,adaptive,nonlinear,point,entropy,80,random,80,912018,1,0,3,2,-1,-0.1454545454545454,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912001,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912002,1,1,0,0,-2,0.19047619047619047,0.009781963276198846,0.07654153307921363,lower,
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912003,1,0,1,3,3,0.22857142857142865,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912004,1,1,0,0,0,0.0,0.01810481956905552,0.01810481956905552,tie,
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912005,1,0,1,1,-4,0.2735042735042734,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912006,1,0,1,0,3,-0.4545454545454546,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912007,1,0,0,1,-3,0.5555555555555556,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912008,1,0,0,1,0,0.1428571428571429,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912009,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912010,1,0,0,1,4,0.25,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912011,1,0,1,1,-1,0.05555555555555558,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912012,1,0,1,0,-2,-0.13333333333333341,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912013,1,0,3,0,-3,-0.28846153846153844,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912014,1,0,2,2,-1,0.08333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912015,1,0,1,2,-3,0.38888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912016,1,0,9,7,-3,-0.12698412698412698,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912017,1,1,0,0,-2,0.16666666666666663,0.0,0.04573345339330959,lower,
+NYC_2023,adaptive,nonlinear,point,reinforce,12,random,12,912018,1,0,3,2,-2,-0.101010101010101,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912001,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912002,1,1,0,0,-2,0.19047619047619047,0.009781963276198846,0.07654153307921363,lower,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912003,1,0,2,3,2,0.09523809523809523,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912004,1,1,0,0,0,0.0,0.01810481956905552,0.01810481956905552,tie,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912005,1,0,1,1,-4,0.2735042735042734,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912006,1,0,1,0,3,-0.4545454545454546,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912007,1,0,0,1,-2,0.5,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912008,1,0,0,1,0,0.1428571428571429,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912009,1,0,0,1,2,0.08333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912010,1,0,0,1,1,0.4,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912011,1,0,1,1,-1,0.05555555555555558,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912012,1,0,1,0,-2,-0.13333333333333341,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912013,1,0,3,2,1,-0.20512820512820507,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912014,1,0,2,2,-1,0.08333333333333337,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912015,1,0,1,2,-3,0.38888888888888884,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912016,1,0,9,7,-2,-0.15555555555555556,,,,missed target
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912017,1,1,0,0,-2,0.16666666666666663,0.0,0.04573345339330959,lower,
+NYC_2023,adaptive,nonlinear,point,reinforce,80,random,80,912018,1,0,3,2,-2,-0.101010101010101,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912001,1,1,0,0,0,0.0,0.05650687647312991,0.05650687647312991,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912002,1,1,0,0,0,0.0,0.08487210309755111,0.08487210309755111,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912003,1,1,0,0,0,0.0,0.1888414610386685,0.1888414610386685,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912004,1,1,0,0,0,0.0,0.13496629365860746,0.13496629365860746,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912005,1,1,0,0,0,0.0,0.2835881561960696,0.2835881561960696,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912006,1,1,0,0,0,0.0,0.06834742462002286,0.06834742462002286,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912007,1,1,0,0,-13,0.3391304347826087,0.05844114598051975,0.1967088964312802,lower,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912008,1,1,0,0,0,0.0,0.1559224711231162,0.1559224711231162,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912009,1,1,0,0,0,0.0,0.15145376756729156,0.15145376756729156,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912010,1,1,0,0,0,0.0,0.32322630749030257,0.32322630749030257,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912011,1,1,0,0,0,0.0,0.4909119171597375,0.4909119171597375,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912012,1,1,0,0,-1,0.0714285714285714,0.12288726752451373,0.12288726752451373,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912013,1,1,0,0,1,-0.02371541501976282,0.19840890818650136,0.093241761388144,higher,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912014,1,1,0,0,-1,0.03676470588235292,0.07542501149235459,0.07542501149235459,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912015,1,1,0,0,0,0.0,0.23062080885817582,0.23062080885817582,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912016,1,0,2,2,-3,0.07112068965517238,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912017,1,1,0,0,0,0.0,0.2891384161048024,0.2891384161048024,tie,
+NYC_2023,adaptive,nonlinear,empirical,random,80,random,12,912018,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912001,1,1,0,0,0,0.0,0.025607811891173782,0.025607811891173782,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.07654153307921363,0.07654153307921363,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912003,1,1,0,0,2,-0.11904761904761907,0.057469911623353465,0.00888861644204575,higher,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.10117946258484922,0.10117946258484922,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912005,1,1,0,0,0,0.0,0.13254817004596775,0.13254817004596775,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912006,1,1,0,0,0,0.0,0.047276958080902376,0.047276958080902376,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.05844114598051975,0.05844114598051975,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.010160403265690676,0.010160403265690676,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912009,1,1,0,0,0,0.0,0.024108938748096942,0.024108938748096942,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912010,1,1,0,0,0,0.0,0.12892368344640592,0.14735328401934122,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912011,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.14251643308989514,0.14251643308989514,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912013,1,0,1,1,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912014,1,1,0,0,0,0.0,0.046731219362383,0.046731219362383,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.006209260046189713,0.006209260046189713,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912016,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.042356536522775934,0.042356536522775934,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,reinforce,12,912018,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912002,1,1,0,0,0,0.0,0.027405678054523097,0.027405678054523097,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912003,1,1,0,0,-4,0.20833333333333337,0.00888861644204575,0.05075093036569267,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.01810481956905552,0.01810481956905552,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912005,1,1,0,0,-1,0.04761904761904767,0.13254817004596775,0.13254817004596775,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912006,1,1,0,0,-3,0.18461538461538463,0.01774728737254927,0.047276958080902376,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912007,1,1,0,0,-1,0.045454545454545414,0.0960274565951521,0.0960274565951521,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912008,1,1,0,0,0,0.0,0.0041020773051519965,0.0041020773051519965,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.018118456645911274,0.018118456645911274,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912010,1,1,0,0,1,-0.015151515151515166,0.14525485195172594,0.14525485195172594,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912011,1,1,0,0,0,0.0,0.019913689396824696,0.019913689396824696,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.00614341690924558,0.00614341690924558,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912013,1,1,0,0,1,-0.03508771929824561,0.093241761388144,0.019042393398153057,higher,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912014,1,1,0,0,0,0.0,0.0396428015771646,0.0396428015771646,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912015,1,1,0,0,0,0.0,0.006209260046189713,0.009006598910717978,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912016,1,0,3,3,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.0,0.0,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,entropy,12,912018,1,0,2,2,0,0.0,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912001,1,1,0,0,-2,0.16666666666666663,0.0,0.025607811891173782,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912002,1,1,0,0,-1,0.054545454545454564,0.027405678054523097,0.07654153307921363,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912003,1,1,0,0,4,-0.20833333333333337,0.05075093036569267,0.00888861644204575,higher,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912004,1,1,0,0,-2,0.16161616161616155,0.01810481956905552,0.10117946258484922,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912005,1,1,0,0,1,-0.04761904761904767,0.13254817004596775,0.13254817004596775,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912006,1,1,0,0,-1,0.04395604395604402,0.047276958080902376,0.047276958080902376,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912007,1,1,0,0,2,-0.09999999999999998,0.0960274565951521,0.05844114598051975,higher,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912008,1,1,0,0,-1,0.05833333333333335,0.0041020773051519965,0.010160403265690676,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912009,1,1,0,0,-1,0.08333333333333337,0.018118456645911274,0.024108938748096942,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912010,1,1,0,0,1,-0.018181818181818188,0.14525485195172594,0.14735328401934122,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912011,1,0,0,1,-5,0.5238095238095237,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912012,1,1,0,0,-3,0.30000000000000004,0.00614341690924558,0.14251643308989514,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912013,1,0,0,1,0,0.11111111111111105,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912014,1,1,0,0,-2,0.1398601398601398,0.0396428015771646,0.046731219362383,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912015,1,1,0,0,1,-0.05494505494505497,0.009006598910717978,0.006209260046189713,higher,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912016,1,0,3,2,-4,0.031063321385901954,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912017,1,1,0,0,-2,0.16666666666666663,0.0,0.042356536522775934,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,reinforce,12,912018,1,0,2,3,6,-0.025000000000000022,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912001,1,1,0,0,-2,0.16666666666666663,0.0,0.025607811891173782,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912002,1,1,0,0,-1,0.054545454545454564,0.027405678054523097,0.07654153307921363,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912003,1,1,0,0,-2,0.11904761904761907,0.00888861644204575,0.057469911623353465,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912004,1,1,0,0,-2,0.16161616161616155,0.01810481956905552,0.10117946258484922,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912005,1,1,0,0,0,0.0,0.13254817004596775,0.13254817004596775,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912006,1,1,0,0,-4,0.22857142857142865,0.01774728737254927,0.047276958080902376,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912007,1,1,0,0,1,-0.054545454545454564,0.0960274565951521,0.05844114598051975,higher,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912008,1,1,0,0,-1,0.05833333333333335,0.0041020773051519965,0.010160403265690676,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912009,1,1,0,0,-1,0.08333333333333337,0.018118456645911274,0.024108938748096942,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912010,1,1,0,0,2,-0.033333333333333354,0.14525485195172594,0.12892368344640592,higher,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912011,1,0,0,1,-5,0.5238095238095237,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912012,1,1,0,0,-3,0.30000000000000004,0.00614341690924558,0.14251643308989514,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912013,1,0,0,1,1,0.07602339181286544,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912014,1,1,0,0,-2,0.1398601398601398,0.0396428015771646,0.046731219362383,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912015,1,1,0,0,1,-0.05494505494505497,0.006209260046189713,0.006209260046189713,tie,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912016,1,0,3,2,-4,0.031063321385901954,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912017,1,1,0,0,-2,0.16666666666666663,0.0,0.042356536522775934,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,reinforce,80,912018,1,0,2,3,6,-0.025000000000000022,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912001,1,1,0,0,-5,0.33333333333333337,0.0,0.05650687647312991,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912002,1,1,0,0,-4,0.17142857142857143,0.027405678054523097,0.08487210309755111,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912003,1,1,0,0,-4,0.125,0.05075093036569267,0.1888414610386685,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912004,1,1,0,0,-7,0.38888888888888884,0.01810481956905552,0.13496629365860746,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912005,1,1,0,0,-6,0.19047619047619047,0.13254817004596775,0.2835881561960696,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912006,1,1,0,0,-8,0.2344322344322345,0.047276958080902376,0.06834742462002286,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912007,1,1,0,0,-11,0.2391304347826087,0.0960274565951521,0.1967088964312802,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912008,1,1,0,0,-10,0.3733333333333333,0.0041020773051519965,0.1559224711231162,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912009,1,1,0,0,-1,0.08333333333333337,0.018118456645911274,0.15145376756729156,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912010,1,1,0,0,-6,0.06417112299465241,0.14525485195172594,0.32322630749030257,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912011,1,1,0,0,-9,0.4821428571428571,0.019913689396824696,0.4909119171597375,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912012,1,1,0,0,-3,0.30000000000000004,0.00614341690924558,0.12288726752451373,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912013,1,1,0,0,-4,0.12121212121212122,0.019042393398153057,0.093241761388144,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912014,1,1,0,0,-6,0.320855614973262,0.0396428015771646,0.07542501149235459,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912015,1,1,0,0,-14,0.35714285714285715,0.009006598910717978,0.23062080885817582,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912016,1,0,3,2,-5,0.0532407407407407,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912017,1,1,0,0,-11,0.5238095238095238,0.0,0.2891384161048024,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,12,random,12,912018,1,0,2,1,2,-0.1964285714285714,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912001,1,1,0,0,-5,0.33333333333333337,0.0,0.05650687647312991,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912002,1,1,0,0,-4,0.17142857142857143,0.027405678054523097,0.08487210309755111,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912003,1,1,0,0,-8,0.33333333333333337,0.00888861644204575,0.1888414610386685,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912004,1,1,0,0,-7,0.38888888888888884,0.01810481956905552,0.13496629365860746,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912005,1,1,0,0,-7,0.23809523809523814,0.13254817004596775,0.2835881561960696,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912006,1,1,0,0,-11,0.4190476190476191,0.01774728737254927,0.06834742462002286,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912007,1,1,0,0,1,-0.054545454545454564,0.0960274565951521,0.05844114598051975,higher,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912008,1,1,0,0,-10,0.3733333333333333,0.0041020773051519965,0.1559224711231162,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912009,1,1,0,0,-1,0.08333333333333337,0.018118456645911274,0.15145376756729156,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912010,1,1,0,0,-5,0.04901960784313725,0.14525485195172594,0.32322630749030257,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912011,1,1,0,0,-9,0.4821428571428571,0.019913689396824696,0.4909119171597375,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912012,1,1,0,0,-2,0.22857142857142865,0.00614341690924558,0.12288726752451373,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912013,1,1,0,0,-4,0.10983981693363842,0.093241761388144,0.19840890818650136,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912014,1,1,0,0,-5,0.28409090909090906,0.0396428015771646,0.07542501149235459,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912015,1,1,0,0,-14,0.35714285714285715,0.006209260046189713,0.23062080885817582,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912016,1,0,3,2,-2,-0.017879948914431676,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912017,1,1,0,0,-11,0.5238095238095238,0.0,0.2891384161048024,lower,
+NYC_2023,adaptive,nonlinear,empirical,entropy,80,random,80,912018,1,0,2,1,2,-0.1964285714285714,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912001,1,1,0,0,-3,0.16666666666666674,0.025607811891173782,0.05650687647312991,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912002,1,1,0,0,-3,0.11688311688311687,0.07654153307921363,0.08487210309755111,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912003,1,1,0,0,-8,0.33333333333333337,0.00888861644204575,0.1888414610386685,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912004,1,1,0,0,-5,0.2272727272727273,0.10117946258484922,0.13496629365860746,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912005,1,1,0,0,-7,0.23809523809523814,0.13254817004596775,0.2835881561960696,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912006,1,1,0,0,-7,0.19047619047619047,0.047276958080902376,0.06834742462002286,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912007,1,1,0,0,-13,0.3391304347826087,0.05844114598051975,0.1967088964312802,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912008,1,1,0,0,-9,0.31499999999999995,0.010160403265690676,0.1559224711231162,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912009,1,1,0,0,0,0.0,0.024108938748096942,0.15145376756729156,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912010,1,1,0,0,-7,0.0823529411764706,0.14735328401934122,0.32322630749030257,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912011,1,0,1,0,-4,-0.041666666666666685,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912012,1,1,0,0,0,0.0,0.14251643308989514,0.12288726752451373,higher,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912013,1,0,1,0,-4,0.010101010101010166,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912014,1,1,0,0,-4,0.1809954751131222,0.046731219362383,0.07542501149235459,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912015,1,1,0,0,-15,0.4120879120879121,0.006209260046189713,0.23062080885817582,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912016,1,0,2,2,-1,0.022177419354838745,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912017,1,1,0,0,-9,0.3571428571428572,0.042356536522775934,0.2891384161048024,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,12,random,12,912018,1,0,3,1,-4,-0.17142857142857137,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912001,1,1,0,0,-3,0.16666666666666674,0.025607811891173782,0.05650687647312991,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912002,1,1,0,0,-3,0.11688311688311687,0.07654153307921363,0.08487210309755111,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912003,1,1,0,0,-6,0.2142857142857143,0.057469911623353465,0.1888414610386685,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912004,1,1,0,0,-5,0.2272727272727273,0.10117946258484922,0.13496629365860746,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912005,1,1,0,0,-7,0.23809523809523814,0.13254817004596775,0.2835881561960696,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912006,1,1,0,0,-7,0.19047619047619047,0.047276958080902376,0.06834742462002286,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912007,1,1,0,0,0,0.0,0.05844114598051975,0.05844114598051975,tie,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912008,1,1,0,0,-9,0.31499999999999995,0.010160403265690676,0.1559224711231162,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912009,1,1,0,0,0,0.0,0.024108938748096942,0.15145376756729156,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912010,1,1,0,0,-7,0.0823529411764706,0.12892368344640592,0.32322630749030257,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912011,1,0,1,0,-4,-0.041666666666666685,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912012,1,1,0,0,1,-0.0714285714285714,0.14251643308989514,0.12288726752451373,higher,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912013,1,0,1,0,-5,0.033816425120772986,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912014,1,1,0,0,-3,0.14423076923076927,0.046731219362383,0.07542501149235459,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912015,1,1,0,0,-15,0.4120879120879121,0.006209260046189713,0.23062080885817582,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912016,1,0,2,2,2,-0.04894327030033363,,,,missed target
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912017,1,1,0,0,-9,0.3571428571428572,0.042356536522775934,0.2891384161048024,lower,
+NYC_2023,adaptive,nonlinear,empirical,reinforce,80,random,80,912018,1,0,3,1,-4,-0.17142857142857137,,,,missed target
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912001,1,1,0,0,0,0.0,0.31746255287366376,0.31746255287366376,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912002,1,1,0,0,0,0.0,0.4151072836215912,0.4151072836215912,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912003,1,1,0,0,0,0.0,0.24199803875744352,0.24199803875744352,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912004,1,1,0,0,0,0.0,0.37983559925690774,0.37983559925690774,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912005,1,1,0,0,0,0.0,0.4864479082413525,0.4864479082413525,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912006,1,1,0,0,0,0.0,0.17154108351681452,0.17154108351681452,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912007,1,1,0,0,-7,0.03012912482065999,0.19450323642240375,0.21988490146095896,lower,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912008,1,1,0,0,0,0.0,0.4711142447920009,0.4711142447920009,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912009,1,1,0,0,0,0.0,0.25385333666298693,0.25385333666298693,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912010,1,1,0,0,0,0.0,0.37500346194211337,0.37500346194211337,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912011,1,1,0,0,0,0.0,0.4909119171597375,0.4909119171597375,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912012,1,1,0,0,0,0.0,0.2418507330962567,0.2418507330962567,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912013,1,1,0,0,14,-0.15176151761517614,0.2891997736402792,0.093241761388144,higher,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912014,1,1,0,0,0,0.0,0.281775687398082,0.281775687398082,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912015,1,1,0,0,0,0.0,0.2655003001751124,0.2655003001751124,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912016,1,1,0,0,1,-0.016666666666666607,0.127439158566519,0.1007760382608971,higher,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912017,1,1,0,0,0,0.0,0.3951758534710955,0.3951758534710955,tie,
+NYC_2023,adaptive,nonlinear,verified,random,80,random,12,912018,1,1,0,0,0,0.0,0.08512629699961738,0.08512629699961738,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912001,1,1,0,0,0,0.0,0.31746255287366376,0.31746255287366376,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912002,1,1,0,0,0,0.0,0.13949878429282037,0.13949878429282037,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912003,1,1,0,0,1,-0.016666666666666663,0.08149586361738981,0.07387357481814205,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912004,1,1,0,0,0,0.0,0.23476074140679237,0.23476074140679237,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912005,1,1,0,0,0,0.0,0.35768215053608743,0.35768215053608743,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912006,1,1,0,0,0,0.0,0.19609050973659947,0.19609050973659947,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912007,1,1,0,0,0,0.0,0.12937674030815705,0.12937674030815705,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912008,1,1,0,0,0,0.0,0.10196170696048246,0.10196170696048246,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912009,1,1,0,0,-1,0.009230769230769209,0.17753848374896175,0.19534149439314785,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912010,1,1,0,0,-8,0.02857142857142858,0.20291899833549232,0.27072986994990356,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912011,1,1,0,0,0,0.0,0.20013398637771995,0.20013398637771995,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912012,1,1,0,0,0,0.0,0.24226616326495032,0.24226616326495032,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912013,1,1,0,0,0,0.0,0.12179723490915462,0.12179723490915462,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912014,1,1,0,0,0,0.0,0.07542501149235459,0.07542501149235459,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912015,1,1,0,0,0,0.0,0.07350616787756925,0.07350616787756925,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912016,1,1,0,0,0,0.0,0.22210005574111502,0.22210005574111502,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912017,1,1,0,0,0,0.0,0.2562844869211339,0.2562844869211339,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,reinforce,12,912018,1,1,0,0,0,0.0,0.19161528795831873,0.19161528795831873,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912001,1,1,0,0,0,0.0,0.058324201201250814,0.058324201201250814,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912002,1,1,0,0,-4,0.1454545454545454,0.029449482328597676,0.07080749051242541,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912003,1,1,0,0,-4,0.0699300699300699,0.07387357481814205,0.08149586361738981,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912004,1,1,0,0,0,0.0,0.11898907012671223,0.11898907012671223,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912005,1,1,0,0,0,0.0,0.14182996815463667,0.14182996815463667,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912006,1,1,0,0,-12,0.1111111111111111,0.1171858142501595,0.19609050973659947,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912007,1,1,0,0,0,0.0,0.039062671370573177,0.039062671370573177,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912008,1,1,0,0,0,0.0,0.06365423261068648,0.06365423261068648,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912009,1,1,0,0,0,0.0,0.14467678330803824,0.14467678330803824,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912010,1,1,0,0,-1,0.004761904761904773,0.2171679251382529,0.2171679251382529,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912011,1,1,0,0,0,0.0,0.07210187518322309,0.07210187518322309,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912012,1,1,0,0,0,0.0,0.1490451591241444,0.1490451591241444,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912013,1,1,0,0,0,0.0,0.0646177545783524,0.0646177545783524,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912014,1,1,0,0,0,0.0,0.038756697416639896,0.038756697416639896,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912015,1,1,0,0,-2,0.037878787878787845,0.05032941362761423,0.06597957294319579,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912016,1,1,0,0,0,0.0,0.0455644461186584,0.0455644461186584,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912017,1,1,0,0,0,0.0,0.04573345339330959,0.04573345339330959,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,entropy,12,912018,1,1,0,0,0,0.0,0.19161528795831873,0.19161528795831873,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912001,1,1,0,0,-15,0.3333333333333333,0.058324201201250814,0.31746255287366376,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912002,1,1,0,0,-9,0.15000000000000002,0.07080749051242541,0.13949878429282037,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912003,1,1,0,0,2,-0.03205128205128205,0.08149586361738981,0.07387357481814205,higher,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912004,1,1,0,0,-12,0.2637362637362637,0.11898907012671223,0.23476074140679237,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912005,1,1,0,0,-10,0.21786492374727673,0.14182996815463667,0.35768215053608743,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912006,1,1,0,0,-7,0.036175710594315236,0.19609050973659947,0.19609050973659947,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912007,1,1,0,0,-11,0.2727272727272727,0.039062671370573177,0.12937674030815705,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912008,1,1,0,0,-6,0.07777777777777778,0.06365423261068648,0.10196170696048246,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912009,1,1,0,0,-7,0.08502024291497973,0.14467678330803824,0.19534149439314785,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912010,1,1,0,0,-7,0.023809523809523808,0.2171679251382529,0.27072986994990356,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912011,1,1,0,0,-13,0.11818181818181817,0.07210187518322309,0.20013398637771995,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912012,1,1,0,0,-2,0.047619047619047616,0.1490451591241444,0.24226616326495032,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912013,1,1,0,0,-6,0.11688311688311687,0.0646177545783524,0.12179723490915462,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912014,1,1,0,0,-11,0.3525641025641026,0.038756697416639896,0.07542501149235459,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912015,1,1,0,0,-4,0.059523809523809534,0.06597957294319579,0.07350616787756925,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912016,1,1,0,0,-5,0.0980392156862745,0.0455644461186584,0.22210005574111502,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912017,1,1,0,0,-24,0.375,0.04573345339330959,0.2562844869211339,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,reinforce,12,912018,1,1,0,0,-1,0.012315270935960576,0.19161528795831873,0.19161528795831873,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912001,1,1,0,0,-15,0.3333333333333333,0.058324201201250814,0.31746255287366376,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912002,1,1,0,0,-13,0.2954545454545454,0.029449482328597676,0.13949878429282037,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912003,1,1,0,0,-3,0.05454545454545451,0.07387357481814205,0.08149586361738981,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912004,1,1,0,0,-12,0.2637362637362637,0.11898907012671223,0.23476074140679237,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912005,1,1,0,0,-10,0.21786492374727673,0.14182996815463667,0.35768215053608743,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912006,1,1,0,0,-19,0.14728682170542634,0.1171858142501595,0.19609050973659947,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912007,1,1,0,0,-11,0.2727272727272727,0.039062671370573177,0.12937674030815705,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912008,1,1,0,0,-6,0.07777777777777778,0.06365423261068648,0.10196170696048246,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912009,1,1,0,0,-6,0.07578947368421052,0.14467678330803824,0.17753848374896175,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912010,1,1,0,0,0,0.0,0.2171679251382529,0.20291899833549232,higher,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912011,1,1,0,0,-13,0.11818181818181817,0.07210187518322309,0.20013398637771995,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912012,1,1,0,0,-2,0.047619047619047616,0.1490451591241444,0.24226616326495032,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912013,1,1,0,0,-6,0.11688311688311687,0.0646177545783524,0.12179723490915462,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912014,1,1,0,0,-11,0.3525641025641026,0.038756697416639896,0.07542501149235459,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912015,1,1,0,0,-6,0.09740259740259738,0.05032941362761423,0.07350616787756925,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912016,1,1,0,0,-5,0.0980392156862745,0.0455644461186584,0.22210005574111502,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912017,1,1,0,0,-24,0.375,0.04573345339330959,0.2562844869211339,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,reinforce,80,912018,1,1,0,0,-1,0.012315270935960576,0.19161528795831873,0.19161528795831873,tie,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912001,1,1,0,0,-17,0.35416666666666663,0.058324201201250814,0.31746255287366376,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912002,1,1,0,0,-29,0.26363636363636367,0.07080749051242541,0.4151072836215912,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912003,1,1,0,0,-7,0.0815850815850816,0.08149586361738981,0.24199803875744352,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912004,1,1,0,0,-28,0.38095238095238093,0.11898907012671223,0.37983559925690774,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912005,1,1,0,0,-28,0.36601307189542487,0.14182996815463667,0.4864479082413525,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912006,1,1,0,0,-7,0.036175710594315236,0.19609050973659947,0.17154108351681452,higher,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912007,1,1,0,0,-30,0.39911308203991125,0.039062671370573177,0.21988490146095896,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912008,1,1,0,0,-20,0.18666666666666665,0.06365423261068648,0.4711142447920009,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912009,1,1,0,0,-6,0.07578947368421052,0.14467678330803824,0.25385333666298693,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912010,1,1,0,0,-17,0.042606516290726815,0.2171679251382529,0.37500346194211337,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912011,1,1,0,0,-21,0.15365853658536585,0.07210187518322309,0.4909119171597375,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912012,1,1,0,0,-4,0.08333333333333331,0.1490451591241444,0.2418507330962567,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912013,1,1,0,0,-5,0.101010101010101,0.0646177545783524,0.093241761388144,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912014,1,1,0,0,-26,0.5128205128205129,0.038756697416639896,0.281775687398082,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912015,1,1,0,0,-23,0.20390070921985817,0.06597957294319579,0.2655003001751124,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912016,1,1,0,0,-5,0.0980392156862745,0.0455644461186584,0.1007760382608971,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912017,1,1,0,0,-29,0.4027777777777778,0.04573345339330959,0.3951758534710955,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,12,random,12,912018,1,1,0,0,3,-0.04285714285714287,0.19161528795831873,0.08512629699961738,higher,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912001,1,1,0,0,-17,0.35416666666666663,0.058324201201250814,0.31746255287366376,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912002,1,1,0,0,-33,0.40909090909090906,0.029449482328597676,0.4151072836215912,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912003,1,1,0,0,-11,0.1515151515151515,0.07387357481814205,0.24199803875744352,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912004,1,1,0,0,-28,0.38095238095238093,0.11898907012671223,0.37983559925690774,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912005,1,1,0,0,-28,0.36601307189542487,0.14182996815463667,0.4864479082413525,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912006,1,1,0,0,-19,0.14728682170542634,0.1171858142501595,0.17154108351681452,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912007,1,1,0,0,-23,0.36898395721925126,0.039062671370573177,0.19450323642240375,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912008,1,1,0,0,-20,0.18666666666666665,0.06365423261068648,0.4711142447920009,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912009,1,1,0,0,-6,0.07578947368421052,0.14467678330803824,0.25385333666298693,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912010,1,1,0,0,-18,0.04736842105263159,0.2171679251382529,0.37500346194211337,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912011,1,1,0,0,-21,0.15365853658536585,0.07210187518322309,0.4909119171597375,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912012,1,1,0,0,-4,0.08333333333333331,0.1490451591241444,0.2418507330962567,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912013,1,1,0,0,-19,0.25277161862527714,0.0646177545783524,0.2891997736402792,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912014,1,1,0,0,-26,0.5128205128205129,0.038756697416639896,0.281775687398082,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912015,1,1,0,0,-25,0.24177949709864602,0.05032941362761423,0.2655003001751124,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912016,1,1,0,0,-6,0.1147058823529411,0.0455644461186584,0.127439158566519,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912017,1,1,0,0,-29,0.4027777777777778,0.04573345339330959,0.3951758534710955,lower,
+NYC_2023,adaptive,nonlinear,verified,entropy,80,random,80,912018,1,1,0,0,3,-0.04285714285714287,0.19161528795831873,0.08512629699961738,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912001,1,1,0,0,-2,0.020833333333333315,0.31746255287366376,0.31746255287366376,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912002,1,1,0,0,-20,0.11363636363636365,0.13949878429282037,0.4151072836215912,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912003,1,1,0,0,-9,0.11363636363636365,0.07387357481814205,0.24199803875744352,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912004,1,1,0,0,-16,0.11721611721611724,0.23476074140679237,0.37983559925690774,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912005,1,1,0,0,-18,0.14814814814814814,0.35768215053608743,0.4864479082413525,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912006,1,1,0,0,0,0.0,0.19609050973659947,0.17154108351681452,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912007,1,1,0,0,-19,0.12638580931263857,0.12937674030815705,0.21988490146095896,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912008,1,1,0,0,-14,0.10888888888888887,0.10196170696048246,0.4711142447920009,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912009,1,1,0,0,1,-0.009230769230769209,0.19534149439314785,0.25385333666298693,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912010,1,1,0,0,-10,0.018796992481203006,0.27072986994990356,0.37500346194211337,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912011,1,1,0,0,-8,0.035476718403547686,0.20013398637771995,0.4909119171597375,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912012,1,1,0,0,-2,0.0357142857142857,0.24226616326495032,0.2418507330962567,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912013,1,1,0,0,1,-0.015873015873015872,0.12179723490915462,0.093241761388144,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912014,1,1,0,0,-15,0.1602564102564103,0.07542501149235459,0.281775687398082,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912015,1,1,0,0,-19,0.14437689969604864,0.07350616787756925,0.2655003001751124,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912016,1,1,0,0,0,0.0,0.22210005574111502,0.1007760382608971,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912017,1,1,0,0,-5,0.02777777777777779,0.2562844869211339,0.3951758534710955,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,12,random,12,912018,1,1,0,0,4,-0.05517241379310345,0.19161528795831873,0.08512629699961738,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912001,1,1,0,0,-2,0.020833333333333315,0.31746255287366376,0.31746255287366376,tie,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912002,1,1,0,0,-20,0.11363636363636365,0.13949878429282037,0.4151072836215912,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912003,1,1,0,0,-8,0.09696969696969698,0.08149586361738981,0.24199803875744352,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912004,1,1,0,0,-16,0.11721611721611724,0.23476074140679237,0.37983559925690774,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912005,1,1,0,0,-18,0.14814814814814814,0.35768215053608743,0.4864479082413525,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912006,1,1,0,0,0,0.0,0.19609050973659947,0.17154108351681452,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912007,1,1,0,0,-12,0.09625668449197858,0.12937674030815705,0.19450323642240375,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912008,1,1,0,0,-14,0.10888888888888887,0.10196170696048246,0.4711142447920009,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912009,1,1,0,0,0,0.0,0.17753848374896175,0.25385333666298693,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912010,1,1,0,0,-18,0.04736842105263159,0.20291899833549232,0.37500346194211337,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912011,1,1,0,0,-8,0.035476718403547686,0.20013398637771995,0.4909119171597375,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912012,1,1,0,0,-2,0.0357142857142857,0.24226616326495032,0.2418507330962567,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912013,1,1,0,0,-13,0.13588850174216027,0.12179723490915462,0.2891997736402792,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912014,1,1,0,0,-15,0.1602564102564103,0.07542501149235459,0.281775687398082,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912015,1,1,0,0,-19,0.14437689969604864,0.07350616787756925,0.2655003001751124,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912016,1,1,0,0,-1,0.016666666666666607,0.22210005574111502,0.127439158566519,higher,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912017,1,1,0,0,-5,0.02777777777777779,0.2562844869211339,0.3951758534710955,lower,
+NYC_2023,adaptive,nonlinear,verified,reinforce,80,random,80,912018,1,1,0,0,4,-0.05517241379310345,0.19161528795831873,0.08512629699961738,higher,

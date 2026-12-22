@@ -1,0 +1,6 @@
+arm,mean_order,tests,kept,witnessed,exact_ids,median_seconds,at_pivot,other_below_or_equal,other_above,other_incomparable
+row,up,4769,690,690,True,16.39468675599892,4736,0,0,0
+dominance,up,4741,690,690,True,20.39819169600014,4708,28,0,0
+ceiling,up,148,690,690,True,1.0018301190011698,115,1,1412,3208
+dominance,down,315,690,690,True,1.4968699239998386,277,4459,0,0
+ceiling,down,105,690,690,True,0.6356866099995386,67,2538,0,2131

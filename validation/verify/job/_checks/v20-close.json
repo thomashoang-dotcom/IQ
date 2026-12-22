@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v20-close-9b6a9fd945ce.log",
+  "log_sha256": "6bb3b2868e72014119a112bc829c6581d11117e44dfbddd0dc6a941568e756b2",
+  "stage_wall_seconds": 1.6320164050011954,
+  "study": "v20/close"
+}

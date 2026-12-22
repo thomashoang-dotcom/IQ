@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "protocol.json": "55eb612b5210b5b45d098c099604a7ef4b9ce4db2c77f228bff1f0febf82c2d0",
+    "measure.py": "79477806cf855085931317f79a2ec1c116fad2408fc51254f98f77089ce6b780",
+    "../v14/batch/batch.py": "08a2e0ff5987a0ed4a4d9bb58b2918cf9df125328252fc608171c7d77818efac",
+    "../v14/batch/verifier.py": "9381663e161ccf20f0bcff27d6f5d186bec8dec39518b5c5b503d1ed087fa92a",
+    "../v14/batch/ranges.py": "ae7184fd4cfe3827b42b79fdd366d2af89110d69dff406a0394ecbd608fb60cd",
+    "../v14/batch/data/hashes.json": "152272b0f9532df08e902158e5e722abb473f60cbc9250983c6269aa3b3db911"
+  },
+  "cpu_ids": [
+    2,
+    3
+  ],
+  "threads": 1,
+  "smoke": false,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "clock": "perf_counter_ns",
+  "processor": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "key": "2cebde89916aaed1344329cb1c5f844574e1775d83dd1187109256e9e9033ee1"
+}

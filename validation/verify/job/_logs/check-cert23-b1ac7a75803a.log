@@ -1,0 +1,7 @@
+$ report.py
+Audited 432 proof ledgers. Exact 432 Unresolved rows 0 All four exact 108 Matching outer IDs 108
+Range 63 of 128. One-time preparation (s) 0.5635
+entropy 36 cases. Mean size / P / R / F1 15.91667 0.29593 1.0 0.44462
+reinforce 36 cases. Mean size / P / R / F1 22.11111 0.22311 1.0 0.35311
+random 36 cases. Mean size / P / R / F1 30.44444 0.1722 1.0 0.27922
+all_policies 108 cases. Mean size / P / R / F1 22.82407 0.23041 1.0 0.35898

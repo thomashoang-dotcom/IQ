@@ -1,0 +1,23 @@
+{
+  "commands": [
+    "run.py --run --out @out"
+  ],
+  "files": {
+    "v20-stable/cases.csv": "920be40836f4dc829e90efdcd77961b0d81f41309198f2ead240c5f2e2fe4988",
+    "v20-stable/crossed.csv": "f6cbb871ea39f5d3cba53b55a6ee666d9b924efbb790ebc74614566d4b88bf9c",
+    "v20-stable/guards.json.gz": "3998812d01813cee3d3430997c53af5223a541e61955d95fbcf3862dde5f52f0",
+    "v20-stable/identity.json": "e83f092aebbad1ee731cd60ecec16ae67e0fa56638dc141b07157a1b9dfec173",
+    "v20-stable/layouts.csv": "bf9eea88902edf0aa0562da8a1b084984b122501abef408f22e1041cffc668bf",
+    "v20-stable/layouts.json.gz": "1e13998de8af4b7d8811670ab1b18b06843d68d032786b65f16fc0913681bbb8",
+    "v20-stable/normalization.csv": "1176364a19bec8bc60a1ff0b596d59f30d6993aa0bdd4fbb2985f2246f6ef132",
+    "v20-stable/nyc.json.gz": "d6c9cda538bc8278e5ba7592249b80a6d37e56a683857b62f14941842bf0d4a2",
+    "v20-stable/paired_alpha.csv": "ba1de4451c26d9e71b62cbe3eb1500761e8a32ac66a8396c7f810a089b88562d",
+    "v20-stable/permutations.csv": "e0a08b18ac3264db71c411999630f75edc89075b9bf097b51a739b1ec9f58648",
+    "v20-stable/protected.csv": "a4d99fd55c0691ca6621120aa2513db9acc068f40eff84862c98d713e09f6329",
+    "v20-stable/summary.csv": "57862a95e7e2dd071b760be9420b04a8f94c12c4928e462ba840e58c21072950"
+  },
+  "log": "v20-stable-2ecdd24b74ac.log",
+  "log_sha256": "dfec29537eb04935788a2606f36180434aa5ecded46a59d86da032b72a505a3b",
+  "stage_wall_seconds": 65.42172917199787,
+  "study": "v20/stable"
+}

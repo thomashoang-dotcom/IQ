@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v19-sharp-5fb37be3186b.log",
+  "log_sha256": "3cb05937dfb29b5ef6386510738544854b1a58a2b5f821c2dac87c9e1f69ddc5",
+  "stage_wall_seconds": 4.685410087000491,
+  "study": "v19/sharp"
+}

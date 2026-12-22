@@ -1,0 +1,4 @@
+$ run.py --run --out @out
+{'bucket': 'first', 'sessions': 89, 'smaller': 73, 'targets': 420, 'ordinary': 1764, 'protected': 2628, 'all_relaxed': 2397, 'restricted': 2298, 'removed': 330, 'ordinary_misses': 0, 'protected_misses': 0, 'restricted_misses': 0, 'lost_session': 0, 'alternate': 520, 'alternate_misses': 0}
+{'bucket': 'third_close', 'sessions': 17, 'smaller': 11, 'targets': 90, 'ordinary': 306, 'protected': 469, 'all_relaxed': 421, 'restricted': 406, 'removed': 63, 'ordinary_misses': 0, 'protected_misses': 0, 'restricted_misses': 0, 'lost_session': 0, 'alternate': 0, 'alternate_misses': 0}
+{'bucket': 'third_separated', 'sessions': 64, 'smaller': 62, 'targets': 276, 'ordinary': 1105, 'protected': 2101, 'all_relaxed': 1583, 'restricted': 1467, 'removed': 634, 'ordinary_misses': 48, 'protected_misses': 0, 'restricted_misses': 33, 'lost_session': 16, 'alternate': 0, 'alternate_misses': 0}

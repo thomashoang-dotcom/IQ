@@ -1,0 +1,16 @@
+city,truth,left,right,eligible,joint,alpha_left,alpha_right,lower,tie,higher
+London,linear,verify+screen,all,3,3,0.7287734708857748,0.7489306208850645,3,0,0
+London,linear,verify+screen,screen,3,3,0.7287734708857748,0.7489306208850645,3,0,0
+London,linear,verify+screen,range,3,3,0.7287734708857748,0.7408233904195691,2,1,0
+London,linear,verify+screen,range+screen,3,3,0.7287734708857748,0.7408233904195691,2,1,0
+London,linear,verify+screen,verify,3,3,0.7287734708857748,0.7287734708857748,0,3,0
+Dallas,linear,verify+screen,all,3,3,0.4134013808016233,0.4816723873722718,2,1,0
+Dallas,linear,verify+screen,screen,3,3,0.4134013808016233,0.47030026115011375,2,1,0
+Dallas,linear,verify+screen,range,3,3,0.4134013808016233,0.4684651267395246,2,1,0
+Dallas,linear,verify+screen,range+screen,3,3,0.4134013808016233,0.4684651267395246,2,1,0
+Dallas,linear,verify+screen,verify,3,3,0.4134013808016233,0.4134013808016233,0,3,0
+Denver,linear,verify+screen,all,3,3,0.5095606352643478,0.568532273618727,3,0,0
+Denver,linear,verify+screen,screen,3,3,0.5095606352643478,0.548759394583294,3,0,0
+Denver,linear,verify+screen,range,3,3,0.5095606352643478,0.5343482067699499,2,1,0
+Denver,linear,verify+screen,range+screen,3,3,0.5095606352643478,0.5343482067699499,2,1,0
+Denver,linear,verify+screen,verify,3,3,0.5095606352643478,0.5095606352643478,0,3,0

@@ -1,0 +1,19 @@
+$ study.py --verify
+0.5 0 0 {'study': 'nyc24_08', 'unique_targets': 649, 'lp': 649, 'ordinary': 0, 'first_support': 0, 'protected': 0}
+0.5625 42 11 {'study': 'nyc24_09', 'unique_targets': 649, 'lp': 691, 'ordinary': 42, 'first_support': 42, 'protected': 11}
+0.625 105 38 {'study': 'nyc24_10', 'unique_targets': 649, 'lp': 755, 'ordinary': 105, 'first_support': 108, 'protected': 38}
+0.6875 165 70 {'study': 'nyc24_11', 'unique_targets': 649, 'lp': 819, 'ordinary': 165, 'first_support': 176, 'protected': 70}
+0.75 212 106 {'study': 'nyc24_12', 'unique_targets': 649, 'lp': 869, 'ordinary': 212, 'first_support': 230, 'protected': 106}
+0.8125 250 131 {'study': 'nyc24_13', 'unique_targets': 649, 'lp': 971, 'ordinary': 250, 'first_support': 339, 'protected': 131}
+0.875 289 156 {'study': 'nyc24_14', 'unique_targets': 649, 'lp': 1005, 'ordinary': 289, 'first_support': 377, 'protected': 156}
+0.9375 318 182 {'study': 'nyc24_15', 'unique_targets': 649, 'lp': 1042, 'ordinary': 318, 'first_support': 416, 'protected': 182}
+1.0 335 213 {'study': 'nyc24_16', 'unique_targets': 649, 'lp': 1065, 'ordinary': 335, 'first_support': 436, 'protected': 213}
+linear 54 Counter({'unit': 54}) []
+nonlinear 54 Counter({'unit': 51, 'unknown': 2, 'nonlinear': 1}) [('nyc23_entropy_27', 1, 0)]
+Resolved by continuous contradictions ['nyc23_entropy_13', 'nyc23_entropy_25']
+lower,rows,narrow_verified,endpoint_bound,with_subdivision,new_LPs_to_recheck
+0.5625,256,248,227,239,0
+0.625,256,249,207,239,0
+0.75,256,249,184,227,0
+1.0,256,251,169,215,0
+

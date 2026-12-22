@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "frontier.py"
+  ],
+  "files": {},
+  "log": "check-frontier-e126ff624ade.log",
+  "log_sha256": "d3a5aca0f77e48759f7f77d7ae2cfedccfe39459470896b71d8d49c419d6d1d9",
+  "stage_wall_seconds": 1.7248917769975378,
+  "study": "."
+}

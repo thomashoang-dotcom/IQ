@@ -1,0 +1,7 @@
+history,scope,range_rows,kept,excluded,distinct_excluded,maximal,dominance_groups,dominance_individual,dominance_total,ceiling_groups,ceiling_individual,ceiling_total,below_bound
+73137-linear,paired,5426,38,5388,5349,223,223,0,223,60,0,60,163
+73137-nonlinear,paired,5426,41,5385,5346,206,206,0,206,54,0,54,152
+73139-linear,paired,5426,51,5375,5336,274,274,0,274,109,0,109,165
+73139-nonlinear,paired,5426,39,5387,5348,222,222,0,222,79,0,79,143
+73141-linear,paired,5426,202,5224,5185,286,310,7,317,107,7,114,172
+s84031,development,5426,690,4736,4708,271,277,0,277,67,0,67,204

@@ -1,0 +1,13 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "system": "Linux",
+  "threads": 1,
+  "peak_RSS_platform_units": 1229488,
+  "source": "6ffcb82f4a3ee750b20607b6237df6638143c5ba387c508328cc9338b5dc7558",
+  "cache": true,
+  "cases": 9,
+  "repetitions": 3,
+  "median_s": 0.757741045
+}

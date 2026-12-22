@@ -1,0 +1,10 @@
+$ run.py --verify
+Replayed 440 ledgers from 324 sessions.
+Bounded protection on ordinary failures 7 sessions, 13 ordinary misses, 0 protected misses.
+Column orders [{'method': 'v18', 'orders': 120, 'one': 48, 'six': 72, 'misses': 0}, {'method': 'v19', 'orders': 120, 'one': 120, 'six': 0, 'misses': 0}]
+abstain v18 full 108 changed 0 mean size 50.45 median ms 221.38
+abstain v19 full 108 changed 0 mean size 50.45 median ms 216.98
+clean v18 full 108 changed 0 mean size 50.65 median ms 94.78
+clean v19 full 108 changed 0 mean size 50.65 median ms 95.7
+flip v18 full 101 changed 0 mean size 52.9 median ms 109.43
+flip v19 full 101 changed 0 mean size 52.9 median ms 106.74

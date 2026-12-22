@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v17-branches-f216cf215479.log",
+  "log_sha256": "4fabce9b826cd4198e9c98caee13d724d7638292a67a59fe4d2296b8791d3fe5",
+  "stage_wall_seconds": 41.17381282900169,
+  "study": "v17/branches"
+}

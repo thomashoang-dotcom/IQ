@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "solver": "highs-ds",
+  "threads": 1,
+  "grid_lps": 1940,
+  "warmup_lps": 4,
+  "seconds": 7.47221308600092,
+  "fixtures": 19
+}

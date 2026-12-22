@@ -1,0 +1,8 @@
+$ frontier.py
+73137-linear maximal 223 dominance 223 ceiling 60
+73137-nonlinear maximal 206 dominance 206 ceiling 54
+73139-linear maximal 274 dominance 274 ceiling 109
+73139-nonlinear maximal 222 dominance 222 ceiling 79
+73141-linear maximal 286 dominance 317 ceiling 114
+s84031 maximal 271 dominance 277 ceiling 67
+Verified maximality, exclusion coverage and counts in frontier.csv

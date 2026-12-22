@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "proof/verify.py --csv @out"
+  ],
+  "files": {
+    "nyc-proof.csv": "b9ee5b88ced5f2bebb1b6dbedfd2bd5b0443f552b38f368d0943558d86f585e7"
+  },
+  "log": "nyc-proof.csv-8809df20e6f5.log",
+  "log_sha256": "c54b17c98210e3c895e5c1d3cc6e5001b6d3db35aab89d6eaf4e6b2773031550",
+  "stage_wall_seconds": 3.6482225239997206,
+  "study": "v14/nyc"
+}

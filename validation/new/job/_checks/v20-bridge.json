@@ -1,0 +1,43 @@
+{
+  "commands": [
+    "run.py --run --out @out"
+  ],
+  "files": {
+    "v20-bridge/buyers.csv": "51ccf253b19e8d63e26bd2148b53c31c33d84b6377a2b007b125ba0c121f1571",
+    "v20-bridge/dallas-22ee98037c-0.gz": "3fe83655aeefa28ec527f0b9b0446912510884a36aefb82e9fea4f84906012c2",
+    "v20-bridge/dallas-22ee98037c-1.gz": "221193cab628196054e28e5dbbe587ddc9ad038be30b58e054deded5b268c12a",
+    "v20-bridge/dallas-22ee98037c-2.gz": "bf2ad9ed988a6ec8c8574f7192484740be5d414186982251011fa76d99aa122a",
+    "v20-bridge/dallas-22ee98037c-3.gz": "e69a747c497bd6d21f59775b6a5302dabe59666b0d69e6d37c54b4f205ee90ae",
+    "v20-bridge/dallas-22ee98037c-4.gz": "f51aeed24a5febc43a62695495a11273a0811116f4c53e372a305cf630fef869",
+    "v20-bridge/dallas-7d5387901a-0.gz": "f682992680f73833afeafc9027cc65c1e7ce0e59a0631d59ee29d475c06a5cdf",
+    "v20-bridge/dallas-7d5387901a-1.gz": "500b56d74f49c6b1ba52bc07e1fafcdab36eb958d4acec8ee3f22cc6e6a167df",
+    "v20-bridge/dallas-7d5387901a-2.gz": "e3357ba437ce8c2b6caada9439b03a0ded4061d80b29d677b8f6d18fc56b503a",
+    "v20-bridge/dallas-7d5387901a-3.gz": "387363bb724936b3c0a67bc347893557fa01a6281eba9d9f3ca9762983b3e33f",
+    "v20-bridge/dallas-7d5387901a-4.gz": "0de6621a10632a13a88fc9d0d81a53e08816b8f4e8022f7afe981deef542cf57",
+    "v20-bridge/dallas-b83cd7b2ae-0.gz": "45d325190df33b2195d6451d42669702b26d17ce674c1e83c41850b6882585b6",
+    "v20-bridge/dallas-b83cd7b2ae-1.gz": "bf9320e21028def3806f1d26e7dec91d92debb16603ea5ef6607ed0589559502",
+    "v20-bridge/dallas-b83cd7b2ae-2.gz": "16cfb5c08d7413cf6d07d60b2771b93fcd240ece360d27cd4b2ead7e518f35a4",
+    "v20-bridge/dallas-b83cd7b2ae-3.gz": "cc269a76c1953f5cbe82b7d2e360af17e7ac2f3910a2c3bd79882fdf4c1e5ae8",
+    "v20-bridge/dallas-b83cd7b2ae-4.gz": "31f9fae4446eca03ff20c6f77d67030bd4c06a34173e2499fceae3923166215c",
+    "v20-bridge/denver-1bd008ede5-0.gz": "e1f686673a42129808a05c3d5ca94824619f27b1e8ffcde2baf956d1e767ce4f",
+    "v20-bridge/denver-1bd008ede5-1.gz": "4ef16b8090bd32abbd3a54ab0706ea92ed1aec69032eb2e5aa70c73a3044a6c3",
+    "v20-bridge/denver-1bd008ede5-2.gz": "31c16acf9a9006987b0c123960ec512893ee1ee9718ddf15bb5211574aeee558",
+    "v20-bridge/denver-1bd008ede5-3.gz": "cf20b4640ab8e1a10c20b40bcb2bf583c112d5e762e0ced7ec6c789844fdb7f7",
+    "v20-bridge/denver-1bd008ede5-4.gz": "681c24d9e7bc2c0689cc2ce4fe9b60b1affd0fcaad5cc7fc086dbd3a9ce68185",
+    "v20-bridge/denver-4a22f83efb-0.gz": "42c69449012ccb5debfdb4e685b284d550c34bac3586f82b8b3307093c843159",
+    "v20-bridge/denver-4a22f83efb-1.gz": "72602d9e758b05859b6bd2a4eb75b948a56f7590111af0ef3185312f841160d7",
+    "v20-bridge/denver-4a22f83efb-2.gz": "a0001b6d7abfc8fef672dac5d65637f306f9cc43674bb6cd1a1e0cae5e9d1ee2",
+    "v20-bridge/denver-4a22f83efb-3.gz": "8479a3f11dd21ebc9ca681919cf6b385960676905461b0520ae6d8bf53d457e2",
+    "v20-bridge/denver-4a22f83efb-4.gz": "9573c9def7a948b2c94f69a374162d77fc1faff96f0d5af6e68ff0e51b85306d",
+    "v20-bridge/histories.csv": "b0dbb416abbe6911f04ee2289f9d0be120a7203d5cf093872e5d188681e486e6",
+    "v20-bridge/identity.json": "1adcac3eda31d89a33f73b4f59876e60cddef3116ac4ba5eb469aa184b10f510",
+    "v20-bridge/paired_alpha.csv": "8002133f95389f41ac1e24672a2b96239d87401b67c30bc041d12082e064f982",
+    "v20-bridge/summary.csv": "9ee6c4efd8681e0acf4e88907a82ae7919c241e3a96a87387ced8a03ee268f7c",
+    "v20-bridge/thresholds.csv": "3aa46621c7ee298363750a732e08b1f1f4941da8f82de4015114300422b9821d",
+    "v20-bridge/trials.csv": "3c0d98df5a87996224b834cd33facd221b33e88dbd97ce32a35b7b5d40c39443"
+  },
+  "log": "v20-bridge-36a67c6ab3be.log",
+  "log_sha256": "39ae07bd68387a1774f97b24c2a47265cdc040b521d9a2b94c709d9df3418fe9",
+  "stage_wall_seconds": 211.11664417500288,
+  "study": "v20/bridge"
+}

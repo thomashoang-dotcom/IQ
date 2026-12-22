@@ -1,0 +1,29 @@
+{
+  "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df": [
+    "stress_500d_s84031_linear",
+    "stress_500d_s84031_mild",
+    "stress_500d_s84031_mixed",
+    "stress_500d_s84031_strong_concave",
+    "stress_500d_s84031_strong_convex",
+    "synthetic_high_dim_500d_n128_structured_linear_s73137_neutral",
+    "synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral"
+  ],
+  "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075": [
+    "stress_500d_s84037_linear",
+    "stress_500d_s84037_mild",
+    "stress_500d_s84037_mixed",
+    "stress_500d_s84037_strong_concave",
+    "stress_500d_s84037_strong_convex",
+    "synthetic_high_dim_500d_n128_structured_linear_s73139_neutral",
+    "synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral"
+  ],
+  "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4": [
+    "stress_500d_s84047_linear",
+    "stress_500d_s84047_mild",
+    "stress_500d_s84047_mixed",
+    "stress_500d_s84047_strong_concave",
+    "stress_500d_s84047_strong_convex",
+    "synthetic_high_dim_500d_n128_structured_linear_s73141_neutral",
+    "synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral"
+  ]
+}

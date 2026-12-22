@@ -1,0 +1,37 @@
+{
+  "commands": [
+    "run.py --run --out @out"
+  ],
+  "files": {
+    "v20-solver/all_zero-omit.gz": "04259d8abd3cfc5cf3deed4e7b06ea23aea5eeaf8366bd82ced3886e3e545982",
+    "v20-solver/all_zero-omit_share.gz": "266f4d1f8700393492e3a5c1016f8b053f679f636cc65ed0d7fbff92885f6c02",
+    "v20-solver/archived.csv": "8dd643794adb6a1f1f5b4c5104e27018e99c770f17a545d1ea911ed87aff2010",
+    "v20-solver/at_96-omit.gz": "8166295a320682eadb8e5e5f36a3f196b4d60b602b9c87aaba94721ff9a7e5ec",
+    "v20-solver/at_96-omit_share.gz": "e7afb94b026a3e8e03696adf7c3bdc79ab18d4ddc49d7be7d6e2d45e5f8d9776",
+    "v20-solver/beyond_96-omit.gz": "bb5cb29cea737f0e0c61eb60c3e88443028bab79d155ee5462a03138907dc11a",
+    "v20-solver/beyond_96-omit_share.gz": "6b3e75ba6c81b26c6c17d97ceec1788b9c951cd54aa7a3a19e7e1c764450222e",
+    "v20-solver/bounds.csv": "0336ef7181215b87accdc248e39e6fdd006b75fd938431ec0f11c9af839faf95",
+    "v20-solver/cases.csv": "8d1ece2edf2efce64e650865b2c20988e476ba0cbff16bc9622dd92831625149",
+    "v20-solver/conflict-omit.gz": "6a775e19fd872822220778007ebddac0f831b44613a1e888e4fbca73b2cea5f0",
+    "v20-solver/conflict-omit_share.gz": "a9a36cca3ca42944f7f07b93c97b9c466dd1ff754b8eb6240f6ed137044666f1",
+    "v20-solver/cycles_and_origin-omit.gz": "9938cb4187767bebeced08b6d6b794e06e742bb31167def010800028e54e6921",
+    "v20-solver/cycles_and_origin-omit_share.gz": "d3a3e990020bd489220eb954d75c0d9d3ac8412f1341892cf7014bdf40cc9d77",
+    "v20-solver/decimal_1e-15-omit.gz": "8941bff0dc701263bc87050de1278cb0e0943018377fbc7641dcc794d6a32400",
+    "v20-solver/decimal_1e-15-omit_share.gz": "0b279be7fbecbf7cb8b8d5e5e357884e9515116368b0647bcc286107e9aa3644",
+    "v20-solver/identity.json": "fff6bab2aeb3bd6d1e479d874114ab97cbfc131dba8fcfc1b06e6e0052b1c787",
+    "v20-solver/nonbinary_cycles-omit.gz": "75ce679eb0a2b052b76414c79fe38b55b01d25f7b9d89cd9feb7ba32d8c51acf",
+    "v20-solver/nonbinary_cycles-omit_share.gz": "82aca4cf20fb2ab4c2e37b29608c61ec02b2c3334e7c73da9867ecd856775ed6",
+    "v20-solver/reference-omit.gz": "131e48d3897d341d542b8ab937082f7dcf4a1415939352dbf8282d98b2a942f6",
+    "v20-solver/reference-omit_share.gz": "15156d40e0db7f6322e7a05e5d859e9abd07b208cc9a33a6d50f8d5e7271ee8b",
+    "v20-solver/subnormal-omit.gz": "3111f2ce2eac9d6b331021f2ca59e7279db9a83c2c1f8c605457d8de4e0a0121",
+    "v20-solver/subnormal-omit_share.gz": "9c5169dc06a4fc14f9a40ca983eb0ee2c43f4867dd0c0346322eb4f7ef6eec9d",
+    "v20-solver/two_cycles-omit.gz": "f303fa6f50d632974a58f60a304755f7cc038b4fb00f93c277cb64c5785f5394",
+    "v20-solver/two_cycles-omit_share.gz": "b2e3d67a6de13f06573588ac8a9eb005ba958b741cd4125fe35ec6242b355f4b",
+    "v20-solver/v19-two_cycles-omit.gz": "9da3c0064e7b17e516cbc21f0059debeaffaee3b1ee842d8c6fa79a8f0d513de",
+    "v20-solver/v19-two_cycles-omit_share.gz": "bff5484c15752b1d7fd4842dab74c97107302f5ba3310ed2d1b7b3da89698ac6"
+  },
+  "log": "v20-solver-274b7c36c516.log",
+  "log_sha256": "667d4693f5a5fd2905363953adcdb2bb229faca6df9e06479001493aa86f849c",
+  "stage_wall_seconds": 15.49130363200311,
+  "study": "v20/solver"
+}

@@ -1,0 +1,12 @@
+$ run.py --verify
+dallas all 3000 reports, 120.96 ms selection + reporting, 1336.13 ms including fit
+dallas screen 2262 reports, 95.29 ms selection + reporting, 1374.57 ms including fit
+dallas single 382 reports, 3093.21 ms selection + reporting, 4210.24 ms including fit
+dallas omit_share 473 reports, 4294.62 ms selection + reporting, 5441.17 ms including fit
+dallas omit 473 reports, 8691.6 ms selection + reporting, 9764.42 ms including fit
+denver all 2000 reports, 82.15 ms selection + reporting, 992.2 ms including fit
+denver screen 1490 reports, 57.97 ms selection + reporting, 789.39 ms including fit
+denver single 260 reports, 1583.18 ms selection + reporting, 2419.53 ms including fit
+denver omit_share 386 reports, 2871.41 ms selection + reporting, 3706.91 ms including fit
+denver omit 386 reports, 7535.4 ms selection + reporting, 8410.62 ms including fit
+Checked all 125 payloads against full reports, both protected ID sets, ordinary proofs and 8 buyers.

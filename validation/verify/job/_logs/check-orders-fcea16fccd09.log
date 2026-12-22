@@ -1,0 +1,17 @@
+$ audit.py measured
+Audited 10
+Audited 20
+Audited 30
+Audited 40
+Audited 50
+All proof paths, range checks, witnesses, answer signs, masks and tables verified.
+dom_up 70.55 1694 362.4 54
+box_up 49.65 49678 403.1 54
+dom_down 67.83 13285 284.31 54
+box_down 65.31 14503 299.49 54
+$ prefix.py
+v14 mixed pivots and accepted certificates match through the cap for all 54 histories.
+at or below the pivot 1500
+incomparable with pivot 37564
+strictly dominate pivot 10614
+all removals 49678

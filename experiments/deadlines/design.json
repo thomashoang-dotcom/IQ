@@ -1,0 +1,12 @@
+{
+ "catalog": "NYC 2023, 128 parcels with 4 benefit coordinates",
+ "source": "../transfer/interviews.json",
+ "eligibility": "All 36 entropy replays, 18 paired seeds under linear and nonlinear truth. No selector comparisons.",
+ "arms": ["dominance_low","ceiling_low","dominance_high","ceiling_high"],
+ "order": "Cycle left once per entropy session, in source order.",
+ "budgets_ms": [25,50,100,200],
+ "measurement": "One serial trial per arm and session after synthetic preflight. One numerical thread. Finish the first pass using both rival policies. Record state after each finished pivot attempt. No finishing step.",
+ "catalog_cost": "Separately time resident matrix cache construction and full range pass once. Add that same observed setup to each search for cold-catalog accounting. Before the range pass finishes retain every row and witness none.",
+ "comparison": "Compare mean retained and witnessed counts and median finish time, stratified by traversal and method. Compare first-pass object sequences and masks with sibling cert23 where available.",
+ "sources": {"fixture.json":"0a6c68a032e19d96af75205321ab3b75f137284c261315277e25118f97ce5172","interviews.json":"1e8b69be524c66a98003472a2efd70828d24d3bfef537207674c88dd5eb95fb5"}
+}

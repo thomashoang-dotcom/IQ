@@ -1,0 +1,4 @@
+dataset,condition,sessions,mean_rows,changed_ids,covered,targets,misses
+NYC_2023,clean,108,50.648148148148145,0,108,504,0
+NYC_2023,abstain,108,50.4537037037037,0,108,504,0
+NYC_2023,flip,108,52.898148148148145,0,101,504,13

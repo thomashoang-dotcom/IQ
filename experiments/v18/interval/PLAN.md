@@ -1,0 +1,7 @@
+# How much can a wrong lower endpoint hide?
+
+Hold the development history s84031 fixed with all 14 answers truthful. Use all five archived profiles and the constructed square-root profile. Change only the assumed lower endpoint to k/16 for every k from 8 through 16. Require a checked feasible unit buyer independent of the evaluator. For each true target, test for a verified exclusion without error. Next intersect the answer supports of valid proofs, trying omissions only inside the remaining intersection. A failed check supplies no conclusion. Save all target and excluded IDs, proof coefficients, row LP counts and support sizes. Repeat on the 108 clean NYC 2023 selector sessions at lower endpoint 1. Seek an interval-consistent witness before counting losses. Report unresolved consistency separately. No additional interview questions or fitting. This is a sensitivity audit, never a deployed catalog scan.
+
+## Follow-up after the initial search
+
+Try comparison-only contradictions on every unresolved NYC 2023 case. Separately, for each of four lower endpoints 9, 10, 12 and 16 over 16, propose one ordinary exclusion per row for the same random sample of 256 NYC 2024 IDs (PCG64 seed 180317, without replacement, independent of scores). Compare accepted proofs with the number that remain valid after restoring [0.5,1.5]. Test both a sufficient endpoint margin and direct interval checking of the same multipliers. Check all constructed true targets separately. No collection of checked exclusions is called an exact possible set.

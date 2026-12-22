@@ -1,0 +1,17 @@
+{
+  "commands": [
+    "check.py",
+    "finish_check.py",
+    "paired_check.py",
+    "evaluate.py --output @metrics"
+  ],
+  "files": {
+    "nyc-check/metrics/cases.csv": "d6cb2f7e891d2ae0ec79bbf7ff4ed236607dc7cb87c522b6d9c3754779d52b88",
+    "nyc-check/metrics/paired.csv": "970e1d2886575c94f01285beb84ece3b20370e9d43881dcec8773ea3fc9a3e35",
+    "nyc-check/metrics/timing.csv": "3acf4f6859cb3746b1a3307d526309acde98bf99d6023d0613452c25ff6650ce"
+  },
+  "log": "nyc-check-f5759d638682.log",
+  "log_sha256": "58902f331a7a36371bb3495194413863d4ae23848fb2ea059343509bf32c5aec",
+  "stage_wall_seconds": 18.27103074000115,
+  "study": "v14/nyc"
+}

@@ -1,0 +1,611 @@
+group,index,mode,turns,retained,original_ids,reason,ns
+rows,0,ordinary,8,1,9,nonlinear,93964126
+rows,0,protected,8,5,0 2 3 4 9,one-omission,204806326
+rows,0,v19,8,1,9,nonlinear,115589113
+rows,1,ordinary,8,1,9,nonlinear,93779352
+rows,1,protected,8,5,0 2 3 4 9,one-omission,207122119
+rows,1,v19,8,1,9,nonlinear,89894640
+rows,2,ordinary,8,1,9,nonlinear,110703307
+rows,2,protected,8,5,0 2 3 4 9,one-omission,219175726
+rows,2,v19,8,1,9,nonlinear,94227064
+rows,3,ordinary,8,1,9,nonlinear,92250622
+rows,3,protected,8,5,0 2 3 4 9,one-omission,210386104
+rows,3,v19,8,1,9,nonlinear,89928289
+rows,4,ordinary,8,1,9,nonlinear,102418756
+rows,4,protected,8,5,0 2 3 4 9,one-omission,243911225
+rows,4,v19,8,1,9,nonlinear,109147026
+rows,5,ordinary,8,1,9,nonlinear,92774107
+rows,5,protected,8,5,0 2 3 4 9,one-omission,211444789
+rows,5,v19,8,1,9,nonlinear,95141826
+rows,6,ordinary,8,1,9,nonlinear,90135816
+rows,6,protected,8,5,0 2 3 4 9,one-omission,196315106
+rows,6,v19,8,1,9,nonlinear,100317325
+rows,7,ordinary,8,1,9,nonlinear,94980006
+rows,7,protected,8,5,0 2 3 4 9,one-omission,202409814
+rows,7,v19,8,1,9,nonlinear,120352964
+rows,8,ordinary,8,1,9,nonlinear,101724525
+rows,8,protected,8,5,0 2 3 4 9,one-omission,255733450
+rows,8,v19,8,1,9,nonlinear,128000983
+rows,9,ordinary,8,1,9,nonlinear,91660330
+rows,9,protected,8,5,0 2 3 4 9,one-omission,223665982
+rows,9,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,113752654
+rows,10,ordinary,8,1,9,nonlinear,128952410
+rows,10,protected,8,5,0 2 3 4 9,one-omission,269860671
+rows,10,v19,8,1,9,nonlinear,144360112
+rows,11,ordinary,8,1,9,nonlinear,109729768
+rows,11,protected,8,5,0 2 3 4 9,one-omission,202557743
+rows,11,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,111889270
+rows,12,ordinary,8,1,9,nonlinear,90701842
+rows,12,protected,8,5,0 2 3 4 9,one-omission,201109172
+rows,12,v19,8,1,9,nonlinear,98045015
+rows,13,ordinary,8,1,9,nonlinear,91049908
+rows,13,protected,8,5,0 2 3 4 9,one-omission,205412888
+rows,13,v19,8,1,9,nonlinear,102285608
+rows,14,ordinary,8,1,9,nonlinear,90054026
+rows,14,protected,8,5,0 2 3 4 9,one-omission,205524256
+rows,14,v19,8,1,9,nonlinear,124857340
+rows,15,ordinary,8,1,9,nonlinear,109611175
+rows,15,protected,8,5,0 2 3 4 9,one-omission,220335137
+rows,15,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,128704687
+rows,16,ordinary,8,1,9,nonlinear,93790417
+rows,16,protected,8,5,0 2 3 4 9,one-omission,209719798
+rows,16,v19,8,1,9,nonlinear,125733188
+rows,17,ordinary,8,1,9,nonlinear,92236641
+rows,17,protected,8,5,0 2 3 4 9,one-omission,208669743
+rows,17,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116026854
+rows,18,ordinary,8,1,9,nonlinear,97763730
+rows,18,protected,8,5,0 2 3 4 9,one-omission,201520331
+rows,18,v19,8,1,9,nonlinear,111132518
+rows,19,ordinary,8,1,9,nonlinear,92498387
+rows,19,protected,8,5,0 2 3 4 9,one-omission,208509899
+rows,19,v19,8,1,9,nonlinear,103901895
+rows,20,ordinary,8,1,9,nonlinear,91090837
+rows,20,protected,8,5,0 2 3 4 9,one-omission,207070792
+rows,20,v19,8,1,9,nonlinear,129922958
+rows,21,ordinary,8,1,9,nonlinear,108485666
+rows,21,protected,8,5,0 2 3 4 9,one-omission,244003025
+rows,21,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,122241838
+rows,22,ordinary,8,1,9,nonlinear,98486361
+rows,22,protected,8,5,0 2 3 4 9,one-omission,211096392
+rows,22,v19,8,1,9,nonlinear,134975588
+rows,23,ordinary,8,1,9,nonlinear,96538627
+rows,23,protected,8,5,0 2 3 4 9,one-omission,209344415
+rows,23,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,128208427
+rows,24,ordinary,8,1,9,nonlinear,135602220
+rows,24,protected,8,5,0 2 3 4 9,one-omission,297083236
+rows,24,v19,8,1,9,nonlinear,137384992
+rows,25,ordinary,8,1,9,nonlinear,122046277
+rows,25,protected,8,5,0 2 3 4 9,one-omission,203750041
+rows,25,v19,8,1,9,nonlinear,91942100
+rows,26,ordinary,8,1,9,nonlinear,116970984
+rows,26,protected,8,5,0 2 3 4 9,one-omission,201960370
+rows,26,v19,8,1,9,nonlinear,91446260
+rows,27,ordinary,8,1,9,nonlinear,92834993
+rows,27,protected,8,5,0 2 3 4 9,one-omission,206701321
+rows,27,v19,8,1,9,nonlinear,92481914
+rows,28,ordinary,8,1,9,nonlinear,94697020
+rows,28,protected,8,5,0 2 3 4 9,one-omission,207127228
+rows,28,v19,8,1,9,nonlinear,92829747
+rows,29,ordinary,8,1,9,nonlinear,100744904
+rows,29,protected,8,5,0 2 3 4 9,one-omission,242129443
+rows,29,v19,8,1,9,nonlinear,94631936
+rows,30,ordinary,8,1,9,nonlinear,91156835
+rows,30,protected,8,5,0 2 3 4 9,one-omission,211744679
+rows,30,v19,8,1,9,nonlinear,106531911
+rows,31,ordinary,8,1,9,nonlinear,93409415
+rows,31,protected,8,5,0 2 3 4 9,one-omission,212087482
+rows,31,v19,8,1,9,nonlinear,109392718
+rows,32,ordinary,8,1,9,nonlinear,95941063
+rows,32,protected,8,5,0 2 3 4 9,one-omission,219640257
+rows,32,v19,8,1,9,nonlinear,139355401
+rows,33,ordinary,8,1,9,nonlinear,94920657
+rows,33,protected,8,5,0 2 3 4 9,one-omission,213484453
+rows,33,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,120572823
+rows,34,ordinary,8,1,9,nonlinear,95671787
+rows,34,protected,8,5,0 2 3 4 9,one-omission,213026797
+rows,34,v19,8,1,9,nonlinear,130540980
+rows,35,ordinary,8,1,9,nonlinear,89995251
+rows,35,protected,8,5,0 2 3 4 9,one-omission,191095808
+rows,35,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,144581757
+rows,36,ordinary,8,1,9,nonlinear,96484077
+rows,36,protected,8,5,0 2 3 4 9,one-omission,220342775
+rows,36,v19,8,1,9,nonlinear,105661104
+rows,37,ordinary,8,1,9,nonlinear,97944935
+rows,37,protected,8,5,0 2 3 4 9,one-omission,219494762
+rows,37,v19,8,1,9,nonlinear,118621851
+rows,38,ordinary,8,1,9,nonlinear,139934317
+rows,38,protected,8,5,0 2 3 4 9,one-omission,233637005
+rows,38,v19,8,1,9,nonlinear,128630847
+rows,39,ordinary,8,1,9,nonlinear,109276826
+rows,39,protected,8,5,0 2 3 4 9,one-omission,213465695
+rows,39,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115886370
+rows,40,ordinary,8,1,9,nonlinear,95002718
+rows,40,protected,8,5,0 2 3 4 9,one-omission,214196225
+rows,40,v19,8,1,9,nonlinear,125736272
+rows,41,ordinary,8,1,9,nonlinear,97740042
+rows,41,protected,8,5,0 2 3 4 9,one-omission,210961916
+rows,41,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,117010491
+rows,42,ordinary,8,1,9,nonlinear,94910332
+rows,42,protected,8,5,0 2 3 4 9,one-omission,212934701
+rows,42,v19,8,1,9,nonlinear,106385454
+rows,43,ordinary,8,1,9,nonlinear,99526251
+rows,43,protected,8,5,0 2 3 4 9,one-omission,212064515
+rows,43,v19,8,1,9,nonlinear,107137616
+rows,44,ordinary,8,1,9,nonlinear,88479202
+rows,44,protected,8,5,0 2 3 4 9,one-omission,215394144
+rows,44,v19,8,1,9,nonlinear,137658905
+rows,45,ordinary,8,1,9,nonlinear,96732775
+rows,45,protected,8,5,0 2 3 4 9,one-omission,221720941
+rows,45,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,122379202
+rows,46,ordinary,8,1,9,nonlinear,98386257
+rows,46,protected,8,5,0 2 3 4 9,one-omission,220301864
+rows,46,v19,8,1,9,nonlinear,133557236
+rows,47,ordinary,8,1,9,nonlinear,107306776
+rows,47,protected,8,5,0 2 3 4 9,one-omission,224332388
+rows,47,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,110828138
+rows,48,ordinary,8,1,9,nonlinear,98741622
+rows,48,protected,8,5,0 2 3 4 9,one-omission,221713881
+rows,48,v19,8,1,9,nonlinear,121942497
+rows,49,ordinary,8,1,9,nonlinear,100222009
+rows,49,protected,8,5,0 2 3 4 9,one-omission,225624848
+rows,49,v19,8,1,9,nonlinear,121537298
+rows,50,ordinary,8,1,9,nonlinear,94796004
+rows,50,protected,8,5,0 2 3 4 9,one-omission,220264379
+rows,50,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,119172255
+rows,51,ordinary,8,1,9,nonlinear,96741176
+rows,51,protected,8,5,0 2 3 4 9,one-omission,214058371
+rows,51,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,145769917
+rows,52,ordinary,8,1,9,nonlinear,94375262
+rows,52,protected,8,5,0 2 3 4 9,one-omission,250129609
+rows,52,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,120344447
+rows,53,ordinary,8,1,9,nonlinear,100954241
+rows,53,protected,8,5,0 2 3 4 9,one-omission,241615802
+rows,53,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115023045
+rows,54,ordinary,8,1,9,nonlinear,93319782
+rows,54,protected,8,5,0 2 3 4 9,one-omission,213757697
+rows,54,v19,8,1,9,nonlinear,116394221
+rows,55,ordinary,8,1,9,nonlinear,95393987
+rows,55,protected,8,5,0 2 3 4 9,one-omission,214689433
+rows,55,v19,8,1,9,nonlinear,117487636
+rows,56,ordinary,8,1,9,nonlinear,98113253
+rows,56,protected,8,5,0 2 3 4 9,one-omission,210490320
+rows,56,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118764923
+rows,57,ordinary,8,1,9,nonlinear,90999694
+rows,57,protected,8,5,0 2 3 4 9,one-omission,194304688
+rows,57,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,102964210
+rows,58,ordinary,8,1,9,nonlinear,92206857
+rows,58,protected,8,5,0 2 3 4 9,one-omission,313717408
+rows,58,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115231262
+rows,59,ordinary,8,1,9,nonlinear,92553020
+rows,59,protected,8,5,0 2 3 4 9,one-omission,191218750
+rows,59,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,120800431
+rows,60,ordinary,8,1,9,nonlinear,91066564
+rows,60,protected,8,5,0 2 3 4 9,one-omission,204994800
+rows,60,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,113590779
+rows,61,ordinary,8,1,9,nonlinear,93150432
+rows,61,protected,8,5,0 2 3 4 9,one-omission,210254742
+rows,61,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115677051
+rows,62,ordinary,8,1,9,nonlinear,93491906
+rows,62,protected,8,5,0 2 3 4 9,one-omission,210016780
+rows,62,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,119356947
+rows,63,ordinary,8,1,9,nonlinear,94031734
+rows,63,protected,8,5,0 2 3 4 9,one-omission,204478869
+rows,63,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,117371564
+rows,64,ordinary,8,1,9,nonlinear,95087614
+rows,64,protected,8,5,0 2 3 4 9,one-omission,207915425
+rows,64,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115646506
+rows,65,ordinary,8,1,9,nonlinear,98883742
+rows,65,protected,8,5,0 2 3 4 9,one-omission,222633860
+rows,65,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,123295756
+rows,66,ordinary,8,1,9,nonlinear,93245353
+rows,66,protected,8,5,0 2 3 4 9,one-omission,204980260
+rows,66,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,139231328
+rows,67,ordinary,8,1,9,nonlinear,116807631
+rows,67,protected,8,5,0 2 3 4 9,one-omission,208648148
+rows,67,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115748026
+rows,68,ordinary,8,1,9,nonlinear,121150286
+rows,68,protected,8,5,0 2 3 4 9,one-omission,211804482
+rows,68,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,119484233
+rows,69,ordinary,8,1,9,nonlinear,93756477
+rows,69,protected,8,5,0 2 3 4 9,one-omission,206887458
+rows,69,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118929482
+rows,70,ordinary,8,1,9,nonlinear,93515395
+rows,70,protected,8,5,0 2 3 4 9,one-omission,211667058
+rows,70,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,117009416
+rows,71,ordinary,8,1,9,nonlinear,96576536
+rows,71,protected,8,5,0 2 3 4 9,one-omission,220306409
+rows,71,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,124372351
+rows,72,ordinary,8,1,9,nonlinear,93614522
+rows,72,protected,8,5,0 2 3 4 9,one-omission,208912409
+rows,72,v19,8,1,9,nonlinear,101032828
+rows,73,ordinary,8,1,9,nonlinear,89478147
+rows,73,protected,8,5,0 2 3 4 9,one-omission,228297392
+rows,73,v19,8,1,9,nonlinear,128899308
+rows,74,ordinary,8,1,9,nonlinear,99486875
+rows,74,protected,8,5,0 2 3 4 9,one-omission,221235490
+rows,74,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,122438796
+rows,75,ordinary,8,1,9,nonlinear,92459515
+rows,75,protected,8,5,0 2 3 4 9,one-omission,202710879
+rows,75,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,111981680
+rows,76,ordinary,8,1,9,nonlinear,100933161
+rows,76,protected,8,5,0 2 3 4 9,one-omission,226325659
+rows,76,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116483049
+rows,77,ordinary,8,1,9,nonlinear,97369758
+rows,77,protected,8,5,0 2 3 4 9,one-omission,217618128
+rows,77,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,119708362
+rows,78,ordinary,8,1,9,nonlinear,93670674
+rows,78,protected,8,5,0 2 3 4 9,one-omission,200229784
+rows,78,v19,8,1,9,nonlinear,111577532
+rows,79,ordinary,8,1,9,nonlinear,94002504
+rows,79,protected,8,5,0 2 3 4 9,one-omission,210805005
+rows,79,v19,8,1,9,nonlinear,118077333
+rows,80,ordinary,8,1,9,nonlinear,96805104
+rows,80,protected,8,5,0 2 3 4 9,one-omission,211214810
+rows,80,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,123022718
+rows,81,ordinary,8,1,9,nonlinear,91153066
+rows,81,protected,8,5,0 2 3 4 9,one-omission,206855381
+rows,81,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118484244
+rows,82,ordinary,8,1,9,nonlinear,99118941
+rows,82,protected,8,5,0 2 3 4 9,one-omission,206606303
+rows,82,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116409820
+rows,83,ordinary,8,1,9,nonlinear,103237094
+rows,83,protected,8,5,0 2 3 4 9,one-omission,218006592
+rows,83,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,124725463
+rows,84,ordinary,8,1,9,nonlinear,92263926
+rows,84,protected,8,5,0 2 3 4 9,one-omission,201521173
+rows,84,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116726418
+rows,85,ordinary,8,1,9,nonlinear,96070399
+rows,85,protected,8,5,0 2 3 4 9,one-omission,213987546
+rows,85,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,124286464
+rows,86,ordinary,8,1,9,nonlinear,92987004
+rows,86,protected,8,5,0 2 3 4 9,one-omission,206522649
+rows,86,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,126608254
+rows,87,ordinary,8,1,9,nonlinear,98041740
+rows,87,protected,8,5,0 2 3 4 9,one-omission,222784529
+rows,87,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,125101669
+rows,88,ordinary,8,1,9,nonlinear,99979463
+rows,88,protected,8,5,0 2 3 4 9,one-omission,229606936
+rows,88,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,129546174
+rows,89,ordinary,8,1,9,nonlinear,97783659
+rows,89,protected,8,5,0 2 3 4 9,one-omission,213332087
+rows,89,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115599244
+rows,90,ordinary,8,1,9,nonlinear,101515101
+rows,90,protected,8,5,0 2 3 4 9,one-omission,228696902
+rows,90,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,130570977
+rows,91,ordinary,8,1,9,nonlinear,105414871
+rows,91,protected,8,5,0 2 3 4 9,one-omission,228556895
+rows,91,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118524223
+rows,92,ordinary,8,1,9,nonlinear,92697968
+rows,92,protected,8,5,0 2 3 4 9,one-omission,211406463
+rows,92,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,120612538
+rows,93,ordinary,8,1,9,nonlinear,103440254
+rows,93,protected,8,5,0 2 3 4 9,one-omission,240093665
+rows,93,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,126987264
+rows,94,ordinary,8,1,9,nonlinear,124457037
+rows,94,protected,8,5,0 2 3 4 9,one-omission,201534773
+rows,94,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,119102958
+rows,95,ordinary,8,1,9,nonlinear,97869647
+rows,95,protected,8,5,0 2 3 4 9,one-omission,205772291
+rows,95,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,113007434
+rows,96,ordinary,8,1,9,nonlinear,97670212
+rows,96,protected,8,5,0 2 3 4 9,one-omission,212535221
+rows,96,v19,8,1,9,nonlinear,128506327
+rows,97,ordinary,8,1,9,nonlinear,119538672
+rows,97,protected,8,5,0 2 3 4 9,one-omission,216581206
+rows,97,v19,8,1,9,nonlinear,109458954
+rows,98,ordinary,8,1,9,nonlinear,104018027
+rows,98,protected,8,5,0 2 3 4 9,one-omission,210118341
+rows,98,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116836141
+rows,99,ordinary,8,1,9,nonlinear,96238727
+rows,99,protected,8,5,0 2 3 4 9,one-omission,214644986
+rows,99,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,124007443
+rows,100,ordinary,8,1,9,nonlinear,89694661
+rows,100,protected,8,5,0 2 3 4 9,one-omission,200130829
+rows,100,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,112150068
+rows,101,ordinary,8,1,9,nonlinear,93321659
+rows,101,protected,8,5,0 2 3 4 9,one-omission,164901394
+rows,101,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,94637703
+rows,102,ordinary,8,1,9,nonlinear,101630520
+rows,102,protected,8,5,0 2 3 4 9,one-omission,218617104
+rows,102,v19,8,1,9,nonlinear,120589124
+rows,103,ordinary,8,1,9,nonlinear,91946557
+rows,103,protected,8,5,0 2 3 4 9,one-omission,205586406
+rows,103,v19,8,1,9,nonlinear,113224626
+rows,104,ordinary,8,1,9,nonlinear,91217221
+rows,104,protected,8,5,0 2 3 4 9,one-omission,222288597
+rows,104,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115816694
+rows,105,ordinary,8,1,9,nonlinear,98036242
+rows,105,protected,8,5,0 2 3 4 9,one-omission,213038855
+rows,105,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118220975
+rows,106,ordinary,8,1,9,nonlinear,95011625
+rows,106,protected,8,5,0 2 3 4 9,one-omission,212021902
+rows,106,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,126306047
+rows,107,ordinary,8,1,9,nonlinear,90097687
+rows,107,protected,8,5,0 2 3 4 9,one-omission,198883907
+rows,107,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115977973
+rows,108,ordinary,8,1,9,nonlinear,95532354
+rows,108,protected,8,5,0 2 3 4 9,one-omission,211634119
+rows,108,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118807091
+rows,109,ordinary,8,1,9,nonlinear,99334690
+rows,109,protected,8,5,0 2 3 4 9,one-omission,217501145
+rows,109,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,110102595
+rows,110,ordinary,8,1,9,nonlinear,96516437
+rows,110,protected,8,5,0 2 3 4 9,one-omission,198067882
+rows,110,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,111352210
+rows,111,ordinary,8,1,9,nonlinear,95864304
+rows,111,protected,8,5,0 2 3 4 9,one-omission,208395572
+rows,111,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116648432
+rows,112,ordinary,8,1,9,nonlinear,93727948
+rows,112,protected,8,5,0 2 3 4 9,one-omission,206259420
+rows,112,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116768470
+rows,113,ordinary,8,1,9,nonlinear,94774374
+rows,113,protected,8,5,0 2 3 4 9,one-omission,188486420
+rows,113,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,161356473
+rows,114,ordinary,8,1,9,nonlinear,92990379
+rows,114,protected,8,5,0 2 3 4 9,one-omission,209457169
+rows,114,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118269788
+rows,115,ordinary,8,1,9,nonlinear,89242538
+rows,115,protected,8,5,0 2 3 4 9,one-omission,231817602
+rows,115,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,146415340
+rows,116,ordinary,8,1,9,nonlinear,96259298
+rows,116,protected,8,5,0 2 3 4 9,one-omission,203268433
+rows,116,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115930722
+rows,117,ordinary,8,1,9,nonlinear,90666176
+rows,117,protected,8,5,0 2 3 4 9,one-omission,204166520
+rows,117,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,115623329
+rows,118,ordinary,8,1,9,nonlinear,90937247
+rows,118,protected,8,5,0 2 3 4 9,one-omission,201154130
+rows,118,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,118146766
+rows,119,ordinary,8,1,9,nonlinear,76758344
+rows,119,protected,8,5,0 2 3 4 9,one-omission,213848000
+rows,119,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,182433379
+columns,1,ordinary,8,1,9,nonlinear,91718290
+columns,1,protected,8,5,0 2 3 4 9,one-omission,216148458
+columns,2,ordinary,8,1,9,nonlinear,103357201
+columns,2,protected,8,5,0 2 3 4 9,one-omission,204614632
+columns,3,ordinary,8,1,9,nonlinear,91406550
+columns,3,protected,8,5,0 2 3 4 9,one-omission,207050950
+columns,4,ordinary,8,1,9,nonlinear,83255010
+columns,4,protected,8,5,0 2 3 4 9,one-omission,282189802
+columns,5,ordinary,8,1,9,nonlinear,92987245
+columns,5,protected,8,5,0 2 3 4 9,one-omission,399358172
+columns,6,ordinary,8,1,9,nonlinear,109551130
+columns,6,protected,8,5,0 2 3 4 9,one-omission,451673971
+columns,7,ordinary,8,1,9,nonlinear,155737969
+columns,7,protected,8,5,0 2 3 4 9,one-omission,381022130
+columns,8,ordinary,8,1,9,nonlinear,229294673
+columns,8,protected,8,5,0 2 3 4 9,one-omission,228563493
+columns,9,ordinary,8,1,9,nonlinear,104617840
+columns,9,protected,8,5,0 2 3 4 9,one-omission,228048513
+columns,10,ordinary,8,1,9,nonlinear,216165393
+columns,10,protected,8,5,0 2 3 4 9,one-omission,414235938
+columns,11,ordinary,8,1,9,nonlinear,103269689
+columns,11,protected,8,5,0 2 3 4 9,one-omission,233728953
+columns,12,ordinary,8,1,9,nonlinear,102514785
+columns,12,protected,8,5,0 2 3 4 9,one-omission,234333226
+columns,13,ordinary,8,1,9,nonlinear,110405401
+columns,13,protected,8,5,0 2 3 4 9,one-omission,229925125
+columns,14,ordinary,8,1,9,nonlinear,111163801
+columns,14,protected,8,5,0 2 3 4 9,one-omission,230041416
+columns,15,ordinary,8,1,9,nonlinear,148283564
+columns,15,protected,8,5,0 2 3 4 9,one-omission,270413194
+columns,16,ordinary,8,1,9,nonlinear,125861843
+columns,16,protected,8,5,0 2 3 4 9,one-omission,212143788
+columns,17,ordinary,8,1,9,nonlinear,121338941
+columns,17,protected,8,5,0 2 3 4 9,one-omission,211724850
+columns,18,ordinary,8,1,9,nonlinear,179807350
+columns,18,protected,8,5,0 2 3 4 9,one-omission,361375262
+columns,19,ordinary,8,1,9,nonlinear,101418325
+columns,19,protected,8,5,0 2 3 4 9,one-omission,225001211
+columns,20,ordinary,8,1,9,nonlinear,101359799
+columns,20,protected,8,5,0 2 3 4 9,one-omission,225278169
+columns,21,ordinary,8,1,9,nonlinear,114588630
+columns,21,protected,8,5,0 2 3 4 9,one-omission,297126223
+columns,22,ordinary,8,1,9,nonlinear,93048421
+columns,22,protected,8,5,0 2 3 4 9,one-omission,204081379
+columns,23,ordinary,8,1,9,nonlinear,92723011
+columns,23,protected,8,5,0 2 3 4 9,one-omission,205537780
+columns,24,ordinary,8,1,9,nonlinear,93091835
+columns,24,protected,8,5,0 2 3 4 9,one-omission,221272302
+columns,25,ordinary,8,1,9,nonlinear,94139442
+columns,25,protected,8,5,0 2 3 4 9,one-omission,220624044
+columns,26,ordinary,8,1,9,nonlinear,144651203
+columns,26,protected,8,5,0 2 3 4 9,one-omission,251300545
+columns,27,ordinary,8,1,9,nonlinear,93867481
+columns,27,protected,8,5,0 2 3 4 9,one-omission,201527416
+columns,28,ordinary,8,1,9,nonlinear,94368481
+columns,28,protected,8,5,0 2 3 4 9,one-omission,202072731
+columns,29,ordinary,8,1,9,nonlinear,110104186
+columns,29,protected,8,5,0 2 3 4 9,one-omission,238224064
+columns,30,ordinary,8,1,9,nonlinear,91100544
+columns,30,protected,8,5,0 2 3 4 9,one-omission,201663707
+columns,31,ordinary,8,1,9,nonlinear,92343329
+columns,31,protected,8,5,0 2 3 4 9,one-omission,202633439
+columns,32,ordinary,8,1,9,nonlinear,96781505
+columns,32,protected,8,5,0 2 3 4 9,one-omission,324286195
+columns,33,ordinary,8,1,9,nonlinear,95743222
+columns,33,protected,8,5,0 2 3 4 9,one-omission,207505877
+columns,34,ordinary,8,1,9,nonlinear,95306196
+columns,34,protected,8,5,0 2 3 4 9,one-omission,205738076
+columns,35,ordinary,8,1,9,nonlinear,93827181
+columns,35,protected,8,5,0 2 3 4 9,one-omission,207588689
+columns,36,ordinary,8,1,9,nonlinear,93532516
+columns,36,protected,8,5,0 2 3 4 9,one-omission,207656019
+columns,37,ordinary,8,1,9,nonlinear,142301637
+columns,37,protected,8,5,0 2 3 4 9,one-omission,269619916
+columns,38,ordinary,8,1,9,nonlinear,93061160
+columns,38,protected,8,5,0 2 3 4 9,one-omission,207226915
+columns,39,ordinary,8,1,9,nonlinear,93882162
+columns,39,protected,8,5,0 2 3 4 9,one-omission,208448680
+columns,40,ordinary,8,1,9,nonlinear,99311011
+columns,40,protected,8,5,0 2 3 4 9,one-omission,240955704
+columns,41,ordinary,8,1,9,nonlinear,92496515
+columns,41,protected,8,5,0 2 3 4 9,one-omission,205015729
+columns,42,ordinary,8,1,9,nonlinear,92009987
+columns,42,protected,8,5,0 2 3 4 9,one-omission,205563698
+columns,43,ordinary,8,1,9,nonlinear,106165237
+columns,43,protected,8,5,0 2 3 4 9,one-omission,273577607
+columns,44,ordinary,8,1,9,nonlinear,96164414
+columns,44,protected,8,5,0 2 3 4 9,one-omission,216121063
+columns,45,ordinary,8,1,9,nonlinear,108346459
+columns,45,protected,8,5,0 2 3 4 9,one-omission,205944410
+columns,46,ordinary,8,1,9,nonlinear,113126796
+columns,46,protected,8,5,0 2 3 4 9,one-omission,223428462
+columns,47,ordinary,8,1,9,nonlinear,90476281
+columns,47,protected,8,5,0 2 3 4 9,one-omission,201090230
+columns,48,ordinary,8,1,9,nonlinear,91442859
+columns,48,protected,8,5,0 2 3 4 9,one-omission,199846653
+columns,49,ordinary,8,1,9,nonlinear,91205749
+columns,49,protected,8,5,0 2 3 4 9,one-omission,206808837
+columns,50,ordinary,8,1,9,nonlinear,90689015
+columns,50,protected,8,5,0 2 3 4 9,one-omission,207852880
+columns,51,ordinary,8,1,9,nonlinear,122692907
+columns,51,protected,8,5,0 2 3 4 9,one-omission,212952793
+columns,52,ordinary,8,1,9,nonlinear,92891889
+columns,52,protected,8,5,0 2 3 4 9,one-omission,213293626
+columns,53,ordinary,8,1,9,nonlinear,92782739
+columns,53,protected,8,5,0 2 3 4 9,one-omission,213862857
+columns,54,ordinary,8,1,9,nonlinear,95238195
+columns,54,protected,8,5,0 2 3 4 9,one-omission,217986349
+columns,55,ordinary,8,1,9,nonlinear,93508761
+columns,55,protected,8,5,0 2 3 4 9,one-omission,208138932
+columns,56,ordinary,8,1,9,nonlinear,93011306
+columns,56,protected,8,5,0 2 3 4 9,one-omission,207996301
+columns,57,ordinary,8,1,9,nonlinear,95317402
+columns,57,protected,8,5,0 2 3 4 9,one-omission,213697333
+columns,58,ordinary,8,1,9,nonlinear,93453630
+columns,58,protected,8,5,0 2 3 4 9,one-omission,210803388
+columns,59,ordinary,8,1,9,nonlinear,94325888
+columns,59,protected,8,5,0 2 3 4 9,one-omission,210191924
+columns,60,ordinary,8,1,9,nonlinear,97441400
+columns,60,protected,8,5,0 2 3 4 9,one-omission,216511399
+columns,61,ordinary,8,1,9,nonlinear,92929936
+columns,61,protected,8,5,0 2 3 4 9,one-omission,204994597
+columns,62,ordinary,8,1,9,nonlinear,93297078
+columns,62,protected,8,5,0 2 3 4 9,one-omission,206292975
+columns,63,ordinary,8,1,9,nonlinear,97213203
+columns,63,protected,8,5,0 2 3 4 9,one-omission,220574381
+columns,64,ordinary,8,1,9,nonlinear,92978507
+columns,64,protected,8,5,0 2 3 4 9,one-omission,208701734
+columns,65,ordinary,8,1,9,nonlinear,92265014
+columns,65,protected,8,5,0 2 3 4 9,one-omission,208870973
+columns,66,ordinary,8,1,9,nonlinear,99250553
+columns,66,protected,8,5,0 2 3 4 9,one-omission,212770354
+columns,67,ordinary,8,1,9,nonlinear,90137100
+columns,67,protected,8,5,0 2 3 4 9,one-omission,206121251
+columns,68,ordinary,8,1,9,nonlinear,89510875
+columns,68,protected,8,5,0 2 3 4 9,one-omission,206724814
+columns,69,ordinary,8,1,9,nonlinear,96807254
+columns,69,protected,8,5,0 2 3 4 9,one-omission,218702136
+columns,70,ordinary,8,1,9,nonlinear,93255387
+columns,70,protected,8,5,0 2 3 4 9,one-omission,213786775
+columns,71,ordinary,8,1,9,nonlinear,92907983
+columns,71,protected,8,5,0 2 3 4 9,one-omission,214680255
+columns,72,ordinary,8,1,9,nonlinear,99509496
+columns,72,protected,8,5,0 2 3 4 9,one-omission,233808451
+columns,73,ordinary,8,1,9,nonlinear,94605140
+columns,73,protected,8,5,0 2 3 4 9,one-omission,209133171
+columns,74,ordinary,8,1,9,nonlinear,94077340
+columns,74,protected,8,5,0 2 3 4 9,one-omission,224579188
+columns,75,ordinary,8,1,9,nonlinear,99458850
+columns,75,protected,8,5,0 2 3 4 9,one-omission,220196033
+columns,76,ordinary,8,1,9,nonlinear,93987598
+columns,76,protected,8,5,0 2 3 4 9,one-omission,209052963
+columns,77,ordinary,8,1,9,nonlinear,93837086
+columns,77,protected,8,5,0 2 3 4 9,one-omission,209339045
+columns,78,ordinary,8,1,9,nonlinear,98347219
+columns,78,protected,8,5,0 2 3 4 9,one-omission,218541155
+columns,79,ordinary,8,1,9,nonlinear,93313597
+columns,79,protected,8,5,0 2 3 4 9,one-omission,209065513
+columns,80,ordinary,8,1,9,nonlinear,92936774
+columns,80,protected,8,5,0 2 3 4 9,one-omission,209654924
+columns,81,ordinary,8,1,9,nonlinear,97455101
+columns,81,protected,8,5,0 2 3 4 9,one-omission,216776124
+columns,82,ordinary,8,1,9,nonlinear,92086309
+columns,82,protected,8,5,0 2 3 4 9,one-omission,204671962
+columns,83,ordinary,8,1,9,nonlinear,92843487
+columns,83,protected,8,5,0 2 3 4 9,one-omission,206416710
+columns,84,ordinary,8,1,9,nonlinear,97662347
+columns,84,protected,8,5,0 2 3 4 9,one-omission,235681904
+columns,85,ordinary,8,1,9,nonlinear,92122734
+columns,85,protected,8,5,0 2 3 4 9,one-omission,224361200
+columns,86,ordinary,8,1,9,nonlinear,112410154
+columns,86,protected,8,5,0 2 3 4 9,one-omission,208205403
+columns,87,ordinary,8,1,9,nonlinear,100902153
+columns,87,protected,8,5,0 2 3 4 9,one-omission,217795050
+columns,88,ordinary,8,1,9,nonlinear,93994909
+columns,88,protected,8,5,0 2 3 4 9,one-omission,205497142
+columns,89,ordinary,8,1,9,nonlinear,93981630
+columns,89,protected,8,5,0 2 3 4 9,one-omission,206910850
+columns,90,ordinary,8,1,9,nonlinear,99137495
+columns,90,protected,8,5,0 2 3 4 9,one-omission,215180488
+columns,91,ordinary,8,1,9,nonlinear,91855228
+columns,91,protected,8,5,0 2 3 4 9,one-omission,205020938
+columns,92,ordinary,8,1,9,nonlinear,92898800
+columns,92,protected,8,5,0 2 3 4 9,one-omission,206004812
+columns,93,ordinary,8,1,9,nonlinear,98363042
+columns,93,protected,8,5,0 2 3 4 9,one-omission,214592858
+columns,94,ordinary,8,1,9,nonlinear,93216519
+columns,94,protected,8,5,0 2 3 4 9,one-omission,205063000
+columns,95,ordinary,8,1,9,nonlinear,93254516
+columns,95,protected,8,5,0 2 3 4 9,one-omission,204964835
+columns,96,ordinary,8,1,9,nonlinear,98275393
+columns,96,protected,8,5,0 2 3 4 9,one-omission,218973169
+columns,97,ordinary,8,1,9,nonlinear,92765232
+columns,97,protected,8,5,0 2 3 4 9,one-omission,207496856
+columns,98,ordinary,8,1,9,nonlinear,93827923
+columns,98,protected,8,5,0 2 3 4 9,one-omission,208430986
+columns,99,ordinary,8,1,9,nonlinear,92525859
+columns,99,protected,8,5,0 2 3 4 9,one-omission,208021341
+columns,100,ordinary,8,1,9,nonlinear,97845618
+columns,100,protected,8,5,0 2 3 4 9,one-omission,229144265
+columns,101,ordinary,8,1,9,nonlinear,91968386
+columns,101,protected,8,5,0 2 3 4 9,one-omission,210018170
+columns,102,ordinary,8,1,9,nonlinear,93415673
+columns,102,protected,8,5,0 2 3 4 9,one-omission,208892347
+columns,103,ordinary,8,1,9,nonlinear,99783311
+columns,103,protected,8,5,0 2 3 4 9,one-omission,234177141
+columns,104,ordinary,8,1,9,nonlinear,92996113
+columns,104,protected,8,5,0 2 3 4 9,one-omission,213770975
+columns,105,ordinary,8,1,9,nonlinear,95770432
+columns,105,protected,8,5,0 2 3 4 9,one-omission,209168766
+columns,106,ordinary,8,1,9,nonlinear,94705799
+columns,106,protected,8,5,0 2 3 4 9,one-omission,209153243
+columns,107,ordinary,8,1,9,nonlinear,102584138
+columns,107,protected,8,5,0 2 3 4 9,one-omission,223381612
+columns,108,ordinary,8,1,9,nonlinear,92915515
+columns,108,protected,8,5,0 2 3 4 9,one-omission,209625821
+columns,109,ordinary,8,1,9,nonlinear,93189769
+columns,109,protected,8,5,0 2 3 4 9,one-omission,209595936
+columns,110,ordinary,8,1,9,nonlinear,100535471
+columns,110,protected,8,5,0 2 3 4 9,one-omission,219593777
+columns,111,ordinary,8,1,9,nonlinear,93004987
+columns,111,protected,8,5,0 2 3 4 9,one-omission,206918401
+columns,112,ordinary,8,1,9,nonlinear,93396576
+columns,112,protected,8,5,0 2 3 4 9,one-omission,207783639
+columns,113,ordinary,8,1,9,nonlinear,97674736
+columns,113,protected,8,5,0 2 3 4 9,one-omission,218379904
+columns,114,ordinary,8,1,9,nonlinear,92971006
+columns,114,protected,8,5,0 2 3 4 9,one-omission,209059374
+columns,115,ordinary,8,1,9,nonlinear,93135619
+columns,115,protected,8,5,0 2 3 4 9,one-omission,208696628
+columns,116,ordinary,8,1,9,nonlinear,98588134
+columns,116,protected,8,5,0 2 3 4 9,one-omission,218008815
+columns,117,ordinary,8,1,9,nonlinear,93008042
+columns,117,protected,8,5,0 2 3 4 9,one-omission,205580134
+columns,118,ordinary,8,1,9,nonlinear,93481941
+columns,118,protected,8,5,0 2 3 4 9,one-omission,208494230
+columns,119,ordinary,8,1,9,nonlinear,97705030
+columns,119,protected,8,5,0 2 3 4 9,one-omission,217473253
+added,0,ordinary,8,1,9,nonlinear,93841442
+added,0,protected,8,5,0 2 3 4 9,one-omission,205118502
+added,0,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,117247801
+added,1,ordinary,8,1,9,nonlinear,93899398
+added,1,protected,8,5,0 2 3 4 9,one-omission,205053186
+added,1,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,116325739
+added,2,ordinary,8,1,9,nonlinear,96941011
+added,2,protected,8,5,0 2 3 4 9,one-omission,213054846
+added,2,v19,8,1,9,nonlinear,97732360
+added,3,ordinary,8,1,9,nonlinear,82796115
+added,3,protected,8,5,0 2 3 4 9,one-omission,184340863
+added,3,v19,8,6,0 1 2 3 4 9,feasibility-unresolved,125364572

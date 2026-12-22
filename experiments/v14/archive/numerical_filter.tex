@@ -1,0 +1,49 @@
+\subsection{How IQ filters rows during a query}
+\label{sec:offline}
+During a query IQ checks one rival at a time and retains every unresolved row. Its \emph{initial range filter}
+$C_R=\{x:c\max_j x_j^\ell\geq\max_q\min_j q_j^h\}$
+compares an upper bound on $cU_\theta(x)$ with a lower bound on the best score, allowing for rounding. The measured filter skips the catalog test, exact range LP, rival mixtures and box search. It uses numerical bounds to decide when to remove a row.
+
+\paragraph{Which rows receive detailed checks?}
+In the serial study, the four highest-scoring items under the fitted model serve as reference items. IQ checks rows outside the union of the fitted target sets first, then rows inside, in increasing score order within each group. This union only sets priority. IQ checks at most $L=64$ candidates in detail, solving up to four weight LPs each. For the first eight, IQ also tries Eq.~\eqref{eq:coupled-cert} with the LP multipliers. At $d\leq64$ a nine-point grid LP can suggest other multipliers. IQ must verify them over the full power range.
+
+\begin{figure}[b]
+\centering
+\begin{minipage}{\columnwidth}
+\hrule\smallskip
+\textbf{Algorithm 1. Filtering in the serial study}\\
+\small
+\textbf{Input} catalog, trusted range, transcript, scores, empirical union\\
+$C\gets C_R$. Build $W_H$ from validated answers.\\
+\textbf{if} conflict or infeasible $W_H$ \textbf{then return} $C_R$ flagged.\\
+\textbf{if} feasibility is unknown \textbf{then return} $C_R$ flagged unknown.\\
+Select the four reference items and order the candidates.\\
+\textbf{if} feedback adds constraints \textbf{then for} the first $L$ rows $x\in C$ \textbf{do}\\
+\hspace*{1em}\textbf{for} each reference item $q\ne x$ \textbf{do}\\
+\hspace*{2em}Test $\min_j L_j$, then the weight LP dual bound.\\
+\hspace*{2em}If unresolved and eligible, try Eq.~\eqref{eq:coupled-cert} for $q$.\\
+\hspace*{2em}On exclusion, remove $x$ and skip its remaining tests.\\
+Check remaining rows in batches using $\min_j L_j$.\\
+\textbf{return} $C$. If time runs out, return the current $C$.
+\smallskip\hrule
+\end{minipage}
+\caption{IQ allows 15 seconds for filtering. It removes a row only if the lower bound exceeds the rounding threshold.}
+\Description{If answers conflict, IQ returns the rows left by the initial range filter. Otherwise it tests the highest-ranked rivals and scans the remaining rows.}
+\label{alg:online}
+\end{figure}
+
+\paragraph{Numerical safeguards}
+IQ divides each power interval into 32 cells. On a cell $[u,v]$ with midpoint $z$ and radius $a$, write $F_j(p)=\sum_s k_s b_s^p$. Taylor's theorem gives
+\[
+ F_j(p)\geq F_j(z)-a|F_j'(z)|
+ -\tfrac12 a^2\sum_{s:b_s>0}|k_s|b_s^u(\log b_s)^2.
+\]
+Zero bases contribute zero. IQ takes the smallest bound across cells. It allows $10^{-10}$ comparison slack and requires a bound above $10^{-9}$ and any larger rounding allowance. These floating-point checks alone cannot guarantee the sound bounds Proposition~\ref{prop:mixture} requires. The LP adds $O(t)$ comparison constraints to the simplex and opening restrictions on $d$ weights. With a neutral opening, Eq.~\eqref{eq:coupled-cert} costs $O(md(t+1))$ for $m$ cells. The final scan costs $O(nd)$ per reference item.
+
+\paragraph{What can comparisons remove?}
+For neutral openings fix the fitted scores, empirical union, reference items and arithmetic. Let $C_0$ omit the comparison constraints and $C_H$ enforce them. If both scans finish without fallback,
+\begin{equation}\label{eq:budget}
+ C_H\subseteq C_0\subseteq C_R,\qquad |C_0\setminus C_H|\leq L .
+\end{equation}
+Both scans use the same simplex tests. At most $L$ rows receive extra checks, so the additional fraction removed is at most $L/n$. Changing the fitted scores can affect the entire scan.
+

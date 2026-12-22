@@ -1,0 +1,9 @@
+$ run.py --verify
+All 206 distinct histories passed branch replay.
+arm,unique,lp_count,median_calls,median_s,total_s,mean_outer
+observed,206,4944,24.0,0.09396591650056507,19.23102812700563,42.262135922330096
+plain,206,74160,360.0,1.323486828499881,263.17682756200975,62.66504854368932
+reuse,206,33785,119.0,0.4711940944998787,108.0287208969985,45.101941747572816
+
+$ cap.py measured verify 1
+[{'arm': 'observed', 'histories': 88, 'total_lp': 2112, 'median_s': 0.10703160899993236, 'total_s': 9.736086867993436, 'mean_rows': 29.056818181818183}, {'arm': 'plain', 'histories': 88, 'total_lp': 31680, 'median_s': 1.8174351509996995, 'total_s': 166.66468623199216, 'mean_rows': 39.53409090909091}, {'arm': 'reuse', 'histories': 88, 'total_lp': 10689, 'median_s': 0.5076801014997727, 'total_s': 48.247900762991776, 'mean_rows': 39.75}]

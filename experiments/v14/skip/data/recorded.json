@@ -1,0 +1,1955 @@
+{
+  "stress_500d_s84031_linear": {
+    "matrix": "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 58,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 31,
+        "j": 114,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 27,
+        "j": 80,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 26,
+        "j": 46,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 80,
+        "j": 108,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 64,
+        "j": 106,
+        "answer": 1
+      },
+      {
+        "round": 7,
+        "i": 29,
+        "j": 66,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 102,
+        "j": 117,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 22,
+        "j": 38,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 79,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 46,
+        "j": 113,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 90,
+        "j": 94,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 50,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 32,
+        "j": 110,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84031_mild": {
+    "matrix": "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 58,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 31,
+        "j": 114,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 27,
+        "j": 80,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 26,
+        "j": 46,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 80,
+        "j": 108,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 64,
+        "j": 106,
+        "answer": 1
+      },
+      {
+        "round": 7,
+        "i": 29,
+        "j": 66,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 102,
+        "j": 117,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 22,
+        "j": 38,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 79,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 46,
+        "j": 113,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 90,
+        "j": 94,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 50,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 32,
+        "j": 110,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84031_mixed": {
+    "matrix": "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 58,
+        "j": 123,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 15,
+        "j": 48,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 70,
+        "j": 92,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 57,
+        "j": 126,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 71,
+        "j": 105,
+        "answer": 1
+      },
+      {
+        "round": 6,
+        "i": 80,
+        "j": 122,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 93,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 102,
+        "j": 117,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 17,
+        "j": 26,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 97,
+        "j": 112,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 35,
+        "j": 54,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 100,
+        "j": 107,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 35,
+        "j": 111,
+        "answer": 1
+      },
+      {
+        "round": 14,
+        "i": 21,
+        "j": 26,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84031_strong_concave": {
+    "matrix": "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 58,
+        "j": 123,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 15,
+        "j": 48,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 91,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 26,
+        "j": 90,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 74,
+        "j": 80,
+        "answer": 1
+      },
+      {
+        "round": 6,
+        "i": 69,
+        "j": 75,
+        "answer": 1
+      },
+      {
+        "round": 7,
+        "i": 97,
+        "j": 120,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 102,
+        "j": 117,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 70,
+        "j": 112,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 79,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 19,
+        "j": 26,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 91,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 46,
+        "j": 90,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 84,
+        "j": 110,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84031_strong_convex": {
+    "matrix": "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 58,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 31,
+        "j": 114,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 83,
+        "j": 94,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 22,
+        "j": 86,
+        "answer": 1
+      },
+      {
+        "round": 5,
+        "i": 53,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 64,
+        "j": 106,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 97,
+        "j": 120,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 22,
+        "j": 65,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 17,
+        "j": 22,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 12,
+        "j": 94,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 35,
+        "j": 75,
+        "answer": -1
+      },
+      {
+        "round": 12,
+        "i": 15,
+        "j": 46,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 38,
+        "j": 80,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 80,
+        "j": 110,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "synthetic_high_dim_500d_n128_structured_linear_s73137_neutral": {
+    "matrix": "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 10,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 44,
+        "j": 83,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 22,
+        "j": 109,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 29,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 5,
+        "i": 100,
+        "j": 111,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 80,
+        "j": 108,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 111,
+        "j": 114,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 24,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 54,
+        "j": 117,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 53,
+        "j": 94,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 59,
+        "j": 110,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 6,
+        "j": 68,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 58,
+        "j": 95,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 6,
+        "j": 27,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral": {
+    "matrix": "dd81c7802aa9cc3c86da54f2e3150c07ace3ef839facd9d93963ffb4afaed1df",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 10,
+        "j": 123,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 44,
+        "j": 83,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 22,
+        "j": 109,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 29,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 5,
+        "i": 100,
+        "j": 111,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 80,
+        "j": 108,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 111,
+        "j": 114,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 24,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 54,
+        "j": 117,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 53,
+        "j": 94,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 59,
+        "j": 110,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 6,
+        "j": 68,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 58,
+        "j": 95,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 6,
+        "j": 27,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84037_linear": {
+    "matrix": "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 4,
+        "j": 108,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 37,
+        "j": 56,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 40,
+        "j": 75,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 102,
+        "j": 112,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 30,
+        "j": 106,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 30,
+        "j": 65,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 105,
+        "j": 113,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 4,
+        "j": 22,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 67,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 37,
+        "j": 48,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 108,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 12,
+        "i": 37,
+        "j": 88,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 65,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 14,
+        "i": 81,
+        "j": 101,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84037_mild": {
+    "matrix": "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 4,
+        "j": 108,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 37,
+        "j": 56,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 40,
+        "j": 75,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 102,
+        "j": 112,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 30,
+        "j": 106,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 30,
+        "j": 65,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 105,
+        "j": 113,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 4,
+        "j": 22,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 67,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 37,
+        "j": 48,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 108,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 12,
+        "i": 37,
+        "j": 88,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 65,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 14,
+        "i": 81,
+        "j": 101,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84037_mixed": {
+    "matrix": "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 4,
+        "j": 108,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 37,
+        "j": 56,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 40,
+        "j": 75,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 102,
+        "j": 112,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 30,
+        "j": 106,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 30,
+        "j": 65,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 105,
+        "j": 113,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 4,
+        "j": 22,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 67,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 37,
+        "j": 48,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 108,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 12,
+        "i": 37,
+        "j": 88,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 65,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 14,
+        "i": 81,
+        "j": 101,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84037_strong_concave": {
+    "matrix": "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 4,
+        "j": 108,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 37,
+        "j": 56,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 40,
+        "j": 75,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 102,
+        "j": 112,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 30,
+        "j": 106,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 30,
+        "j": 65,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 105,
+        "j": 113,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 4,
+        "j": 22,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 67,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 37,
+        "j": 48,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 108,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 12,
+        "i": 37,
+        "j": 88,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 65,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 14,
+        "i": 81,
+        "j": 101,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84037_strong_convex": {
+    "matrix": "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 4,
+        "j": 108,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 37,
+        "j": 56,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 40,
+        "j": 75,
+        "answer": 1
+      },
+      {
+        "round": 4,
+        "i": 102,
+        "j": 112,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 30,
+        "j": 106,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 30,
+        "j": 65,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 105,
+        "j": 113,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 4,
+        "j": 22,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 67,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 37,
+        "j": 48,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 108,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 12,
+        "i": 37,
+        "j": 88,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 65,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 14,
+        "i": 22,
+        "j": 65,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "synthetic_high_dim_500d_n128_structured_linear_s73139_neutral": {
+    "matrix": "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 38,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 81,
+        "j": 123,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 94,
+        "j": 102,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 82,
+        "j": 106,
+        "answer": 1
+      },
+      {
+        "round": 5,
+        "i": 22,
+        "j": 96,
+        "answer": 1
+      },
+      {
+        "round": 6,
+        "i": 101,
+        "j": 116,
+        "answer": 1
+      },
+      {
+        "round": 7,
+        "i": 97,
+        "j": 103,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 32,
+        "j": 81,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 33,
+        "j": 115,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 19,
+        "j": 116,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 37,
+        "j": 94,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 22,
+        "j": 85,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 7,
+        "j": 42,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 37,
+        "j": 112,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral": {
+    "matrix": "da6d239e296f2ada320fa9546a215888ddd02b222dc907bb18b29f36e83c8075",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 38,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 2,
+        "i": 81,
+        "j": 123,
+        "answer": 1
+      },
+      {
+        "round": 3,
+        "i": 94,
+        "j": 102,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 82,
+        "j": 106,
+        "answer": 1
+      },
+      {
+        "round": 5,
+        "i": 22,
+        "j": 96,
+        "answer": 1
+      },
+      {
+        "round": 6,
+        "i": 101,
+        "j": 116,
+        "answer": 1
+      },
+      {
+        "round": 7,
+        "i": 97,
+        "j": 103,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 32,
+        "j": 81,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 33,
+        "j": 115,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 19,
+        "j": 116,
+        "answer": -1
+      },
+      {
+        "round": 11,
+        "i": 37,
+        "j": 94,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 22,
+        "j": 85,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 7,
+        "j": 42,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 37,
+        "j": 112,
+        "answer": 1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84047_linear": {
+    "matrix": "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 98,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 13,
+        "j": 14,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 53,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 84,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 29,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 53,
+        "j": 93,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 76,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 14,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 14,
+        "j": 37,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 94,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 15,
+        "j": 61,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 14,
+        "j": 70,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 80,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 61,
+        "j": 95,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84047_mild": {
+    "matrix": "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 98,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 13,
+        "j": 14,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 53,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 84,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 29,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 53,
+        "j": 93,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 76,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 14,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 14,
+        "j": 37,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 94,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 15,
+        "j": 61,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 14,
+        "j": 70,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 80,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 61,
+        "j": 95,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84047_mixed": {
+    "matrix": "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 98,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 13,
+        "j": 14,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 53,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 84,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 29,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 53,
+        "j": 93,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 76,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 14,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 14,
+        "j": 37,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 94,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 15,
+        "j": 61,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 14,
+        "j": 70,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 80,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 61,
+        "j": 95,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84047_strong_concave": {
+    "matrix": "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 98,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 13,
+        "j": 14,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 53,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 84,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 29,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 53,
+        "j": 93,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 76,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 14,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 14,
+        "j": 37,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 94,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 15,
+        "j": 61,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 14,
+        "j": 70,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 80,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 61,
+        "j": 95,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "stress_500d_s84047_strong_convex": {
+    "matrix": "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 98,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 13,
+        "j": 14,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 53,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 84,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 5,
+        "i": 29,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 53,
+        "j": 93,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 76,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 8,
+        "i": 14,
+        "j": 121,
+        "answer": 1
+      },
+      {
+        "round": 9,
+        "i": 14,
+        "j": 37,
+        "answer": 1
+      },
+      {
+        "round": 10,
+        "i": 94,
+        "j": 97,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 15,
+        "j": 61,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 14,
+        "j": 70,
+        "answer": 1
+      },
+      {
+        "round": 13,
+        "i": 80,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 61,
+        "j": 95,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "synthetic_high_dim_500d_n128_structured_linear_s73141_neutral": {
+    "matrix": "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 52,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 49,
+        "j": 93,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 1,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 14,
+        "j": 61,
+        "answer": 1
+      },
+      {
+        "round": 5,
+        "i": 100,
+        "j": 113,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 21,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 14,
+        "j": 84,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 21,
+        "j": 95,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 86,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 14,
+        "j": 118,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 14,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 84,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 79,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 62,
+        "j": 109,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  },
+  "synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral": {
+    "matrix": "148137e5ee24fced2303a591434a93777fac706e2ad23c7edd6e47cb3cba9eb4",
+    "opening": "neutral",
+    "range_answer": "All my attribute powers lie between 0.5 and 1.5.",
+    "transcript": [
+      {
+        "round": 1,
+        "i": 52,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 2,
+        "i": 49,
+        "j": 93,
+        "answer": -1
+      },
+      {
+        "round": 3,
+        "i": 1,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 4,
+        "i": 14,
+        "j": 61,
+        "answer": 1
+      },
+      {
+        "round": 5,
+        "i": 100,
+        "j": 113,
+        "answer": -1
+      },
+      {
+        "round": 6,
+        "i": 21,
+        "j": 124,
+        "answer": -1
+      },
+      {
+        "round": 7,
+        "i": 14,
+        "j": 84,
+        "answer": 1
+      },
+      {
+        "round": 8,
+        "i": 21,
+        "j": 95,
+        "answer": -1
+      },
+      {
+        "round": 9,
+        "i": 86,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 10,
+        "i": 14,
+        "j": 118,
+        "answer": 1
+      },
+      {
+        "round": 11,
+        "i": 14,
+        "j": 112,
+        "answer": 1
+      },
+      {
+        "round": 12,
+        "i": 84,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 13,
+        "i": 79,
+        "j": 109,
+        "answer": -1
+      },
+      {
+        "round": 14,
+        "i": 62,
+        "j": 109,
+        "answer": -1
+      }
+    ],
+    "volunteered": 0,
+    "returned": 128
+  }
+}

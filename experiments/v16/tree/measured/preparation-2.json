@@ -1,0 +1,19 @@
+{
+  "cpu": 2,
+  "catalog_s": 0.790041872999609,
+  "range_s": 2.03482784300013,
+  "cover_s": 0.14774871900044673,
+  "tree_s": 0.0249444040000526,
+  "common_s": 2.972618435000186,
+  "range_info": {
+    "range_possible": 5426,
+    "range_kept": 5426,
+    "range_seconds": 2.034816846000467,
+    "range_lp_seconds": 1.9194577729876983,
+    "exceptional_proofs": 793,
+    "skyline": 85
+  },
+  "tree_bytes": 1374364,
+  "nodes": 2047,
+  "index": "dfeddc4739f28a3f1c57ac216c1c49a1c6ba1d8f1b3fae39a17b4f8ce174763d"
+}

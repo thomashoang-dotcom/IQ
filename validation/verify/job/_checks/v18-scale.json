@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "run.py --verify"
+  ],
+  "files": {},
+  "log": "v18-scale-6fde1d5d5778.log",
+  "log_sha256": "6ec9d78b70b86d93ba48ec488f6b2fecfdd0e5903c9c74838cdcce23eeb904c0",
+  "stage_wall_seconds": 7.978344431998266,
+  "study": "v18/scale"
+}

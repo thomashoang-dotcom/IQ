@@ -1,0 +1,331 @@
+case_id,dataset,truth,seed,d,n,output,left,right,left_full,right_full,reason,joint,alpha_left,alpha_right,alpha_order,f1_delta,size_delta
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,point,reinforce,random,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,point,reinforce,entropy,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,0.16666666666666663,-1
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,empirical,reinforce,random,False,True,left missed,False,,,,0.2222222222222222,-6
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,empirical,reinforce,entropy,False,True,left missed,False,,,,-0.33333333333333337,-1
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,empirical,reinforce,gap_sd,False,True,left missed,False,,,,0.16666666666666663,-5
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,empirical,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,empirical,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,verified_outer,reinforce,random,True,True,,True,0.4431577164852448,0.5325559408784053,lower,0.002690000151123603,-89
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,verified_outer,reinforce,entropy,True,True,,True,0.4431577164852448,0.41685792818654566,higher,-0.006534985723116778,111
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.4431577164852448,0.522068698810692,lower,0.0024472979043075535,-79
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.4431577164852448,0.4431577164852448,tied,0.0,0
+london_london_n500_structured_linear_s73137_neutral,London,linear,73137,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.4431577164852448,0.5910727251455915,lower,0.0035728027263233104,-130
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,point,reinforce,random,True,True,,True,0.13015196911849902,0.13015196911849902,tied,0.16666666666666669,-2
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,point,reinforce,entropy,True,True,,True,0.13015196911849902,0.03285369103051283,higher,-0.16666666666666663,1
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,point,reinforce,gap_sd,True,True,,True,0.13015196911849902,0.13015196911849902,tied,0.0,0
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,point,reinforce,reinforce80,True,True,,True,0.13015196911849902,0.13015196911849902,tied,0.0,0
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,point,fixed12,fixed80,True,True,,True,0.13015196911849902,0.13015196911849902,tied,0.0,0
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,empirical,reinforce,random,True,True,,True,0.2938366812712583,0.3378820333571585,lower,0.028846153846153855,-3
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,empirical,reinforce,entropy,True,True,,True,0.2938366812712583,0.03285369103051283,higher,-0.5128205128205128,10
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,empirical,reinforce,gap_sd,True,True,,True,0.2938366812712583,0.2938366812712583,tied,0.020512820512820523,-2
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,empirical,reinforce,reinforce80,True,True,,True,0.2938366812712583,0.2938366812712583,tied,0.0,0
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,empirical,fixed12,fixed80,True,True,,True,0.2938366812712583,0.2938366812712583,tied,0.0,0
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,verified_outer,reinforce,random,True,True,,True,0.7851746427961535,0.7902311753242613,lower,0.0007066938037087293,-50
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,verified_outer,reinforce,entropy,True,True,,True,0.7851746427961535,0.7902311753242613,lower,0.0006692868534973802,-47
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.7851746427961535,0.7902311753242613,lower,0.0008156381331563814,-59
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.7851746427961535,0.7851746427961535,tied,0.0,0
+london_london_n500_structured_linear_s73139_neutral,London,linear,73139,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.7851746427961535,0.856684173990766,lower,0.0011051591429165801,-85
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,point,reinforce,random,False,False,both missed,False,,,,-0.10526315789473684,0
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,point,reinforce,entropy,False,False,both missed,False,,,,0.040100250626566414,-2
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,0.07322654462242562,-4
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,empirical,reinforce,random,False,False,both missed,False,,,,-0.015444015444015413,-5
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,empirical,reinforce,entropy,False,False,both missed,False,,,,-0.037422037422037424,11
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,empirical,reinforce,gap_sd,False,True,left missed,False,,,,-0.12103407755581669,-9
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,empirical,reinforce,reinforce80,False,False,both missed,False,,,,-0.07258687258687258,2
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,empirical,fixed12,fixed80,False,False,both missed,False,,,,-0.07258687258687258,2
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,verified_outer,reinforce,random,True,True,,True,0.5135576778623934,0.5135576778623934,tied,-0.0006674506563264793,7
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,verified_outer,reinforce,entropy,True,True,,True,0.5135576778623934,0.5135576778623934,tied,-0.0006674506563264793,7
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.5135576778623934,0.5135576778623934,tied,0.0,0
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.5135576778623934,0.5135576778623934,tied,0.0,0
+london_london_n500_structured_linear_s73141_neutral,London,linear,73141,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.5135576778623934,0.5135576778623934,tied,0.0002795638803466602,-3
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,point,reinforce,random,True,True,,True,0.0,0.0,tied,0.0,0
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,point,reinforce,entropy,True,True,,True,0.0,0.001684397343886146,lower,0.33333333333333337,-1
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,point,reinforce,gap_sd,True,True,,True,0.0,0.09430363514841222,lower,0.33333333333333337,-1
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,point,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,point,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,empirical,reinforce,random,True,True,,True,0.0,0.09430363514841222,lower,0.6666666666666667,-4
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,empirical,reinforce,entropy,True,True,,True,0.0,0.05050847802947367,lower,0.5,-2
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,empirical,reinforce,gap_sd,True,True,,True,0.0,0.10212747460876781,lower,0.7142857142857143,-5
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,empirical,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,empirical,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,verified_outer,reinforce,random,True,True,,True,0.4636985507972108,0.5021745565227536,lower,5.7690088842736985e-05,-3
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,verified_outer,reinforce,entropy,True,True,,True,0.4636985507972108,0.4636985507972108,tied,-0.003621687153752897,118
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.4636985507972108,0.5253854771452708,lower,0.001230529595015576,-79
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.4636985507972108,0.4636985507972108,tied,0.0,0
+london_london_n500_structured_nonlinear_s73137_neutral,London,nonlinear,73137,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.4636985507972108,0.582573105544195,lower,0.0017959397945721172,-130
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,point,reinforce,random,True,True,,True,0.1251386141800752,0.1251386141800752,tied,0.16666666666666669,-2
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,point,reinforce,entropy,True,True,,True,0.1251386141800752,0.0,higher,-0.5,2
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,point,reinforce,gap_sd,True,True,,True,0.1251386141800752,0.1251386141800752,tied,0.0,0
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,point,reinforce,reinforce80,True,True,,True,0.1251386141800752,0.1251386141800752,tied,0.0,0
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,point,fixed12,fixed80,True,True,,True,0.1251386141800752,0.1251386141800752,tied,0.0,0
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,empirical,reinforce,random,True,True,,True,0.27287570072169054,0.3683309436576534,lower,0.028846153846153855,-3
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,empirical,reinforce,entropy,True,True,,True,0.27287570072169054,0.0,higher,-0.8461538461538461,11
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,empirical,reinforce,gap_sd,True,True,,True,0.27287570072169054,0.27287570072169054,tied,0.020512820512820523,-2
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,empirical,reinforce,reinforce80,True,True,,True,0.27287570072169054,0.27287570072169054,tied,0.0,0
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,empirical,fixed12,fixed80,True,True,,True,0.27287570072169054,0.27287570072169054,tied,0.0,0
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,verified_outer,reinforce,random,True,True,,True,0.7393414857290609,0.7441351421231839,lower,0.0007066938037087293,-50
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,verified_outer,reinforce,entropy,True,True,,True,0.7393414857290609,0.49573984746112687,higher,-0.03135521885521885,298
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.7393414857290609,0.7441351421231839,lower,0.0008156381331563814,-59
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.7393414857290609,0.7393414857290609,tied,0.0,0
+london_london_n500_structured_nonlinear_s73139_neutral,London,nonlinear,73139,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.7393414857290609,0.8596179889291762,lower,0.0011051591429165801,-85
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,point,reinforce,random,True,False,right missed,False,,,,-0.0347394540942928,5
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,point,reinforce,entropy,True,False,right missed,False,,,,0.009216589861751223,10
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,point,reinforce,gap_sd,True,False,right missed,False,,,,0.2328190743338009,8
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,point,reinforce,reinforce80,True,True,,True,0.04063098954197686,0.04063098954197686,tied,0.0,0
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,point,fixed12,fixed80,True,True,,True,0.04063098954197686,0.04063098954197686,tied,0.0,0
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,empirical,reinforce,random,True,False,right missed,False,,,,0.06126482213438739,-2
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,empirical,reinforce,entropy,True,False,right missed,False,,,,-0.10703812316715539,13
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,empirical,reinforce,gap_sd,True,True,,True,0.07016301633811006,0.11125862663906716,lower,0.017786561264822143,-2
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,empirical,reinforce,reinforce80,True,True,,True,0.07016301633811006,0.07016301633811006,tied,0.0,0
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,empirical,fixed12,fixed80,True,True,,True,0.07016301633811006,0.07016301633811006,tied,0.0,0
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,verified_outer,reinforce,random,True,True,,True,0.5023195813001536,0.5023195813001536,tied,-0.00028084044102350686,3
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,verified_outer,reinforce,entropy,True,True,,True,0.5023195813001536,0.5023195813001536,tied,-0.0009513742071881603,10
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.5023195813001536,0.5023195813001536,tied,-0.000186799501867993,2
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.5023195813001536,0.5023195813001536,tied,0.0,0
+london_london_n500_structured_nonlinear_s73141_neutral,London,nonlinear,73141,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.5023195813001536,0.5023195813001536,tied,9.27643784786672e-05,-1
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,point,reinforce,random,False,False,both missed,False,,,,-0.22857142857142865,-3
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,point,reinforce,entropy,False,False,both missed,False,,,,-0.1785714285714286,-1
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,0.2857142857142857,0
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,empirical,reinforce,random,True,True,,True,0.04756677780180252,0.2018339646874242,lower,0.2777777777777778,-18
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,empirical,reinforce,entropy,True,True,,True,0.04756677780180252,0.0024997465718746836,higher,-0.3535353535353535,7
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,empirical,reinforce,gap_sd,True,True,,True,0.04756677780180252,0.21233681416810035,lower,0.05555555555555558,-2
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,empirical,reinforce,reinforce80,True,True,,True,0.04756677780180252,0.04756677780180252,tied,0.0,0
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,empirical,fixed12,fixed80,True,True,,True,0.04756677780180252,0.04756677780180252,tied,0.0,0
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,verified_outer,reinforce,random,True,True,,True,0.3935498367142823,0.43565610521548703,lower,0.008969192772650458,-69
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,verified_outer,reinforce,entropy,True,True,,True,0.3935498367142823,0.37305404932043074,higher,-0.022877940985311325,88
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.3935498367142823,0.3935498367142823,tied,0.0017538265306122416,-11
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.3935498367142823,0.3935498367142823,tied,0.0,0
+uci_dallas_n500_structured_linear_s73137_neutral,Dallas,linear,73137,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.3935498367142823,0.43565610521548703,lower,0.009270585205691108,-72
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,point,reinforce,random,False,True,left missed,False,,,,-0.04395604395604402,-6
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,point,reinforce,entropy,False,True,left missed,False,,,,-0.22857142857142865,-3
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,empirical,reinforce,random,True,True,,True,0.08132279889501981,0.10469360888799695,lower,0.08115942028985507,-7
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,empirical,reinforce,entropy,True,True,,True,0.08132279889501981,0.035990854110715564,higher,-0.05217391304347829,3
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,empirical,reinforce,gap_sd,True,True,,True,0.08132279889501981,0.08132279889501981,tied,-0.015810276679841917,1
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,empirical,reinforce,reinforce80,True,True,,True,0.08132279889501981,0.08132279889501981,tied,0.0,0
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,empirical,fixed12,fixed80,True,True,,True,0.08132279889501981,0.08132279889501981,tied,0.0,0
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,verified_outer,reinforce,random,True,True,,True,0.3969794895715514,0.3876221298949585,higher,-0.005959302325581395,41
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,verified_outer,reinforce,entropy,True,True,,True,0.3969794895715514,0.3876221298949585,higher,-0.011530748663101602,69
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.3969794895715514,0.3969794895715514,tied,-0.00037055335968379233,3
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.3969794895715514,0.3969794895715514,tied,0.0,0
+uci_dallas_n500_structured_linear_s73139_neutral,Dallas,linear,73139,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.3969794895715514,0.4407667252119476,lower,0.0067101226993865025,-70
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,point,reinforce,random,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,point,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,point,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,point,reinforce,reinforce80,True,False,right missed,False,,,,0.09090909090909094,1
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,point,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,empirical,reinforce,random,True,True,,True,0.07658855456054747,0.07658855456054747,tied,0.09142857142857141,-4
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,empirical,reinforce,entropy,True,True,,True,0.07658855456054747,0.07658855456054747,tied,0.0,0
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,empirical,reinforce,gap_sd,True,True,,True,0.07658855456054747,0.050802121989816706,higher,0.025974025974025983,-1
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,empirical,reinforce,reinforce80,True,True,,True,0.07658855456054747,0.06810689928074254,higher,0.025974025974025983,-1
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,empirical,fixed12,fixed80,True,True,,True,0.07658855456054747,0.07658855456054747,tied,0.0,0
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,verified_outer,reinforce,random,True,True,,True,0.3707010346879815,0.3707010346879815,tied,-0.007834647698572242,38
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,verified_outer,reinforce,entropy,True,True,,True,0.3707010346879815,0.28684283941848876,higher,-0.02032133104718359,80
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.3707010346879815,0.3707010346879815,tied,-0.006424735230637954,32
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.3707010346879815,0.3707010346879815,tied,-0.0059710404537990786,30
+uci_dallas_n500_structured_linear_s73141_neutral,Dallas,linear,73141,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.3707010346879815,0.43631943362520076,lower,0.008939974457215838,-63
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,point,reinforce,random,False,False,both missed,False,,,,0.0444444444444444,-1
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,point,reinforce,entropy,False,False,both missed,False,,,,-0.4786324786324787,-4
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,0.2222222222222222,0
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,empirical,reinforce,random,True,True,,True,0.07819457762974713,0.07819457762974713,tied,-0.07777777777777783,2
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,empirical,reinforce,entropy,True,True,,True,0.07819457762974713,0.09082387300599748,lower,0.033333333333333326,-1
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,empirical,reinforce,gap_sd,True,True,,True,0.07819457762974713,0.24529315928671902,lower,0.0636363636363636,-2
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,empirical,reinforce,reinforce80,True,True,,True,0.07819457762974713,0.07819457762974713,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,empirical,fixed12,fixed80,True,True,,True,0.07819457762974713,0.07819457762974713,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,verified_outer,reinforce,random,True,True,,True,0.4001104267863059,0.3823999608980474,higher,-0.0026418719549852476,11
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,verified_outer,reinforce,entropy,True,True,,True,0.4001104267863059,0.4001104267863059,tied,-0.001411124363734105,6
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.4001104267863059,0.4001104267863059,tied,0.002416596051846971,-11
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.4001104267863059,0.4001104267863059,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73137_neutral,Dallas,nonlinear,73137,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.4001104267863059,0.4322206504639664,lower,0.012793014607896641,-72
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,point,reinforce,random,False,False,both missed,False,,,,-0.3333333333333333,-2
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,point,reinforce,entropy,False,False,both missed,False,,,,-0.625,-6
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,-0.3333333333333333,-2
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,empirical,reinforce,random,False,True,left missed,False,,,,0.04373423044575275,-12
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,empirical,reinforce,entropy,False,True,left missed,False,,,,-0.23724137931034478,4
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,empirical,reinforce,gap_sd,False,False,both missed,False,,,,-0.035759897828863296,2
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,empirical,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,empirical,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,verified_outer,reinforce,random,True,True,,True,0.41640778626428643,0.4577060293126961,lower,0.012539912917271405,-60
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,verified_outer,reinforce,entropy,True,True,,True,0.41640778626428643,0.4094102646423851,higher,-0.016981132075471694,53
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.41640778626428643,0.4094102646423851,higher,-0.001842913558578324,7
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.41640778626428643,0.41640778626428643,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73139_neutral,Dallas,nonlinear,73139,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.41640778626428643,0.4577060293126961,lower,0.013543863649318817,-66
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,point,reinforce,random,True,False,right missed,False,,,,0.09090909090909094,1
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,point,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,point,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,point,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,point,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,empirical,reinforce,random,True,True,,True,0.09966208879236094,0.168912930142521,lower,0.24266936299292213,-20
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,empirical,reinforce,entropy,True,True,,True,0.09966208879236094,0.02704992499458625,higher,-0.18414322250639392,6
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,empirical,reinforce,gap_sd,True,True,,True,0.09966208879236094,0.04375486829810393,higher,-0.02371541501976282,1
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,empirical,reinforce,reinforce80,True,True,,True,0.09966208879236094,0.09966208879236094,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,empirical,fixed12,fixed80,True,True,,True,0.09966208879236094,0.09966208879236094,tied,0.0,0
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,verified_outer,reinforce,random,True,True,,True,0.3453343672210411,0.434028262174756,lower,0.023813632441760137,-115
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,verified_outer,reinforce,entropy,True,True,,True,0.3453343672210411,0.26610882793208723,higher,-0.007017543859649117,19
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.3453343672210411,0.3516832761911807,lower,0.01075614801195128,-39
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.3453343672210411,0.3516832761911807,lower,0.003751954142782704,-12
+uci_dallas_n500_structured_nonlinear_s73141_neutral,Dallas,nonlinear,73141,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.3453343672210411,0.44518719063353884,lower,0.026120857699805072,-134
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,point,reinforce,random,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,point,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,point,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,point,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,point,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,empirical,reinforce,random,True,True,,True,0.1364084326552797,0.35426433066590096,lower,-0.13636363636363635,3
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,empirical,reinforce,entropy,True,True,,True,0.1364084326552797,0.009790300095788629,higher,-0.20779220779220775,4
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,empirical,reinforce,gap_sd,True,True,,True,0.1364084326552797,0.1640023840303867,lower,0.03030303030303033,-1
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,empirical,reinforce,reinforce80,True,True,,True,0.1364084326552797,0.1364084326552797,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,empirical,fixed12,fixed80,True,True,,True,0.1364084326552797,0.1364084326552797,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,verified_outer,reinforce,random,True,True,,True,0.4956247765194982,0.5288215467792079,lower,0.008464594438122617,-106
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,verified_outer,reinforce,entropy,True,True,,True,0.4956247765194982,0.3820096476220195,higher,-0.03219565049144803,104
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.4956247765194982,0.4956247765194982,tied,0.0036415240849331926,-34
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.4956247765194982,0.4956247765194982,tied,0.0,0
+uci_denver_n500_structured_linear_s73137_neutral,Denver,linear,73137,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.4956247765194982,0.5720600283848953,lower,0.010403748105277662,-151
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,point,reinforce,random,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,point,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,point,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,point,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,point,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,empirical,reinforce,random,True,True,,True,0.0,0.1504905730560675,lower,0.6666666666666667,-4
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,empirical,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,empirical,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,empirical,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,empirical,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,verified_outer,reinforce,random,True,True,,True,0.2840107597152351,0.4751447273553072,lower,0.04833533894905736,-241
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,verified_outer,reinforce,entropy,True,True,,True,0.2840107597152351,0.38801374984063564,lower,0.038606403013182675,-82
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.2840107597152351,0.38801374984063564,lower,0.037698412698412696,-76
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.2840107597152351,0.2840107597152351,tied,0.0,0
+uci_denver_n500_structured_linear_s73139_neutral,Denver,linear,73139,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.2840107597152351,0.5113192039474246,lower,0.04848841774636827,-247
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,point,reinforce,random,False,False,both missed,False,,,,0.16666666666666663,-1
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,point,reinforce,entropy,False,False,both missed,False,,,,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,empirical,reinforce,random,True,True,,True,0.19648536574453346,0.19648536574453346,tied,0.0980392156862745,-5
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,empirical,reinforce,entropy,True,True,,True,0.19648536574453346,0.11889795954044546,higher,-0.03030303030303033,1
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,empirical,reinforce,gap_sd,True,True,,True,0.19648536574453346,0.19648536574453346,tied,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,empirical,reinforce,reinforce80,True,True,,True,0.19648536574453346,0.19648536574453346,tied,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,empirical,fixed12,fixed80,True,True,,True,0.19648536574453346,0.19648536574453346,tied,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,verified_outer,reinforce,random,True,True,,True,0.4988726984520674,0.4988726984520674,tied,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,verified_outer,reinforce,entropy,True,True,,True,0.4988726984520674,0.46058243980457947,higher,-0.013877551020408161,153
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.4988726984520674,0.5106992282152538,lower,0.00021857923497267846,-5
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.4988726984520674,0.4988726984520674,tied,0.0,0
+uci_denver_n500_structured_linear_s73141_neutral,Denver,linear,73141,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.4988726984520674,0.5184787090681441,lower,0.00047159699892818964,-11
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,point,reinforce,random,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,point,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,point,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,point,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,point,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,empirical,reinforce,random,True,True,,True,0.10554245828446251,0.3334360639705721,lower,-0.13636363636363635,3
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,empirical,reinforce,entropy,True,True,,True,0.10554245828446251,0.015239937326598563,higher,-0.08080808080808077,2
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,empirical,reinforce,gap_sd,True,True,,True,0.10554245828446251,0.1444855063185123,lower,0.03030303030303033,-1
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,empirical,reinforce,reinforce80,True,True,,True,0.10554245828446251,0.10554245828446251,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,empirical,fixed12,fixed80,True,True,,True,0.10554245828446251,0.10554245828446251,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,verified_outer,reinforce,random,True,True,,True,0.46802156534062833,0.5158884426108189,lower,0.008464594438122617,-106
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,verified_outer,reinforce,entropy,True,True,,True,0.46802156534062833,0.3725870061866169,higher,-0.03373915811251691,106
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.46802156534062833,0.48568555959606824,lower,0.0036415240849331926,-34
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.46802156534062833,0.46802156534062833,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73137_neutral,Denver,nonlinear,73137,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.46802156534062833,0.5686781516341857,lower,0.010403748105277662,-151
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,point,reinforce,random,True,False,right missed,False,,,,1.0,-1
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,point,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,point,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,point,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,point,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,empirical,reinforce,random,True,True,,True,0.0,0.11861675877929156,lower,0.7142857142857143,-5
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,empirical,reinforce,entropy,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,empirical,reinforce,gap_sd,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,empirical,reinforce,reinforce80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,empirical,fixed12,fixed80,True,True,,True,0.0,0.0,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,verified_outer,reinforce,random,True,True,,True,0.3130448324543476,0.5241883340498309,lower,0.026831167275558482,-224
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,verified_outer,reinforce,entropy,True,True,,True,0.3130448324543476,0.36651030881555,lower,0.01694915254237288,-59
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.3130448324543476,0.36651030881555,lower,0.016041162227602906,-53
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.3130448324543476,0.3130448324543476,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73139_neutral,Denver,nonlinear,73139,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.3130448324543476,0.5241883340498309,lower,0.026831167275558482,-224
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,point,reinforce,random,False,False,both missed,False,,,,0.16666666666666663,-1
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,point,reinforce,entropy,False,True,left missed,False,,,,-0.13333333333333341,-2
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,point,reinforce,gap_sd,False,False,both missed,False,,,,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,empirical,reinforce,random,True,True,,True,0.2156109268896096,0.2156109268896096,tied,0.0980392156862745,-5
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,empirical,reinforce,entropy,True,True,,True,0.2156109268896096,0.1058876132077653,higher,0.1333333333333333,-8
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,empirical,reinforce,gap_sd,True,True,,True,0.2156109268896096,0.2156109268896096,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,empirical,reinforce,reinforce80,True,True,,True,0.2156109268896096,0.2156109268896096,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,empirical,fixed12,fixed80,True,True,,True,0.2156109268896096,0.2156109268896096,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,verified_outer,reinforce,random,True,True,,True,0.4790591150586574,0.4790591150586574,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,verified_outer,reinforce,entropy,True,True,,True,0.4790591150586574,0.43537576900876296,higher,-0.016969696969696968,168
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,verified_outer,reinforce,gap_sd,True,True,,True,0.4790591150586574,0.48523213546762295,lower,0.00021857923497267846,-5
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,verified_outer,reinforce,reinforce80,True,True,,True,0.4790591150586574,0.4790591150586574,tied,0.0,0
+uci_denver_n500_structured_nonlinear_s73141_neutral,Denver,nonlinear,73141,6,500,verified_outer,reinforce,no_feedback,True,True,,True,0.4790591150586574,0.49399262374522357,lower,0.00047159699892818964,-11
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,point,reinforce,random,False,False,both missed,False,,,,-0.0011261261261261701,-2
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,point,reinforce,entropy,False,False,both missed,False,,,,-0.0492030492030493,-12
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,point,reinforce,gap_sd,False,False,both missed,False,,,,0.21077226959579898,35
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,point,reinforce,reinforce80,False,False,both missed,False,,,,-0.0583295159566346,-14
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,empirical,reinforce,random,False,False,both missed,False,,,,-0.05130862917854362,-11
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,empirical,reinforce,entropy,False,False,both missed,False,,,,-0.09005183730516775,-22
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,empirical,reinforce,gap_sd,False,False,both missed,False,,,,-0.03386097214963035,-9
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,empirical,reinforce,reinforce80,False,False,both missed,False,,,,-0.08593861020321159,-21
+synthetic_high_dim_500d_n128_structured_linear_s73137_neutral,500D,linear,73137,500,128,empirical,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,point,reinforce,random,False,False,both missed,False,,,,-0.04040404040404044,3
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,point,reinforce,entropy,False,False,both missed,False,,,,-0.02614379084967322,2
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,point,reinforce,gap_sd,False,False,both missed,False,,,,-0.012698412698412709,1
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,point,reinforce,reinforce80,False,False,both missed,False,,,,-0.012698412698412709,1
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,empirical,reinforce,random,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,empirical,reinforce,entropy,False,True,left missed,False,,,,-0.0057205720572057195,-11
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,empirical,reinforce,gap_sd,False,False,both missed,False,,,,0.022451317296678153,-7
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,empirical,reinforce,reinforce80,False,False,both missed,False,,,,0.061111111111111116,2
+synthetic_high_dim_500d_n128_structured_linear_s73139_neutral,500D,linear,73139,500,128,empirical,fixed12,fixed80,False,False,both missed,False,,,,-0.011469534050179198,-3
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,point,reinforce,random,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,point,reinforce,entropy,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,point,reinforce,gap_sd,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,empirical,reinforce,random,True,True,,True,0.03974675332485511,0.03974675332485511,tied,0.02898550724637683,-1
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,empirical,reinforce,entropy,True,True,,True,0.03974675332485511,0.03974675332485511,tied,0.02898550724637683,-1
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,empirical,reinforce,gap_sd,True,True,,True,0.03974675332485511,0.03974675332485511,tied,0.02898550724637683,-1
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,empirical,reinforce,reinforce80,True,True,,True,0.03974675332485511,0.03974675332485511,tied,0.0,0
+synthetic_high_dim_500d_n128_structured_linear_s73141_neutral,500D,linear,73141,500,128,empirical,fixed12,fixed80,True,True,,True,0.03974675332485511,0.03974675332485511,tied,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,point,reinforce,random,False,True,left missed,False,,,,-0.10921852567397505,-30
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,point,reinforce,entropy,False,False,both missed,False,,,,-0.057785093943350185,-14
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,point,reinforce,gap_sd,False,False,both missed,False,,,,-0.057785093943350185,-14
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,point,reinforce,reinforce80,False,False,both missed,False,,,,-0.057785093943350185,-14
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,empirical,reinforce,random,False,True,left missed,False,,,,-0.09340545038485537,-25
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,empirical,reinforce,entropy,False,True,left missed,False,,,,-0.09340545038485537,-25
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,empirical,reinforce,gap_sd,False,False,both missed,False,,,,-0.06822612085769975,-15
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,empirical,reinforce,reinforce80,False,False,both missed,False,,,,-0.08518283660959625,-21
+synthetic_high_dim_500d_n128_structured_nonlinear_s73137_neutral,500D,nonlinear,73137,500,128,empirical,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,point,reinforce,random,False,False,both missed,False,,,,-0.051851851851851816,3
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,point,reinforce,entropy,False,False,both missed,False,,,,-0.07179487179487176,4
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,point,reinforce,gap_sd,False,False,both missed,False,,,,-0.01609195402298852,1
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,point,reinforce,reinforce80,False,False,both missed,False,,,,-0.01609195402298852,1
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,empirical,reinforce,random,True,True,,True,0.044951365727160686,0.0499625039259286,lower,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,empirical,reinforce,entropy,True,True,,True,0.044951365727160686,0.05472877144990418,lower,0.02976190476190474,-12
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,empirical,reinforce,gap_sd,True,False,right missed,False,,,,0.04029304029304029,-7
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,empirical,reinforce,reinforce80,True,False,right missed,False,,,,0.018583042973286862,2
+synthetic_high_dim_500d_n128_structured_nonlinear_s73139_neutral,500D,nonlinear,73139,500,128,empirical,fixed12,fixed80,True,True,,True,0.044951365727160686,0.044951365727160686,tied,0.008210180623973717,-3
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,point,reinforce,random,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,point,reinforce,entropy,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,point,reinforce,gap_sd,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,point,reinforce,reinforce80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,point,fixed12,fixed80,False,False,both missed,False,,,,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,empirical,reinforce,random,True,True,,True,0.040939100487151325,0.040939100487151325,tied,0.02766798418972327,-1
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,empirical,reinforce,entropy,True,True,,True,0.040939100487151325,0.040939100487151325,tied,0.02766798418972327,-1
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,empirical,reinforce,gap_sd,True,True,,True,0.040939100487151325,0.040939100487151325,tied,0.02766798418972327,-1
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,empirical,reinforce,reinforce80,True,True,,True,0.040939100487151325,0.040939100487151325,tied,0.0,0
+synthetic_high_dim_500d_n128_structured_nonlinear_s73141_neutral,500D,nonlinear,73141,500,128,empirical,fixed12,fixed80,True,True,,True,0.040939100487151325,0.040939100487151325,tied,0.0,0

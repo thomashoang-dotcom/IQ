@@ -1,0 +1,16 @@
+{
+  "mode": "robust-v16",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "workers": 2,
+  "sources": {
+    "v16/robust/profiles.py": "6e00c00f9fa30cd562bf6fc2366dc1358c37294d1139208b4315acbc87e836c1",
+    "v16/robust/run.py": "4745ea2aba2fa6f4d6c075c2cf8141d126b785237d8757b7359ba810d354b617",
+    "v16/robust/plan.json": "bdc0ec3cf6664fde117998f7c83267fb522d0de600529cb58ecac1100e638d95",
+    "transfer/interviews.json": "1e8b69be524c66a98003472a2efd70828d24d3bfef537207674c88dd5eb95fb5",
+    "transfer/fixture.json": "0a6c68a032e19d96af75205321ab3b75f137284c261315277e25118f97ce5172",
+    "v14/batch/verifier.py": "9381663e161ccf20f0bcff27d6f5d186bec8dec39518b5c5b503d1ed087fa92a",
+    "v14/batch/ranges.py": "ae7184fd4cfe3827b42b79fdd366d2af89110d69dff406a0394ecbd608fb60cd"
+  }
+}

@@ -1,0 +1,5 @@
+$ study.py --verify
+{'city': 'dallas', 'arm': 'omit', 'histories': 3, 'trials': 6, 'exact': 6, 'branches': 21.0, 'viable': 21.0, 'rows': 473.0, 'unresolved': 0.0, 'row_lp': 1164.0, 'all_lp': 1275.0, 'search_s': 8.59849870600101, 'prep_s': 0.6031093970004804, 'combined_s': 9.20160810300149}
+{'city': 'dallas', 'arm': 'omit_share', 'histories': 3, 'trials': 6, 'exact': 6, 'branches': 21.0, 'viable': 21.0, 'rows': 473.0, 'unresolved': 0.0, 'row_lp': 482.0, 'all_lp': 593.0, 'search_s': 4.025941203498405, 'prep_s': 0.5964369985003941, 'combined_s': 4.622378201998799}
+{'city': 'denver', 'arm': 'omit', 'histories': 2, 'trials': 4, 'exact': 4, 'branches': 15.0, 'viable': 15.0, 'rows': 386.0, 'unresolved': 0.0, 'row_lp': 1002.0, 'all_lp': 1060.0, 'search_s': 7.420585941001264, 'prep_s': 0.48840229399957025, 'combined_s': 7.908988235000834}
+{'city': 'denver', 'arm': 'omit_share', 'histories': 2, 'trials': 4, 'exact': 4, 'branches': 15.0, 'viable': 15.0, 'rows': 386.0, 'unresolved': 0.0, 'row_lp': 349.0, 'all_lp': 407.0, 'search_s': 2.6805400680004823, 'prep_s': 0.44142545700015035, 'combined_s': 3.1219655250006326}

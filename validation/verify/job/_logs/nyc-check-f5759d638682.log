@@ -1,0 +1,31 @@
+$ check.py
+Range-only possible: 5426 of 17167
+s84031_box: kept=690 witnessed=690 unresolved=0 exclusions=115 profiles=9
+s84031_row: kept=690 witnessed=690 unresolved=0 exclusions=4736 profiles=9
+73137-linear_box: kept=38 witnessed=34 unresolved=4 exclusions=243 profiles=8
+73137-nonlinear_box: kept=41 witnessed=41 unresolved=0 exclusions=157 profiles=4
+73139-linear_box: kept=51 witnessed=44 unresolved=7 exclusions=424 profiles=10
+73139-nonlinear_box: kept=39 witnessed=39 unresolved=0 exclusions=268 profiles=7
+73141-linear_box: kept=209 witnessed=178 unresolved=31 exclusions=232 profiles=11
+73141-nonlinear_box: kept=209 witnessed=178 unresolved=31 exclusions=232 profiles=11
+Verified first-run proofs and masks. Archived targets retained in 11 cases.
+$ finish_check.py
+73137-linear witnessed, kept, open, new witnesses, new exclusions, leaves, scalar intervals (38, 38, 0, 4, 0, 0, 0)
+73137-nonlinear witnessed, kept, open, new witnesses, new exclusions, leaves, scalar intervals (41, 41, 0, 0, 0, 0, 0)
+73139-linear witnessed, kept, open, new witnesses, new exclusions, leaves, scalar intervals (51, 51, 0, 7, 0, 0, 0)
+73139-nonlinear witnessed, kept, open, new witnesses, new exclusions, leaves, scalar intervals (39, 39, 0, 0, 0, 0, 0)
+73141-linear relaxed-only certificates 7 minimum margin 5.271534119282201e-05
+73141-linear witnessed, kept, open, new witnesses, new exclusions, leaves, scalar intervals (202, 202, 0, 24, 7, 16, 160)
+73141-nonlinear relaxed-only certificates 7 minimum margin 5.271534119282201e-05
+73141-nonlinear witnessed, kept, open, new witnesses, new exclusions, leaves, scalar intervals (202, 202, 0, 24, 7, 16, 160)
+Row 1024, relaxed weights (2,9,9)/20, certified minimum margin 0.0002048461771812673
+Verified supplemental proofs, elapsed seconds 0.28
+$ paired_check.py
+73137-linear both exact, median row / ceiling time ratio 12.660553430379903
+73137-nonlinear both exact, median row / ceiling time ratio 20.196524421813532
+73139-linear both exact, median row / ceiling time ratio 6.385500964179431
+73139-nonlinear both exact, median row / ceiling time ratio 9.283048078205214
+73141-linear both exact, median row / ceiling time ratio 5.796290366555263
+73141-nonlinear both exact, median row / ceiling time ratio 6.331097123117913
+$ evaluate.py --output @metrics
+NYC paired arithmetic checked. Evaluated slack reported on jointly covered cases only.

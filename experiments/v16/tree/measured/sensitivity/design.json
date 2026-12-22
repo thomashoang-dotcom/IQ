@@ -1,0 +1,10 @@
+{
+  "leaf_sizes": [
+    2,
+    32,
+    128
+  ],
+  "reps": 3,
+  "program": "6282c690f1792aff80de139f1e2a0e450ca8cd1e38d651786b061ecfa782fe0f",
+  "note": "Post hoc tree-only sensitivity, same controls and proof routines as parent measurement."
+}

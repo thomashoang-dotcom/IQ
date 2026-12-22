@@ -1,0 +1,14 @@
+{
+  "label": "full",
+  "machine": "x86_64",
+  "mode": "verify",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "python": "3.12.16",
+  "sha256": "edc7bd0b091dd9b157a01697e07174bbdb3b466b1ecf2b8620946c1ad5f79ffb",
+  "system": "Linux"
+}

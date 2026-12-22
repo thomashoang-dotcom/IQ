@@ -1,0 +1,4 @@
+ceilings,dominance,distinct,mean_left,mean_right,lower,tie,higher
+box_up,dom_up,36,0.4962,0.7040314814814814,34,2,0
+box_down,dom_down,36,0.6387083333333333,0.6653981481481481,18,18,0
+box_up,dom_down,36,0.4962,0.6653981481481481,33,1,2

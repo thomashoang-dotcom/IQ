@@ -1,0 +1,10 @@
+{
+  "commands": [
+    "check.py results"
+  ],
+  "files": {},
+  "log": "check-costgate-1be03972df0b.log",
+  "log_sha256": "85b9745e87c2209996b323dda284c1b51e288505acf2261917bc93c1a2f98f4c",
+  "stage_wall_seconds": 0.6574096909971558,
+  "study": "costgate"
+}

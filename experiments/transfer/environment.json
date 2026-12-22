@@ -1,0 +1,15 @@
+{
+  "design": "3852ee78ca106281ebe28e7d22ba1849425dbd28225a03c8f35ff17b05237a78",
+  "code": "8c70bcd886e2949ff7de3448c32e6fc02db29c8180d6517d0604839d70a3d016",
+  "ablate": "f4b31120a8f66dc7fa066f0e6eddaff386339b60b0ddc04ad2865b1ce76bece7",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "threads": 1,
+  "workers": 2,
+  "policy": "fc1d3b238f4b2b3db404417cd4cbf1ab2a54bc5b5db08e7729aa16946f53b6b2",
+  "cpu": [
+    0,
+    1
+  ]
+}

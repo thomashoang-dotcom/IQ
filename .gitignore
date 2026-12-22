@@ -1,0 +1,35 @@
+# Local runs, installations, private provider files and machine-specific state
+/.venv/
+/venv/
+/runs/
+/IQ_v20/
+/notebooks/IQ_v20/
+/external/
+/raw/
+/cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+*.safetensors
+*.gguf
+.DS_Store
+Thumbs.db
+desktop.ini
+**/datasets/London.json.xz
+**/datasets/Dallas.json.xz
+**/datasets/Denver.json.xz
+**/inside_airbnb_london_*.csv.gz
+**/uci_apartment_for_rent.zip
+**/icde_source/author/
+**/nyc_sales_2024.csv.gz
+**/nyc_holdout_2023.csv
+
+# These records are part of the release.
+!validation/**/job/.lock
+!validation/**/_logs/*.log
+!experiments/orders/measured/execution.log

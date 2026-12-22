@@ -1,0 +1,13 @@
+$ run.py --verify
+Passed nonlinear, conflict, interval, failure, replay, turn and rounding checks.
+Replayed 440 distinct public ledgers for 324 sessions.
+abstain full 108 0 0 24.57 200.87
+abstain v17 108 3 0 50.87 96.08
+abstain v18 108 0 0 50.45 99.15
+clean full 108 0 0 23.74 215.67
+clean v17 108 3 0 51.05 88.77
+clean v18 108 0 0 50.65 88.56
+flip full 86 0 27 28.81 206.06
+flip v17 105 27 27 56.22 72.55
+flip v18 101 0 27 52.9 89.78
+Ordinary misses guarded by a bounded union in this post hoc check 7 sessions 13 target occurrences

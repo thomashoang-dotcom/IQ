@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "batch.py": "08a2e0ff5987a0ed4a4d9bb58b2918cf9df125328252fc608171c7d77818efac",
+    "verifier.py": "9381663e161ccf20f0bcff27d6f5d186bec8dec39518b5c5b503d1ed087fa92a",
+    "ranges.py": "ae7184fd4cfe3827b42b79fdd366d2af89110d69dff406a0394ecbd608fb60cd",
+    "data/hashes.json": "152272b0f9532df08e902158e5e722abb473f60cbc9250983c6269aa3b3db911"
+  },
+  "smoke": false,
+  "steps": [
+    4,
+    12,
+    36,
+    64,
+    128
+  ],
+  "times": [
+    50,
+    100,
+    200,
+    400,
+    800
+  ],
+  "arms": [
+    "single",
+    "mixed",
+    "without_answers"
+  ],
+  "max_pivots": 128,
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "threads": 1,
+  "affinity": [
+    4
+  ],
+  "wall_clock": "perf_counter_ns",
+  "repeats": 1,
+  "process_peak_rss_kib": 74568
+}
