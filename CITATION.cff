@@ -5,7 +5,8 @@ title: "IQ: Interactive Inference Loop Engineering Query for Multi-Dimensional P
 authors:
   - family-names: Hoang
     given-names: Thomas
-version: "20"
+version: "23"
+repository-code: "https://github.com/thomashoang-dotcom/IQ"
 keywords:
   - preference learning
   - interactive search

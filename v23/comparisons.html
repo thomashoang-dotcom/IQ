@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IQ · Archived comparisons</title>
+<style>
+:root{--ink:#192e41;--teal:#00695c;--line:#d1dddf;--muted:#485f70}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f5f8f8;font:16px/1.53 system-ui,-apple-system,sans-serif}
+main,header>div,nav{max-width:1120px;margin:auto;padding:0 22px}
+header{background:#122d40;color:#fff;padding:34px 0 30px;border-top:5px solid #36c2aa}
+header p,footer p{margin:5px 0}header p{color:#deecf1}
+h1,h2,h3{line-height:1.2;letter-spacing:-.025em}h1{font-size:clamp(30px,4vw,44px);margin:7px 0}
+small,.tag{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:750;color:var(--teal)}small{color:#8de0ce}
+nav,.sources{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px}nav{padding-top:16px;padding-bottom:16px;font-weight:650}
+a{color:#075e62;text-decoration-thickness:1px;text-underline-offset:3px}a:hover,a:focus{color:#002b46}
+section{background:white;padding:24px 28px;margin-bottom:20px;border:1px solid var(--line);border-radius:8px;scroll-margin-top:12px}
+h2{font-size:25px;margin:6px 0 10px}h3{font-size:18px;margin:22px 0 7px}
+p{max-width:97ch;margin:8px 0 13px}.muted,footer,.sources{color:var(--muted);font-size:14px}.sources{align-items:center;margin-top:16px}
+.wrap{overflow-x:auto;margin:13px 0}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;line-height:1.3}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1e9e9;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}thead th{background:#e6f2ef;color:#144e4d;font-size:13px}
+tbody th{text-align:left;font-weight:600}tbody tr:nth-child(even){background:#f7fafa}tbody tr:hover{background:#f0f5e0}
+.intro{border-left:4px solid var(--teal);padding:2px 16px;margin:2px 0 22px;font-size:15px}
+footer{padding:6px 0 32px}code{font-size:.9em}section:target{border-color:#68a6a2}
+@media(max-width:680px){main,header>div,nav{padding-left:12px;padding-right:12px}section{padding:16px 12px}h2{font-size:22px}td,th{padding:8px}}
+@media print{@page{size:A4 landscape;margin:12mm}nav,.sources{display:none}body,header,section{background:#fff;color:#122d40}header p,small{color:#122d40}header{padding:8px 0}section{break-inside:avoid;border:none;padding:10px 0}th,td{padding:5px 7px}table,thead th{font-size:10pt}.wrap{overflow:visible}p{font-size:11pt}}
+</style></head>
+<body><header id="top"><div><small>IQ &nbsp; / &nbsp; Reviewer artifact guide</small>
+<h1>Archived comparisons</h1>
+<p>This guide accompanies the manuscript and documents five earlier experiments with simulated buyers.</p></div></header>
+<nav aria-label="Experiments"><a href="#grid">01 · IOD</a><a href="#icde">02 · EA and AA</a><a href="#serial">03 · AMPLe</a><a href="#nyc">04 · NYC</a><a href="#cuts">05 · Preference cuts</a><a href="#language">06 · Qwen</a></nav>
+<main><div class="intro"><p><b>A hit</b> means one recommended row has relative regret at most 1/21. <b>Coverage</b> means the returned set contains every target, where 1.05 times the row’s utility reaches the best utility. One hit can leave many targets missing.</p>
+<p>IQ spends one reply on the power range and up to fourteen on comparisons. Counts describe archived cases. Repeated buyers, nested catalogs and prefixes share information. Timers belong to their own execution environments.</p></div>
+<section id="grid"><div class="tag">01 · Original L4 grid and separate T4 repeat</div><h2>IQ retained every row on the high-dimensional grid</h2><p>Each device covered nine nonlinear cases with 5,000–15,000 rows and 500–5,000 attributes. IQ received four or five volunteered judgments and used 15 charged turns. Each IQ trajectory appears against four separately executed budgets of the off-grid IOD extension.</p>
+<div class="wrap" role="region" tabindex="0" aria-label="IOD adaptive budgets"><table aria-label="IOD adaptive budgets"><thead><tr>
+<th scope="col">Device</th><th scope="col">Requested</th><th scope="col">Answered</th><th scope="col">Completed</th><th scope="col">Time-limited</th><th scope="col">IQ faster / completed</th></tr></thead><tbody>
+<tr><th scope="row">L4</th><td>0</td><td>0</td><td>9</td><td>0</td><td>0 / 9</td></tr>
+<tr><th scope="row">L4</th><td>5</td><td>0–5</td><td>6</td><td>3</td><td>3 / 6</td></tr>
+<tr><th scope="row">L4</th><td>15</td><td>0–15</td><td>3</td><td>6</td><td>3 / 3</td></tr>
+<tr><th scope="row">L4</th><td>30</td><td>0–23</td><td>0</td><td>9</td><td>—</td></tr>
+<tr><th scope="row">T4</th><td>0</td><td>0</td><td>9</td><td>0</td><td>0 / 9</td></tr>
+<tr><th scope="row">T4</th><td>5</td><td>0–5</td><td>6</td><td>3</td><td>1 / 6</td></tr>
+<tr><th scope="row">T4</th><td>15</td><td>0–15</td><td>3</td><td>6</td><td>3 / 3</td></tr>
+<tr><th scope="row">T4</th><td>30</td><td>0–20</td><td>0</td><td>9</td><td>—</td></tr>
+</tbody></table></div>
+<p class="muted">IOD initialization required 502, 1,002 or 5,002 replies in addition to its adaptive answers. The L4 outer sets covered all targets. IQ’s empirical shortlist missed 586 targets in six of nine cases. The final L4 export reused saved timings.</p>
+<div class="sources">Source tables <a href="archived/data/grid_iq.csv">grid_iq.csv</a><a href="archived/data/grid_iod.csv">grid_iod.csv</a><a href="#top">Back to top ↑</a></div></section>
+<section id="icde"><div class="tag">02 · T4 single-item recommendations</div><h2>Recommendation accuracy depends on the protocol</h2><p>The linear tests used neutral openings. The nonlinear stress tests supplied IQ with volunteered evidence and projected the linear methods onto four grouped features. EA and AA selected from bounded candidates. Regret uses the full original catalog.</p>
+<div class="wrap" role="region" tabindex="0" aria-label="Recommendation outcomes"><table aria-label="Recommendation outcomes"><thead><tr>
+<th scope="col">Truth</th><th scope="col">Method</th><th scope="col">Planned</th><th scope="col">Returned</th><th scope="col">Hits</th><th scope="col">Replies</th><th scope="col">Mean regret</th></tr></thead><tbody>
+<tr><th scope="row">Linear</th><td>IQ</td><td>6</td><td>6</td><td>3</td><td>15</td><td>5.089%</td></tr>
+<tr><th scope="row">Linear</th><td>AA</td><td>6</td><td>6</td><td>5</td><td>13–15</td><td>5.027%</td></tr>
+<tr><th scope="row">Linear</th><td>EA · 4D</td><td>3</td><td>2</td><td>2</td><td>0–4</td><td>0.201%</td></tr>
+<tr><th scope="row">Linear</th><td>EA · 20D → 4D</td><td>3</td><td>3</td><td>2</td><td>5–7</td><td>6.673%</td></tr>
+<tr><th scope="row">Nonlinear</th><td>IQ</td><td>9</td><td>9</td><td>9</td><td>15</td><td>0.930%</td></tr>
+<tr><th scope="row">Nonlinear</th><td>AA</td><td>9</td><td>9</td><td>6</td><td>9–15</td><td>3.073%</td></tr>
+<tr><th scope="row">Nonlinear</th><td>EA</td><td>9</td><td>9</td><td>6</td><td>1–7</td><td>3.434%</td></tr>
+</tbody></table></div>
+<p class="muted">The 5,000-row 4D EA training run produced no recommendation. Its regret is unavailable. Mean regret and reply ranges use returned recommendations. The Top-10 records are ranking adapters.</p>
+<div class="sources">Source tables <a href="archived/data/icde_items.csv">icde_items.csv</a><a href="archived/data/icde_sets.csv">icde_sets.csv</a><a href="#top">Back to top ↑</a></div></section>
+<section id="serial"><div class="tag">03 · Original serial CPU study</div><h2>IQ and the AMPLe catalog adapter</h2><p>The 153 cases reuse 33 profiles across inputs and catalog sizes. IQ and AMPLe share catalog observations and a simulated buyer. Each paired cell lists <b>IQ / AMPLe</b>. The two AMPLe checkpoints use the same trajectory.</p>
+<div class="wrap" role="region" tabindex="0" aria-label="Output quality across 153 cases"><table aria-label="Output quality across 153 cases"><thead><tr>
+<th scope="col">Output</th><th scope="col">Matched on</th><th scope="col">Covered</th><th scope="col">Both</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">Returned</th><th scope="col">Warm s</th></tr></thead><tbody>
+<tr><th scope="row">Point</th><td>15 turns</td><td>29 / 58</td><td>26</td><td>55.7% / 60.0%</td><td>44.8% / 61.4%</td><td>1.9% / 2.7%</td><td>105.12 / 1.04</td></tr>
+<tr><th scope="row">Point</th><td>14 pairs</td><td>29 / 52</td><td>24</td><td>55.7% / 59.7%</td><td>44.8% / 61.2%</td><td>1.9% / 2.9%</td><td>105.12 / 0.96</td></tr>
+<tr><th scope="row">Top 10</th><td>15 turns</td><td>53 / 62</td><td>51</td><td>36.1% / 42.4%</td><td>53.3% / 58.0%</td><td>1.4% / 1.4%</td><td>105.12 / 1.04</td></tr>
+<tr><th scope="row">Top 10</th><td>14 pairs</td><td>53 / 60</td><td>47</td><td>36.1% / 42.1%</td><td>53.3% / 57.5%</td><td>1.4% / 1.4%</td><td>105.12 / 0.96</td></tr>
+<tr><th scope="row">Empirical</th><td>15 turns</td><td>72 / 95</td><td>64</td><td>33.3% / 30.8%</td><td>71.6% / 77.2%</td><td>4.3% / 5.4%</td><td>105.13 / 1.04</td></tr>
+<tr><th scope="row">Empirical</th><td>14 pairs</td><td>72 / 84</td><td>60</td><td>33.3% / 27.6%</td><td>71.6% / 76.5%</td><td>4.3% / 5.4%</td><td>105.13 / 0.96</td></tr>
+</tbody></table></div>
+<p class="muted">Returned is mean catalog fraction. Top 10 can cover every target only if at most ten qualify. Warm times include IQ’s original neutral opening and exclude generated summaries. At 15 turns IQ took longer on every point-set pair.</p>
+<h3>Point sets at equal charged turns</h3>
+<p class="muted">Joint α uses only pairs where both methods covered all targets. It measures the largest positive additive shortfall among returned rows. A dash means no comparable pair. Lower, tied and higher refer to IQ relative to AMPLe, using the original values and absolute tolerance 10⁻¹².</p>
+<div class="wrap" role="region" tabindex="0" aria-label="Fitted point sets and paired alpha"><table aria-label="Fitted point sets and paired alpha"><thead><tr>
+<th scope="col">Catalog</th><th scope="col">Truth</th><th scope="col">Eligible</th><th scope="col">Joint</th><th scope="col">Lower / tie / higher</th><th scope="col">Mean joint α</th><th scope="col">Mean misses</th><th scope="col">Mean rows</th></tr></thead><tbody>
+<tr><th scope="row">London</th><td>linear</td><td>30</td><td>4</td><td>0 / 0 / 4</td><td>0.1291 / 0.0082</td><td>8.9 / 7.9</td><td>7.8 / 10.0</td></tr>
+<tr><th scope="row">London</th><td>nonlinear</td><td>30</td><td>5</td><td>0 / 2 / 3</td><td>0.0922 / 0.0146</td><td>6.0 / 4.2</td><td>9.0 / 18.9</td></tr>
+<tr><th scope="row">Dallas</th><td>linear</td><td>12</td><td>2</td><td>0 / 2 / 0</td><td>0.0000 / 0.0000</td><td>4.3 / 3.2</td><td>4.5 / 7.2</td></tr>
+<tr><th scope="row">Dallas</th><td>nonlinear</td><td>12</td><td>1</td><td>1 / 0 / 0</td><td>0.0000 / 0.0115</td><td>6.5 / 5.5</td><td>3.7 / 9.7</td></tr>
+<tr><th scope="row">Denver</th><td>linear</td><td>12</td><td>6</td><td>1 / 4 / 1</td><td>0.0143 / 0.0365</td><td>0.7 / 0.3</td><td>1.9 / 3.4</td></tr>
+<tr><th scope="row">Denver</th><td>nonlinear</td><td>12</td><td>6</td><td>1 / 3 / 2</td><td>0.0302 / 0.0321</td><td>0.7 / 0.4</td><td>2.9 / 4.0</td></tr>
+<tr><th scope="row">Controlled</th><td>linear</td><td>18</td><td>0</td><td>—</td><td>—</td><td>12.3 / 3.4</td><td>13.7 / 36.6</td></tr>
+<tr><th scope="row">Controlled</th><td>nonlinear</td><td>18</td><td>2</td><td>2 / 0 / 0</td><td>0.0000 / 0.0194</td><td>22.8 / 14.7</td><td>11.0 / 22.7</td></tr>
+<tr><th scope="row">500D</th><td>linear</td><td>3</td><td>0</td><td>—</td><td>—</td><td>12.3 / 5.3</td><td>41.3 / 51.7</td></tr>
+<tr><th scope="row">500D</th><td>nonlinear</td><td>3</td><td>0</td><td>—</td><td>—</td><td>10.3 / 2.0</td><td>41.3 / 54.0</td></tr>
+<tr><th scope="row">Concave</th><td>nonlinear</td><td>3</td><td>0</td><td>—</td><td>—</td><td>0.3 / 1.0</td><td>3.0 / 7.3</td></tr>
+</tbody></table></div>
+<p class="muted">Misses and returned sizes use all eligible cases in the row. The first three catalogs contain real listings. Controlled, 500D and Concave are synthetic. The original conditional outer set covered all 99 eligible cases and was smaller than the unlearned range envelope in 93. Imputed amenities excluded 54 cases from certification.</p>
+<div class="sources">Source tables <a href="archived/data/serial_pairs.csv">serial_pairs.csv</a><a href="#top">Back to top ↑</a></div></section>
+<section id="nyc"><div class="tag">04 · Full NYC catalog on a shared host</div><h2>One favorite, different target sets</h2><p>All four recommendation methods chose the optimal row at index 1157 for each buyer. EA’s linear regret test stopped before any replies. AA used 11–15 replies. Off-grid IOD returned an outer set after six initial and nine adaptive replies. All five methods used the same 17,167-row catalog.</p>
+<div class="wrap" role="region" tabindex="0" aria-label="NYC fitted and protected outcomes"><table aria-label="NYC fitted and protected outcomes"><thead><tr>
+<th scope="col">Profile</th><th scope="col">Truth</th><th scope="col">Targets</th><th scope="col">Point misses¹</th><th scope="col">Point rows¹</th><th scope="col">IQ outer</th><th scope="col">IOD outer</th></tr></thead><tbody>
+<tr><th scope="row">73137</th><td>linear</td><td>6</td><td>0 / 0</td><td>6 / 6</td><td>5,737</td><td>15,986</td></tr>
+<tr><th scope="row">73137</th><td>nonlinear</td><td>6</td><td>1 / 0</td><td>5 / 7</td><td>5,735</td><td>15,986</td></tr>
+<tr><th scope="row">73139</th><td>linear</td><td>5</td><td>0 / 0</td><td>6 / 5</td><td>5,729</td><td>15,986</td></tr>
+<tr><th scope="row">73139</th><td>nonlinear</td><td>4</td><td>0 / 0</td><td>5 / 5</td><td>5,729</td><td>15,986</td></tr>
+<tr><th scope="row">73141</th><td>linear</td><td>10</td><td>1 / 0</td><td>9 / 10</td><td>5,722</td><td>15,986</td></tr>
+<tr><th scope="row">73141</th><td>nonlinear</td><td>10</td><td>2 / 1</td><td>9 / 10</td><td>5,722</td><td>15,986</td></tr>
+</tbody></table></div>
+<p class="muted">¹ Point cells show IQ / AMPLe at 15 charged turns. The outer columns are original bounded computations. The manuscript’s later exact search uses additional verification. No concurrent pair qualified for matched timing.</p>
+<div class="sources">Source tables <a href="archived/data/nyc_interviews.csv">nyc_interviews.csv</a><a href="archived/data/nyc_sets.csv">nyc_sets.csv</a><a href="archived/data/nyc_pairs.csv">nyc_pairs.csv</a><a href="#top">Back to top ↑</a></div></section>
+<section id="cuts"><div class="tag">05 · Separate CPU study · A and B</div><h2>What did the preference inequalities remove?</h2><p>On 91 of 99 eligible serial cases, IQ retained fewer rows with preference inequalities. The control kept the fitted guide and candidate mask from the same history. The table compares <b>IQ / cuts removed</b> at 15 turns. Both arms covered all targets.</p>
+<div class="wrap" role="region" tabindex="0" aria-label="Paired inequality ablation"><table aria-label="Paired inequality ablation"><thead><tr>
+<th scope="col">Catalog</th><th scope="col">Truth</th><th scope="col">Eligible</th><th scope="col">Joint</th><th scope="col">Lower / tie / higher</th><th scope="col">Mean joint α</th><th scope="col">Mean rows</th></tr></thead><tbody>
+<tr><th scope="row">London</th><td>linear</td><td>15</td><td>15</td><td>13 / 2 / 0</td><td>0.6544 / 0.7377</td><td>6,111.5 / 6,155.0</td></tr>
+<tr><th scope="row">London</th><td>nonlinear</td><td>15</td><td>15</td><td>13 / 2 / 0</td><td>0.6588 / 0.7379</td><td>6,096.2 / 6,141.5</td></tr>
+<tr><th scope="row">Dallas</th><td>linear</td><td>6</td><td>6</td><td>5 / 1 / 0</td><td>0.4409 / 0.4671</td><td>656.5 / 702.8</td></tr>
+<tr><th scope="row">Dallas</th><td>nonlinear</td><td>6</td><td>6</td><td>5 / 1 / 0</td><td>0.4544 / 0.4835</td><td>657.0 / 702.8</td></tr>
+<tr><th scope="row">Denver</th><td>linear</td><td>6</td><td>6</td><td>6 / 0 / 0</td><td>0.5132 / 0.5570</td><td>679.7 / 719.0</td></tr>
+<tr><th scope="row">Denver</th><td>nonlinear</td><td>6</td><td>6</td><td>6 / 0 / 0</td><td>0.5260 / 0.5542</td><td>683.2 / 719.5</td></tr>
+<tr><th scope="row">Controlled</th><td>linear</td><td>18</td><td>18</td><td>10 / 8 / 0</td><td>0.6056 / 0.6506</td><td>2,015.6 / 2,029.4</td></tr>
+<tr><th scope="row">Controlled</th><td>nonlinear</td><td>18</td><td>18</td><td>10 / 8 / 0</td><td>0.5961 / 0.6313</td><td>2,016.2 / 2,029.4</td></tr>
+<tr><th scope="row">500D</th><td>linear</td><td>3</td><td>3</td><td>0 / 3 / 0</td><td>0.1181 / 0.1181</td><td>128.0 / 128.0</td></tr>
+<tr><th scope="row">500D</th><td>nonlinear</td><td>3</td><td>3</td><td>0 / 3 / 0</td><td>0.1191 / 0.1191</td><td>128.0 / 128.0</td></tr>
+<tr><th scope="row">Concave</th><td>nonlinear</td><td>3</td><td>3</td><td>1 / 2 / 0</td><td>0.1560 / 0.2356</td><td>35.0 / 55.0</td></tr>
+</tbody></table></div>
+<p class="muted">Each order compares IQ to the control at tolerance 10⁻¹². In all six 500D cases both returned all 128 rows. The larger archive also records prefixes and shared-power and linear ablations for the 153 serial cases, six NYC cases and 90 additional stress cases.</p>
+<div class="sources">Source tables <a href="archived/data/cuts_15.csv">cuts_15.csv</a><a href="archived/data/abc_pairs.csv.gz">abc_pairs.csv.gz</a><a href="#top">Back to top ↑</a></div></section>
+<section id="language"><div class="tag">06 · Separate CPU study · C</div><h2>Two fixed neutral messages accounted for the bypass</h2><p>Both paths used the same warm CPU server with alternating order. An exact text match skipped the opening model call. Every serial transcript, score vector, point set, empirical union and all 99 eligible outer sets matched. Both paths generated summaries.</p>
+<div class="wrap" role="region" tabindex="0" aria-label="Warm CPU model timing"><table aria-label="Warm CPU model timing"><thead><tr>
+<th scope="col">Group</th><th scope="col">Path</th><th scope="col">Cases</th><th scope="col">Opening calls</th><th scope="col">Point s</th><th scope="col">Summary s</th><th scope="col">Full s</th></tr></thead><tbody>
+<tr><th scope="row">Serial neutral</th><td>Qwen opening</td><td>153</td><td>153</td><td>82.42</td><td>56.16</td><td>139.02</td></tr>
+<tr><th scope="row">Serial neutral</th><td>Exact-match rule</td><td>153</td><td>0</td><td>0.75</td><td>56.12</td><td>57.32</td></tr>
+<tr><th scope="row">NYC neutral</th><td>Qwen opening</td><td>6</td><td>6</td><td>81.23</td><td>73.56</td><td>155.25</td></tr>
+<tr><th scope="row">NYC neutral</th><td>Exact-match rule</td><td>6</td><td>0</td><td>0.88</td><td>73.42</td><td>74.75</td></tr>
+<tr><th scope="row">Volunteered</th><td>Qwen opening</td><td>1</td><td>1</td><td>193.70</td><td>69.36</td><td>263.34</td></tr>
+<tr><th scope="row">Volunteered</th><td>Exact-match rule</td><td>1</td><td>1</td><td>190.45</td><td>69.35</td><td>260.06</td></tr>
+</tbody></table></div>
+<p class="muted">Times are means in seconds. Full time includes empirical output, eligible verification and the summary. Both paths processed the volunteered opening and applied two weight orders and two curvature statements. This check does not establish performance on independent prose.</p>
+<div class="sources">Source tables <a href="archived/data/abc_language.csv">abc_language.csv</a><a href="#top">Back to top ↑</a></div></section>
+<footer><b>Recheck the measurements</b><p>Run <code>python3 archived/verify.py</code> from the unpacked companion directory. The script uses the bundled tables without network access.</p><div class="sources"><a href="archived/README.md">Protocol notes</a><a href="archived/sources.json">Input hashes</a><a href="archived/data/columns.csv">Source fields</a></div></footer></main></body></html>

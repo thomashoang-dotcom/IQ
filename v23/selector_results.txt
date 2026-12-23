@@ -1,0 +1,25 @@
+36 paired sessions, 76 distinct histories. One later witness, no changed IDs.
+
+linear   n=18   mean protected rows, candidate LPs, accepted cuts
+  random         41.00   65.28   53.94
+  reinforce      34.72   87.61   77.83
+  entropy        21.72  135.33  125.22
+  entropy vs reinforce   fewer rows AND more LPs: 15
+  entropy vs random   fewer rows AND more LPs: 16
+  reinforce vs random   fewer rows AND more LPs: 13
+
+nonlinear   n=18   mean protected rows, candidate LPs, accepted cuts
+  random         41.78   62.44   50.39
+  reinforce      34.67   87.72   78.56
+  entropy        20.94  146.94  134.44
+  entropy vs reinforce   fewer rows AND more LPs: 15
+  entropy vs random   fewer rows AND more LPs: 16
+  reinforce vs random   fewer rows AND more LPs: 14
+
+both   n=36   mean protected rows, candidate LPs, accepted cuts
+  random         41.39   63.86   52.17
+  reinforce      34.69   87.67   78.19
+  entropy        21.33  141.14  129.83
+  entropy vs reinforce   fewer rows AND more LPs: 30
+  entropy vs random   fewer rows AND more LPs: 32
+  reinforce vs random   fewer rows AND more LPs: 27

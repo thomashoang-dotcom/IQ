@@ -1,8 +1,8 @@
 # IQ: Interactive Inference Loop Engineering Query for Multi-Dimensional Preference Learning
 
-Thomas Hoang · Research software v20 · Supplement to the v21 manuscript
+Thomas Hoang · v23 research artifact · Interactive preference queries under one possible error
 
-[Open the self-contained notebook](notebooks/IQ_v20_Reproduction.ipynb) · [Find an experiment](docs/REPRODUCIBILITY.md) · [Check the data sources](NOTICE.md)
+[Check the v23 results](v23/README.md) · [Open the v20 notebook](notebooks/IQ_v20_Reproduction.ipynb) · [Earlier experiments](docs/REPRODUCIBILITY.md) · [Check the data sources](NOTICE.md)
 
 A buyer may have made one mistake in a short interview. Which homes can the database still rule out? A proof that uses only replies 3 and 8 survives any correction to the other replies. The service can reuse it across those corrections and across other homes covered by the same coordinate bounds.
 
@@ -10,17 +10,32 @@ IQ asks for one range of attribute powers and at most fourteen pairwise comparis
 
 Ordinary search assumes truthful replies. Protected search allows one wrong weak binary comparison on the questions actually asked. Both need correct catalog features, a trusted power range and a buyer in the stated utility family. An incorrect range can invalidate coverage even when all comparisons are truthful. See [the range sensitivity study](experiments/v18/interval/README.md). All buyers are simulated.
 
-## What this release contains
+## Evidence for the v23 manuscript
 
-The v21 manuscript revises the writing and citations. All computations, prepared inputs, stored outputs and notebooks are from v20. The manuscript is distributed separately. To inspect results without running experiments, use the notebook in **report** mode or open the saved tables below.
+The new [verification guide](v23/README.md) covers the last comparison, the selector audit and the five archived studies. The two v20 notebooks still reproduce the original experiments. Their names identify their actual software version. The v23 checks run directly from this repository and use the same solver. The [v21 snapshot](https://github.com/thomashoang-dotcom/IQ/tree/d8f4946dc2f13a0d0fda535941d938cdbc33e925) preserves the previous paper's evidence.
 
-| Paper | Files to inspect |
+| Manuscript | Where to inspect the evidence |
 | --- | --- |
-| Algorithm 1 and Table 1 | [Four-attribute solver](experiments/v20/solver/README.md) and [bounded filter](experiments/v20/stable/README.md) |
-| Table 2 and Figure 2 | [NYC and London](experiments/v19/pruned/measured/trials_summary.csv) and [Dallas and Denver](experiments/v19/transfer/measured/times.csv) |
-| Table 3 | [NYC paired records](experiments/v14/nyc/metrics/paired.csv) and [refinement](experiments/v14/nyc/finish_check.py) |
-| Tables 4 and 5 | [Interview policies](experiments/transfer/design.json) and [adaptive continuations](experiments/v17/adaptive/measured/) |
-| Tables 6 and 7 | [Reporting times](experiments/v20/bridge/measured/summary.csv), [per-history records](experiments/v20/bridge/measured/histories.csv) and [LP counts](experiments/v20/branches/measured/pairs.csv) |
+| Algorithm 1 | [Four-attribute solver](experiments/v20/solver/README.md) and [bounded filter](experiments/v20/stable/README.md) |
+| Table 1 · Preference inequalities | [Matched control by dataset and utility](v23/archived/data/cuts_15.csv) and [protocols](v23/archived/README.md) |
+| Table 2 and Figure 2 · Proof reuse | [NYC and London](experiments/v19/pruned/measured/trials_summary.csv) and [Dallas and Denver](experiments/v19/transfer/measured/times.csv) |
+| Table 3 · NYC 2024 | [Paired records](experiments/v14/nyc/metrics/paired.csv), [refinement](experiments/v14/nyc/finish_check.py) and [earlier interviews](v23/archived/data/nyc_interviews.csv) |
+| Table 4 · Question policies | [Selector accounting](v23/selector_results.txt) and [sessions](experiments/v17/adaptive/measured/cases.csv) |
+| Table 5 · Last comparison | [All 36 sessions](v23/results.csv), [group totals](v23/totals.txt), [case 0](v23/case0/pairs.csv) and [unresolved rows](v23/followup.csv) |
+| Table 6 · Adaptive errors | [Adaptive continuations](experiments/v17/adaptive/measured/) |
+| Table 7 · Report costs | [Reporting times](experiments/v20/bridge/measured/summary.csv) and [per-history records](experiments/v20/bridge/measured/histories.csv) |
+| Sections 7.7 and 7.9 · Scale, baselines and language | [Per-case data](v23/archived/data/), [five protocols](v23/archived/README.md) and [language checks](v23/check_language.py) |
+
+**First check.** Download and extract the repository or clone it. Run the following commands from the root with Python 3.10 or later. Neither needs a model, a GPU or an external download.
+
+~~~bash
+python -B tools/check_artifact.py
+python -B v23/check.py
+~~~
+
+For an offline comparison across the five historical studies, open [comparisons.html](v23/comparisons.html) in a browser after extracting the repository. See the [replay instructions](v23/README.md) for the Linux environment and the command to verify each proof.
+
+**Reading Table 5.** Each session starts after a range reply and thirteen binary answers. The pool contains 32 proposed final pairs. The stored ledgers cover both directions of every proposal. Reusing verified profiles from the prefix gives the same minimum worst-case list size as exhaustive evaluation in each pool. The screened search would check 117 of 1,152 pairs. The linear program counts exclude common prefix work and the cost of computing the bounds. These are counts of solver work. The sessions use the same catalog of 128 NYC 2023 records and simulated preferences.
 
 The public-facing files contain prepared numerical features and simulated choices. Raw provider archives, language model weights, private work files and the manuscript are excluded. See the [source notices](NOTICE.md) and [historical protocols](legacy/README.md) for attribution, optional dependencies and reconstruction. An archived output lets you inspect a reported measurement without reproducing the original hardware.
 
@@ -120,4 +135,4 @@ The [range checker](experiments/v16/core/) tests exact thresholds, the all-zero 
 - [Proof records](experiments/cert23/measured/) separate a witnessed row from one that is still unresolved. A failed exclusion keeps the row. Earlier numerical outer estimates have a different evidence standard.
 - [Paired comparisons](experiments/v14/archive/provenance_serial/serial_alpha_by_group.csv) report evaluated additive α only when both outputs cover all true targets. Read the eligible and joint counts by dataset and truth family. Keep linear and nonlinear cases separate. Differences within 1e-12 are ties.
 - [CITATION.cff](CITATION.cff) identifies the research software. Cite the manuscript and any upstream data or methods you use.
-- [Source and rights notes](NOTICE.md) identify the external materials and modifications. The experimental tree is an exact snapshot. Its internal notes describe the original pre-release packaging, and older section numbers refer to earlier releases. This README and the [reviewer guide](docs/REPRODUCIBILITY.md) describe the v20 repository.
+- [Source and rights notes](NOTICE.md) identify the external materials and modifications. The experimental tree is an exact snapshot. Its internal notes describe the original pre-release packaging, and older section numbers refer to earlier releases. See the [v20 guide](docs/REPRODUCIBILITY.md) for the original experiments and the [v23 guide](v23/README.md) for the new evidence.
